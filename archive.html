@@ -1043,7 +1043,29 @@
     <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
     <a href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
     <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
-    <span><span class="t-en">generated 2026-12-02</span><span class="t-zh">生成于 2026-12-02</span></span>
+    <span><time class="updated" datetime="2026-12-02T19:28:27Z"><span class="t-en">updated 2026-12-02</span><span class="t-zh">更新于 2026-12-02</span></time>
+<script>
+(function () {
+  var el = document.querySelector("time.updated");
+  var then = Date.parse(el.getAttribute("datetime"));
+  function show() {
+    var min = Math.floor((Date.now() - then) / 60000);
+    if (isNaN(min) || min >= 7 * 1440) return;
+    var en = "updated just now", zh = "刚刚更新";
+    if (min >= 1) {
+      var unit = min < 60 ? [min, "minute", "分钟"]
+               : min < 1440 ? [Math.floor(min / 60), "hour", "小时"]
+               : [Math.floor(min / 1440), "day", "天"];
+      en = "updated " + unit[0] + " " + unit[1] + (unit[0] === 1 ? "" : "s") + " ago";
+      zh = unit[0] + unit[2] + "前更新";
+    }
+    el.querySelector(".t-en").textContent = en;
+    el.querySelector(".t-zh").textContent = zh;
+  }
+  show();
+  setInterval(show, 60000);
+})();
+</script></span>
   </footer>
 </main>
 <button type="button" class="totop" id="toTop" aria-label="back to top / 返回顶部">↑</button>
