@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChinaX · 2026-12 (experimental)</title>
+<style>
+  /* Informal identity, distinct from the digest's navy: this page is
+     individual chatter, not institutional research.
+     Theme and language share the MAIN SITE's contract and storage keys
+     (ttt-theme / ttt-lang) — see x_pulse.html.j2 for the full note.
+     --accent2 marks the topic_break world (键政圈): teal/orange is a
+     colorblind-safe pair, so color alone can carry the split. */
+  :root { color-scheme: dark;
+          --accent: #2dd4bf; --muted: #94a3b8; --rule: #334155;
+          --bg: #0f172a; --fg: #e2e8f0; --chip-bg: #1e293b;
+          --seg-rule: #134e4a;
+          --accent2: #fb923c; --accent2-soft: #7c2d12; }
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --accent: #0f766e; --muted: #6b7280; --rule: #e5e7eb;
+    --bg: #ffffff; --fg: #111827; --chip-bg: #ffffff;
+    --seg-rule: #99f6e4;
+    --accent2: #c2410c; --accent2-soft: #fed7aa; }
+  :root:not([data-lang="zh"]) .t-zh { display: none; }
+  :root[data-lang="zh"] .t-en { display: none; }
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 760px; padding: 2rem 1.25rem 4rem;
+         font-family: -apple-system, "Segoe UI", "PingFang SC",
+         "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+         background: var(--bg); color: var(--fg); line-height: 1.6; }
+  header { border-bottom: 2px solid var(--accent); padding-bottom: .75rem;
+           margin-bottom: 1rem; }
+  h1 { font-size: 1.4rem; margin: 0 0 .25rem; color: var(--accent); }
+  .exp { display: inline-block; vertical-align: middle; margin-left: .5rem;
+         font-size: .68rem; font-weight: 600; letter-spacing: .05em;
+         color: #92400e; background: #fef3c7; border: 1px solid #fcd34d;
+         border-radius: 3px; padding: .05rem .4rem; text-transform: uppercase; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .crumbs { display: flex; justify-content: space-between; align-items: baseline;
+            gap: 1rem; font-size: .9rem; margin: 0 0 .7rem; }
+  .crumbs a { color: var(--muted); text-decoration: none; }
+  .crumbs a:hover { color: var(--accent); }
+  .langtoggle, .themetoggle { font: inherit; color: var(--muted);
+                 background: none; border: 0; cursor: pointer; padding: 0; }
+  .themetoggle { margin-left: .9rem; }
+  .langtoggle .lt-sep { color: var(--rule); margin: 0 4px; }
+  :root:not([data-lang="zh"]) .langtoggle .lt-en,
+  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--fg); }
+  :root:not([data-lang="zh"]) .langtoggle:hover .lt-zh,
+  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--accent); }
+  .themetoggle:hover { color: var(--accent); }
+  .themetoggle::before { content: "◐ "; }
+  .themetoggle::after { content: "light"; }
+  :root[data-theme="light"] .themetoggle::after { content: "dark"; }
+  :root[data-lang="zh"] .themetoggle::after { content: "浅色"; }
+  :root[data-lang="zh"][data-theme="light"] .themetoggle::after { content: "深色"; }
+  .chips { margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+  .chip { font-size: .78rem; border: 1px solid var(--rule); border-radius: 999px;
+          padding: .1rem .6rem; cursor: pointer; background: var(--chip-bg);
+          color: var(--fg); user-select: none; }
+  .chip .n { color: var(--muted); margin-left: .25rem; }
+  .chip.on { background: var(--accent); border-color: var(--accent);
+             color: var(--bg); }
+  .chip.on .n { color: var(--bg); opacity: .7; }
+  .chip.alt { border-color: var(--accent2-soft); }
+  .chip.alt.on { background: var(--accent2); border-color: var(--accent2);
+                 color: var(--bg); }
+  .chip.zero { opacity: .45; }
+  .tbrk { flex-basis: 100%; height: 0; }
+  h2 { font-size: .95rem; margin: 1.8rem 0 .2rem; color: var(--accent);
+       border-bottom: 1px solid var(--rule); padding-bottom: .2rem; }
+  ul.posts { list-style: none; margin: 0; padding: 0; }
+  ul.posts li { border-top: 1px solid #f3f4f6; padding: .5rem 0; }
+  ul.posts li:first-child { border-top: 0; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .who { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .who.alt { color: var(--accent2); }
+  .cn { color: var(--muted); font-weight: 400; }
+  .reply, .mbadge { font-size: .72rem; border: 1px solid var(--rule); border-radius: 3px;
+           padding: 0 .25rem; margin-left: .3rem; }
+  .ptext { margin: .1rem 0 0; white-space: pre-wrap; word-break: break-word; }
+  .ptext a { color: var(--accent); font-size: .8rem; text-decoration: none;
+             margin-left: .4rem; white-space: nowrap; }
+  blockquote.qt { border-left: 2px solid var(--rule); margin: .3rem 0 .1rem;
+                  padding: .05rem .6rem; color: var(--muted); font-size: .9em;
+                  white-space: pre-wrap; word-break: break-word; }
+  blockquote.qt a { color: var(--accent); font-size: .85em;
+                    text-decoration: none; margin-right: .45rem; }
+  .thr { font-size: .72rem; color: var(--bg); background: var(--accent);
+         border-radius: 3px; padding: 0 .3rem; margin-left: .3rem; }
+  .seg + .seg { border-left: 2px solid var(--seg-rule); margin-top: .35rem;
+                padding-left: .6rem; }
+  footer { margin-top: 3rem; border-top: 1px solid var(--rule);
+           padding-top: .75rem; color: var(--muted); font-size: .78rem; }
+</style>
+<script>
+  /* pre-paint theme + language: verbatim from the digest template — same
+     storage keys, so the site-wide choice is inherited here */
+  (function () {
+    var root = document.documentElement;
+    var mq = window.matchMedia && matchMedia("(prefers-color-scheme: light)");
+    function stored() {
+      try { var t = localStorage.getItem("ttt-theme"); } catch (e) { return null; }
+      return t === "light" || t === "dark" ? t : null;
+    }
+    function apply() {
+      var t = stored() || (mq && mq.matches ? "light" : "dark");
+      if (t === "light") root.setAttribute("data-theme", "light");
+      else root.removeAttribute("data-theme");
+    }
+    apply();
+    if (mq && mq.addEventListener)
+      mq.addEventListener("change", function () { if (!stored()) apply(); });
+  })();
+  (function () {
+    var root = document.documentElement;
+    var lang = null;
+    try { lang = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+    if (lang === "zh" || lang === "en") {
+      try { sessionStorage.setItem("ttt-lang-visit", lang); } catch (e) {}
+    } else {
+      try { lang = localStorage.getItem("ttt-lang"); } catch (e) { lang = null; }
+      if (lang !== "zh" && lang !== "en") {
+        try { lang = sessionStorage.getItem("ttt-lang-visit"); } catch (e) { lang = null; }
+      }
+      if (lang !== "zh" && lang !== "en") {
+        var prefs = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < prefs.length; i++) {
+          if (/^zh/i.test(prefs[i])) { lang = "zh"; break; }
+          if (/^en/i.test(prefs[i])) { break; }
+        }
+      }
+    }
+    if (lang === "zh") { root.setAttribute("data-lang", "zh"); root.lang = "zh-Hans"; }
+  })();
+</script>
+</head>
+<body>
+
+
+<header>
+  <nav class="crumbs">
+    <span><a href="index.html">← Think Tank Tracker</a> ·
+      <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></span>
+    <span><button type="button" class="langtoggle" id="langToggle"
+      aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button><button
+      type="button" class="themetoggle" id="themeToggle" aria-label="switch color theme"></button></span>
+  </nav>
+  <h1><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2026-12<span class="exp">experimental</span></h1>
+  <p class="sub"><span class="t-en">First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.</span><span class="t-zh">X 上 China watcher 们的第一手发言——英文圈的经济、产业与政治,加上中文键政圈;即时、未经编辑。</span></p>
+  <p class="sub"><span class="t-en">113 posts · 12 threads</span><span class="t-zh">113 条帖子 · 12 组推文串</span> ·
+    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2026-12-03 (Beijing time)</span><span class="t-zh">更新于 2026-12-03(北京时间)</span></p>
+  <div class="chips" id="chips">
+    <span class="chip on" data-handle=""><span class="t-en">All</span><span class="t-zh">全部</span><span class="n">113</span></span>
+    
+    <span class="chip" data-handle="michaelxpettis">Michael Pettis<span class="n">12</span></span>
+    
+    <span class="chip" data-handle="Brad_Setser">Brad Setser<span class="n">11</span></span>
+    
+    <span class="chip zero" data-handle="gdp1985">Gerard DiPippo<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="ZongyuanZoeLiu">Zongyuan Zoe Liu 刘宗媛<span class="n">0</span></span>
+    
+    <span class="chip" data-handle="Aligarciaherrer">Alicia García-Herrero<span class="n">3</span></span>
+    
+    <span class="chip" data-handle="GlennLuk">Glenn Luk<span class="n">5</span></span>
+    
+    <span class="chip" data-handle="kyleichan">Kyle Chan<span class="n">5</span></span>
+    
+    <span class="chip" data-handle="jordanschneider">Jordan Schneider<span class="n">8</span></span>
+    
+    <span class="chip" data-handle="pstAsiatech">Paul Triolo<span class="n">21</span></span>
+    
+    <span class="chip zero" data-handle="danwwang">Dan Wang<span class="n">0</span></span>
+    
+    <span class="chip" data-handle="kevinsxu">Kevin Xu<span class="n">6</span></span>
+    
+    <span class="chip zero" data-handle="niubi">Bill Bishop 利明璋<span class="n">0</span></span>
+    
+    <span class="chip" data-handle="ZichenWanghere">Zichen Wang 王子辰<span class="n">4</span></span>
+    
+    <span class="chip" data-handle="vshih2">Victor Shih 史宗瀚<span class="n">6</span></span>
+    
+    <span class="chip" data-handle="theChinaDude">Manoj Kewalramani<span class="n">1</span></span>
+    
+    <span class="chip zero" data-handle="fravel">M. Taylor Fravel<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="BonnieGlaser">Bonnie Glaser 葛来仪<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="ryanl_hass">Ryan Hass 何瑞恩<span class="n">0</span></span>
+    
+    <span class="chip" data-handle="RushDoshi">Rush Doshi 杜如松<span class="n">1</span></span>
+    
+    <span class="chip zero" data-handle="Lingling_Wei">Lingling Wei 魏玲灵<span class="n">0</span></span>
+    
+    <span class="chip" data-handle="AsiaLens">Demetri Sevastopulo<span class="n">4</span></span>
+    
+    <span class="chip" data-handle="fbermingham">Finbarr Bermingham<span class="n">11</span></span>
+    
+    <span class="chip zero" data-handle="ewong">Edward Wong 黄安伟<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="dakekang">Dake Kang 姜大翼<span class="n">0</span></span>
+    <span class="tbrk"></span>
+    <span class="chip zero alt" data-handle="CaoLei1">曹山石<span class="n">0</span></span>
+    
+    <span class="chip zero alt" data-handle="CinnabarOcean">云青天<span class="n">0</span></span>
+    
+    <span class="chip alt" data-handle="CNPoliWatch">中国人事观察<span class="n">2</span></span>
+    
+    <span class="chip alt" data-handle="FollowCnRules">中规中矩<span class="n">7</span></span>
+    
+    <span class="chip alt" data-handle="Guoguang_Wu">吴国光<span class="n">2</span></span>
+    
+    <span class="chip alt" data-handle="HankInBeijing">HankInBeijing<span class="n">1</span></span>
+    
+    <span class="chip zero alt" data-handle="JosephWen___">Joseph.W 約瑟<span class="n">0</span></span>
+    
+    <span class="chip alt" data-handle="MacroMargin">宏观边际<span class="n">2</span></span>
+    
+    <span class="chip alt" data-handle="MaoViews">MaoViews<span class="n">1</span></span>
+    
+    <span class="chip zero alt" data-handle="ZhongXinXi1">鍾馨溪<span class="n">0</span></span>
+    
+  </div>
+</header>
+
+
+<section class="day">
+  <h2><span class="t-en">Thursday, December 3</span><span class="t-zh">12月3日 星期四</span></h2>
+  <ul class="posts">
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>01:34</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">Should I have chinatalk dc meetup today at mission dupont or lost generation brewing company<a href="https://x.com/jordanschneider/status/2128180963343466999" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="kevinsxu">
+      <div class="meta"><span>00:44</span> ·
+        <a class="who" href="https://x.com/kevinsxu" target="_blank"
+           rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
+      
+      <div class="ptext seg">If I do 11 hours straight of...anything, I&#39;d pass out and nap all day the next day
+
+Not Jensen. He&#39;s made different<a href="https://x.com/kevinsxu/status/2128168369228857810" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/sundeep/status/2128167013231239439" target="_blank" rel="noopener">@sundeep</a>💚⚡️✨</blockquote></div>
+      
+    </li>
+    
+  </ul>
+</section>
+
+<section class="day">
+  <h2><span class="t-en">Wednesday, December 2</span><span class="t-zh">12月2日 星期三</span></h2>
+  <ul class="posts">
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>23:27</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">so good<a href="https://x.com/jordanschneider/status/2128149185513812062" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/M_C_Klein/status/2127999463210041563" target="_blank" rel="noopener">@M_C_Klein</a><span class="t-en">(media post)</span><span class="t-zh">(图片/媒体帖)</span></blockquote></div>
+      
+    </li>
+    
+    <li data-handle="GlennLuk">
+      <div class="meta"><span>23:24</span> ·
+        <a class="who" href="https://x.com/GlennLuk" target="_blank"
+           rel="noopener">@GlennLuk</a> <span class="cn">Glenn Luk</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span></div>
+      
+      <div class="ptext seg">https://x.com/schwarzenegger/status/2128143974997045677<a href="https://x.com/GlennLuk/status/2128148341154337265" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/Schwarzenegger/status/2128143974997045677" target="_blank" rel="noopener">@Schwarzenegger</a>Warren Buffett was a legend. An icon. A giant.
+
+He was also my friend and mentor and hero.
+
+There was no one like him. Yes, he was the greatest business mind of a generation. Yes, he was a great philanthropist who always gave back. Yes, he had a fantastic sense of humor that came with his wisdom.
+
+But what inspired me most about Warren is that everything he did, he did with JOY.
+
+He found joy in his work, he found joy in his family, he found joy in mentoring people like me. 
+
+Whatever he did, he had a fantastic time. I don’t think I ever heard him complain.
+
+There is so much we can all learn from him, but if you learn one thing, I hope it’s that you should be looking for joy in everything you do, not complaints.
+
+I always say I&#39;m not a self-made man. Everything I have accomplished, I did with the help of others, and Warren was one of those people. Whenever I needed him, he was ready to help, so yesterday when the world lost a legend, I lost a friend.
+
+When I ran for governor in 2003, Warren came on to advise me on the economy and endorsed me, even though we came from different political parties. That’s the kind of man he was.
+
+People always say “He’s no longer with us”, but I hate that. Warren is always going to be with us - the lessons, the work, the family, the people he mentored. His legacy will never die.
+
+My thoughts are with his family.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>22:29</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">Exactly<a href="https://x.com/kyleichan/status/2128134589629833235" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/IndustrlPolicy/status/2127983869504999509" target="_blank" rel="noopener">@IndustrlPolicy</a>The focus of recent export controls by China is the &#39;new new three&#39; of AI,robotics and biomedical ie next strategic priority sectors where China is building capability and aiming for full vertical integration. They follow earlier &#39;new three&#39; (新三样) of EVs, batteries and solar.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="RushDoshi">
+      <div class="meta"><span>22:27</span> ·
+        <a class="who" href="https://x.com/RushDoshi" target="_blank"
+           rel="noopener">@RushDoshi</a> <span class="cn">Rush Doshi 杜如松</span></div>
+      
+      <div class="ptext seg">Outstanding appearance on Chris Hayes by @ChrisRMcGuire<a href="https://x.com/RushDoshi/status/2128133876560142658" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/ChrisRMcGuire/status/2127941016237768892" target="_blank" rel="noopener">@ChrisRMcGuire</a>Thanks to @chrislhayes for having me on @allinwithchris this evening! Great conversation on AI, export controls, and Nvidia—really enjoyed this.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>22:16</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="ptext seg">China hits back at US ‘risk’ warning as trade truce deadline looms
+Again the Chinese regulations are not new, and date from April/May.  Yes, following years of similar American measures. That was missing from the warning announcement...
+ https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb via @ft<a href="https://x.com/pstAsiatech/status/2128131296471785570" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">In its response, China’s commerce ministry attacked the US for issuing its own regulations during the trade truce, including what it said were 20 “negative” telecommunications measures, restrictions on Chinese access to overseas computing power and advanced semiconductors and attempts to suppress China’s AI development.
+Yes, economic coercion, generates economic coercion in response.<a href="https://x.com/pstAsiatech/status/2128131687720636437" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>21:36</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="ptext seg">Malaysia backs US chip controls but rejects investment restrictions https://asia.nikkei.com/politics/international-relations/us-china-tensions/malaysia-backs-us-chip-controls-but-rejects-investment-restrictions via @NikkeiAsia<a href="https://x.com/pstAsiatech/status/2128121097942130799" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">&#34;We will not agree to conditions that go beyond these rules,&#34; Anwar said in parliament. &#34;If an American company invests here and produces chips for the United States, we accept that. But if we are then told that companies from China or any other country cannot invest here and produce chips for their own countries, we do not agree.&#34;<a href="https://x.com/pstAsiatech/status/2128121433280893319" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="vshih2">
+      <div class="meta"><span>21:26</span> ·
+        <a class="who" href="https://x.com/vshih2" target="_blank"
+           rel="noopener">@vshih2</a> <span class="cn">Victor Shih 史宗瀚</span></div>
+      
+      <div class="ptext seg">The title should be “Chinese students save a large number of degree programs at UK universities”<a href="https://x.com/vshih2/status/2128118557359886725" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/ftchina/status/2128004910696239104" target="_blank" rel="noopener">@ftchina</a>The UK university courses filled entirely by Chinese students https://ft.trib.al/KRK4Ggd</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>21:08</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">&#34;No revelations this week. Onward&#34;<a href="https://x.com/pstAsiatech/status/2128114014731567311" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/danielnewmanUV/status/2127836984316195260" target="_blank" rel="noopener">@danielnewmanUV</a>I expect nothing of substance to come from this week&#39;s NVIDIA hearings in Washington. 
+I expect Jensen will stay the course with a view that both he, and the company, to the best of its knowledge followed the rules and did not put national security at risk. 
+Beyond this, it is probably a lot of chest pounding and posturing from lawmakers that will likely learn nothing new. 
+As I told the NYT yesterday, the cat and mouse game around export controls of advanced chips will likely never be entirely solved. Chip companies all do their best to meet compliance, which is a moving target, but enforcement has been inconsistent and essentially compliance has been a tick-the-box activity where meeting compliance is a priority up to the level that is expected from regulators. 
+No revelations this week. Onward.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>21:05</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">All good questions....<a href="https://x.com/pstAsiatech/status/2128113391860683070" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/kevinnbass/status/2127911353524301871" target="_blank" rel="noopener">@kevinnbass</a>Mast and his committee have extensive ties to Anthropic.
+
+Mask himself ranks #10 of 433 House members in how much money he has been paid by Anthropic.
+
+On July 17, 2026, Public First Action, an org paid $40 million by Anthropic, ran ads praising Mast.
+
+Records show that Mast&#39;s committee approved AI bills lobbied for and backed by Anthropic.
+
+Huang says that American companies should get Nvidia&#39;s most advanced chips first.
+
+He says he will comply with United States export rules.
+
+There is no evidence of wrongdoing at Nvidia.
+
+Apparently that&#39;s not good enough for Mast.
+
+Apparently he wanted to see one of America&#39;s greatest CEOs removed from his company and the company and the entire AI ecosystem seriously damaged.
+
+CEOs being removed from their companies by coordinated intelligence officials&#39; &#34;leaks&#34; and media smear campaigns:
+
+That&#39;s the real part that Americans should be concerned about.
+
+But it does not seem to concern Mast.
+
+Why not?
+
+Does he think that that is the way America&#39;s great CEOs should be treated -- deposed by smear campaigns, like a third world country?
+
+What kind of &#34;America&#34; is Mast defending?</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>21:04</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">So an NVIDIA chip in China proves nothing on its own. The real question is what the seller knew. 
+No one seems to care about the actual facts...<a href="https://x.com/pstAsiatech/status/2128113030085197887" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/thomasrice_au/status/2128023997615050759" target="_blank" rel="noopener">@thomasrice_au</a>People see a restricted NVIDIA chip turn up in China and take it as proof that NVIDIA broke the law. That misunderstands how modern supply chains work.
+
+Take this PNY NVIDIA RTX PRO 6000 Blackwell on Amazon. It needs a US export licence to go to China, yet anyone can buy it online.
+
+https://www.amazon.com.au/PNY-NVIDIA-Blackwell-Max-Q-Workstation/dp/B0FW4XQD4Z/
+
+NVIDIA sells the finished card to PNY, its authorised partner for pro cards in the Americas and Europe. PNY sells to distributors and resellers like MemoryC, which lists it on Amazon.
+
+NVIDIA → PNY → distributor → MemoryC → Amazon → buyer
+
+If a buyer takes it to China, whoever exported it without a licence broke the law. Everyone upstream only has a problem if they shipped it there themselves, or sold it knowing (or with good reason to know) it was headed there.
+
+So an NVIDIA chip in China proves nothing on its own. The real question is what the seller knew.
+
+We saw this recently. Bloomberg reported a GB300 rack at a Shanghai site, traced by serial number to Gigabyte, and it was widely read as evidence against NVIDIA. Two days later Gigabyte (listed in Taiwan) filed an exchange announcement saying it was a sample shipped to a Malaysian customer at the end of 2025 under an export licence. How it reached China, we don&#39;t know, but nothing there points to NVIDIA.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>21:02</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">This...<a href="https://x.com/pstAsiatech/status/2128112454832210363" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/Karmedge/status/2127836947397980438" target="_blank" rel="noopener">@Karmedge</a>Jeff Bezos has cooked
+US has finally incredible OSS models!</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="MacroMargin">
+      <div class="meta"><span>21:01</span> ·
+        <a class="who alt" href="https://x.com/MacroMargin" target="_blank"
+           rel="noopener">@MacroMargin</a> <span class="cn">宏观边际</span></div>
+      
+      <div class="ptext seg">中国高层可能已经开始担心可能爆发的金融风险。
+
+今年李强的“1+10”对话会，最值得关注的是这句话：
+“三是资本过度集中积聚系统性风险。必须坚定推进资本多元均衡配置，加强国际金融风险防控与监管合作，把抵御系统性风险的“防火墙”筑得更牢。”
+
+大概中译中一下：
+1、中国高层开始担心外部可能爆发金融风险。
+尤其是对AI可能造成的金融风险开始高度警惕，
+这也是为什么上次国常会，以及今年下半年以来证监会等部门，多次提及要防范“输入性风险”。
+这已经上升到了高层关注的级别，而不仅仅是部委所关注的。
+
+2、劝导“推进资本多元均衡配置”。
+对外，是在向欧洲和中东主权基金等全球长钱推销人民币资产，别把鸡蛋全放在华尔街的AI泡沫和美债里，不妨也来配一点人民币资产分散风险。
+
+对内，不排除也有对国内资金抱团的担忧，比如今年年中监管警告纠正科技股的极端泡沫。下半年监管也乐见科技股回调，只是后来回调有过头了，才决定出手救市...<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2128112268336627885" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="FollowCnRules">
+      <div class="meta"><span>20:54</span> ·
+        <a class="who alt" href="https://x.com/FollowCnRules" target="_blank"
+           rel="noopener">@FollowCnRules</a> <span class="cn">中规中矩</span></div>
+      
+      <div class="ptext seg">12月2日，原湖南省委书记沈晓明落马。 他的心腹秘书周健（长沙市委副书记），也被一锅端。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/FollowCnRules/status/2128110507668459624" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="GlennLuk">
+      <div class="meta"><span>20:46</span> ·
+        <a class="who" href="https://x.com/GlennLuk" target="_blank"
+           rel="noopener">@GlennLuk</a> <span class="cn">Glenn Luk</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span></div>
+      
+      <div class="ptext seg"><span class="t-en">(media post)</span><span class="t-zh">(图片/媒体帖)</span><a href="https://x.com/GlennLuk/status/2128108536567849058" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>20:41</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">Well yes....<a href="https://x.com/pstAsiatech/status/2128107353329590489" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/NahasNewman/status/2127850900420972839" target="_blank" rel="noopener">@NahasNewman</a>Some thoughts on today&#39;s New York Times article. 
+
+1. The Times Calls a Warning Nvidia Heeded a Warning Nvidia Ignored
+
+Megaspeed, the Singapore company at the center of the story, is presented as the obvious red flag that Nvidia ignored. But Nvidia voluntarily placed it on its &#34;block list&#34; 17 months before the government required it to. The Times frames the cutoff as something &#34;Nvidia says,&#34; while omitting that Commerce and the Justice Department have also confirmed it.
+
+2. The Times Blames Nvidia for Other Companies&#39; Sales
+
+The Times claims that Nvidia &#34;flouted its own block list.&#34; &#34;Flouted&#34; is a strong word, and the evidence does not support it. The claim rests on hardware other companies sold, not Nvidia. The article never names the seller; its key sentence says only that &#34;more than $800 million of A.I. technology containing Nvidia chips went to Megaspeed.&#34; At the time, Megaspeed was not on Commerce&#39;s prohibited list, and two of the article&#39;s own authors had reported two weeks earlier that those sales came from rack server makers. One count of the trade records found a single shipment from Nvidia, among the 266 that reached Megaspeed&#39;s Malaysian affiliate, but Nvidia had already said that Commerce approved the parts and replacement components it sent to Megaspeed after the cutoff. The article mentions neither its own earlier reporting pointing to the intermediary sellers, nor Nvidia&#39;s statement about those parts. Additionally, none of these items has been traced to China, all to Malaysia. 
+
+One may reasonably say we don&#39;t know enough here and raise questions about them. Perhaps the answers to those additional questions may paint a different picture. But what one may not do is announce that Nvidia &#34;flouted&#34; the law on this record. That is untenable.
+
+3. The Times Treats the Target of a Fraud as Its Accomplice
+
+The smuggling cases the Times cites to inculpate Nvidia do no such thing. They suggest the opposite. They show how much effort and deceit it took to circumvent the checks run by Nvidia and the server makers. The Times notes that the Justice Department &#34;has brought half a dozen smuggling cases in the United States against Nvidia customers&#34;—but notably not Nvidia. In the largest of them, prosecutors charged Super Micro employees, not Super Micro, which says it was a victim. The only case involving an Nvidia employee was in Taiwan. There, buyers had to certify where machines would be used and undergo in-person inspections by Super Micro and Nvidia representatives. According to the Times, smugglers set up a &#34;fake data center company in Japan,&#34; and on the prosecutors&#39; own theory, Nvidia was the party deceived: &#34;Prosecutors say Mr. Chang concealed Flying Tiger’s lease of a smaller space and misled a colleague.&#34; Denon Chang—&#34;the only Nvidia employee to be charged in a smuggling case&#34;—is charged with forgery and acting for his own personal interest, against the Company. Taiwan charged neither Nvidia nor the server makers.  
+
+What any of this has to do with Jensen&#39;s affair is hard to see. 
+
+4. The Times Faults Nvidia for Sales Washington Approved
+
+The H200 sales the Times questions were lawful, licensed sales—shipped after a legal process that took more than six months. Nvidia&#39;s spokesman said the shipments were &#34;legal and authorized&#34; and followed &#34;strict conditions.&#34; The Times casts suspicion on two Chinese companies that install the chips, New Matrix and Maginfra. Yet Nvidia openly disclosed both entities in its applications, and as the article itself reports: &#34;The Commerce Department said the administration, including the State Department, had agreed on a list of permitted installers for H200 licenses.&#34; The Times does not claim a single H200 shipped outside those licenses.
+
+Even the article&#39;s closing insinuation—that in April Nvidia &#34;sought U.S. government approval&#34; to ship chips to a company &#34;affiliated&#34; with Alice Huang&#39;s investor network—proves the point. Petitioning regulators and applying for a license are evidence of attempting to comply with the law, not evidence of flouting it. As an industry analyst quoted in the Times&#39;s own piece puts it, &#34;The regulators have to own it and say exactly what they want.&#34; 
+
+When trying to comply with the law become evidence of guilt, we have a problem.
+
+5. The Times Builds Its Case Against Jensen From Speculation and Association and Ignores Direct Evidence That Points the Other Way
+
+Against Jensen, the Times strings together links that never reach a chip. It opens with a July 2025 Beijing travel schedule for meetings about which the Times admits, &#34;Whether the meetings took place is unknown.&#34; Given that the Times itself notes in its second paragraph that Singaporean police had confiscated Alice Huang&#39;s passport the month before, &#34;unknown&#34; may be an understatement.
+
+Next comes the affair. Jensen&#39;s relationship with Alice Huang was a serious failure for which he has apologized, but a personal lapse is not an export-control violation. One cannot simply infer whatever missing evidence one needs to make a case by invoking the affair. The affair does not make Jensen or Nvidia vicariously culpable for anything she or anyone associated with her has done.  The word &#34;linked&#34; has been doing far too much work in this coverage.
+
+The article then turns to Alibaba, a Chinese firm that rented computing power from Megaspeed. One unnamed source says Jensen and Alibaba executives &#34;visited a Malaysian data center where Megaspeed engineers were working with Nvidia’s most cutting-edge computer chips, called Blackwells.&#34; Until Commerce required a license for remote access on November 19, 2026, U.S. rules governed where chips went and who bought them—not who rented their computing power from abroad. A visit to a Malaysian facility is not evidence that a chip reached China. So, even if we credit this report, it is not at all clear what exactly that proves, since what rending compute remotely was lawful. 
+
+None of this shows Nvidia &#34;ignored warning signs.&#34; Doing business with Chinese firms was not itself inherently illegal—at the time, both overseas compute rentals and licensed sales of chips were both lawful. 
+
+What this report continues to ignore is that when concerns arose about Megaspeed, Nvidia voluntarily cut the company off before the government blacklisted it, despite Jensen&#39;s affair with Alice Huang.
+
+6. The Agencies That Enforce Export Law Have Not Gone After Nvidia
+
+The agencies that enforce export law have acted on this record, and none has gone after Nvidia. Commerce blacklisted Megaspeed. Prosecutors charged the smugglers. This is true not just of american authorities but also in several foreign jurisdictions. The pattern that is emerging seems to also be the simplest one that can explain the evidence. Ordinary cases of smuggling. By intermediaries along the chain of the commerce who deceive their counterparties for personal gain. Jensen and his affair with Alice do not contribute any explanatory power based on the current record. 
+
+That could change. The Megaspeed investigation remains open, and Nvidia says it is cooperating. But at the same time, no agency has charged, blacklisted, or penalized the company. In a link beneath its own article—though nowhere in the story itself—the Times notes that Attorney General Todd Blanche &#34;dismissed mounting questions about Nvidia’s possible exposure to criminal charges, publicly blessing the company as a &#39;good corporate citizen.&#39;&#34;</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>20:40</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">&#34;Honestly, DeepSeek is a 1-of-1 lab in AI. Look at how much real engineering they gave the community for free: MLA, GRPO, FlashMLA, DeepEP, DeepGEMM, Engram, DSpark, and their live serving engine with unit economics down to the cent.&#34;<a href="https://x.com/pstAsiatech/status/2128107058398679456" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/superalesha/status/2128014135489179982" target="_blank" rel="noopener">@superalesha</a>HOLY SHIT.
+
+DeepSeek just pushed a massive 29,051-line update to DeepInfer, and the new production numbers inside are straight-up mind-blowing.
+
+Everyone keeps repeating that US chip bans crippled Chinese AI hardware.
+
+Then you open DeepSeek&#39;s live December 1 telemetry and realize...
+
+Across 259 files under Apache 2.0, they shipped their full production Huawei Ascend 950DT NPU stack (Mega Gate, Mega-MHC, FP8 einsum, native DeepSelect, UDMA expert shuffling) and upgraded NVIDIA SM100 decode.
+
+Look at live DeepSeek-V4.1-Flash traffic (155 trillion tokens a day per cluster, 98.44K average input prompt, 97.2% cache hit over 72+ hours):
+
+• NVIDIA SM100 revenue jumped from $38 to $47.5 per GPU-hour (+25% from software alone)
+• Huawei Ascend 950DT hits 277 ms P50 TTFT, 137.9 tok/s per stream, 7,409 tok/s decode per card, and $17.6 per hour in real off-peak revenue
+
+1 domestic Chinese chip is already generating 37% of flagship Blackwell revenue in live production!
+
+Honestly, DeepSeek is a 1-of-1 lab in AI. Look at how much real engineering they gave the community for free: MLA, GRPO, FlashMLA, DeepEP, DeepGEMM, Engram, DSpark, and their live serving engine with unit economics down to the cent.
+
+Meanwhile closed US labs quietly absorb open Chinese research, lock everything behind $200 paywalls, release 0 weights or kernels, publish pompous safety reports, and pour millions into Washington lobbyists and politicians to crush open models.
+
+DeepSeek just ships code. Mad respect.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>20:32</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">China holds air patrols in East China Sea in response to Japan
+
+ https://www.japantimes.co.jp/news/2026/12/02/japan/patrols-east-china-sea/<a href="https://x.com/pstAsiatech/status/2128104898176917542" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="fbermingham">
+      <div class="meta"><span>20:04</span> ·
+        <a class="who" href="https://x.com/fbermingham" target="_blank"
+           rel="noopener">@fbermingham</a> <span class="cn">Finbarr Bermingham</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="ptext seg">Some EV/battery news:
+
+EVs have outsold petrol cars in the EU for a full year for the first time
+
+BEVs rose to 23% of new car registrations in the EU in the 12 months to October 2026, while petrol cars fell to 22%
+
+https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/fbermingham/status/2128097945580900799" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">Chinese automakers are accelerating their expansion into the European market
+
+China Passenger Car Association: China&#39;s vehicle exports to the EU reached 2.08 million units in the first 10 months of 2026, up 88% &amp; already surpassing the whole of 2025.
+
+https://www.digitimes.com/news/a20261202PD222.html<a href="https://x.com/fbermingham/status/2128097967831687418" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">Eindhoven-based LionVolt raises €31m to reduce Europe’s reliance on China with graphite-free batteries
+
+China accounts for 95% of global production of graphite-based anode materials. LionVolt’s 3D lithium-metal anode replaces graphite entirely.
+
+https://www.eu-startups.com/2026/12/eindhoven-based-lionvolt-raises-e31-million-to-reduce-europes-reliance-on-china-with-graphite-free-batteries/<a href="https://x.com/fbermingham/status/2128097989742702801" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="fbermingham">
+      <div class="meta"><span>19:52</span> ·
+        <a class="who" href="https://x.com/fbermingham" target="_blank"
+           rel="noopener">@fbermingham</a> <span class="cn">Finbarr Bermingham</span></div>
+      
+      <div class="ptext seg">China recently tested a space weapon in Earth’s orbit, the US said, as military competition between the superpowers moves into space.
+
+The US &#34;has deployed weapons in space &amp; is preparing for combat not only in Earth’s orbit but also around the moon&#34;
+
+https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump<a href="https://x.com/fbermingham/status/2128095060323442851" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="AsiaLens">
+      <div class="meta"><span>19:40</span> ·
+        <a class="who" href="https://x.com/AsiaLens" target="_blank"
+           rel="noopener">@AsiaLens</a> <span class="cn">Demetri Sevastopulo</span></div>
+      
+      <div class="ptext seg">Paul - What are the top 5 questions that you would ask Jensen Huang if you were on one of these congressional panels?<a href="https://x.com/AsiaLens/status/2128092033848098940" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/pstAsiatech/status/2128074561136808238" target="_blank" rel="noopener">@pstAsiatech</a>@AsiaLens Really important question to nail down. Not. Does Mast have a relevant question disorder? 😎</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="FollowCnRules">
+      <div class="meta"><span>19:20</span> ·
+        <a class="who alt" href="https://x.com/FollowCnRules" target="_blank"
+           rel="noopener">@FollowCnRules</a> <span class="cn">中规中矩</span></div>
+      
+      <div class="ptext seg">总书记来到中央党校。蔡校长陪同。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/FollowCnRules/status/2128086974376579220" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="MaoViews">
+      <div class="meta"><span>19:16</span> ·
+        <a class="who alt" href="https://x.com/MaoViews" target="_blank"
+           rel="noopener">@MaoViews</a></div>
+      
+      <div class="ptext seg">王主席清瘦了些，依然风韵犹存<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Maoviews/status/2128085885430415446" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="CNPoliWatch">
+      <div class="meta"><span>19:14</span> ·
+        <a class="who alt" href="https://x.com/CNPoliWatch" target="_blank"
+           rel="noopener">@CNPoliWatch</a> <span class="cn">中国人事观察</span></div>
+      
+      <div class="ptext seg">新央企中国特种化工集团成立，在国务院国资委的央企名录排名第10位，排在军工央企后面，是副部级央企。央企名录的央企总数达到101家。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2128085331958243523" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/cnpoliwatch/status/2112513349007372742" target="_blank" rel="noopener">@cnpoliwatch</a>新央企国家数据集团成立。
+
+国家数据集团在国务院国资委的央企名录中排名第28位，位列副部级央企行列。目前，央企名录中的前55家央企为副部级。
+
+第28位的位置，是根据行业决定的。国家数据集团排在电信、联通、移动三家运营商和中国星网这家卫星互联网运营商后面。
+
+目前，央企总数为100家。</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>19:00</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">Why It Took a Telecom Giant to Reinvent the Computer: Huawei’s UnifiedBus and the extraordinary value of knowledge accumulated over decades.
+
+ https://www.linkedin.com/pulse/why-took-telecom-giant-reinvent-computer-huaweis-unifiedbus-mok-vxv7c?utm_source=share&amp;utm_medium=member_ios&amp;utm_campaign=share_via<a href="https://x.com/pstAsiatech/status/2128081838946283601" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>18:58</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">&#34;To my former colleagues: get to know more people at the other labs. Assume good intentions. Push for collaboration. Get Dario and Sam talking.&#34; 
+&#34;And what about Tang Jie, Yang Zhilin, Yao Shunyu, others?&#34;<a href="https://x.com/pstAsiatech/status/2128081315237117989" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/shaya_zarkesh/status/2127832540467933197" target="_blank" rel="noopener">@shaya_zarkesh</a>I quit Anthropic a few months ago, in part because I no longer felt confident that the world was better off because Anthropic existed. Recent events have made me feel compelled to speak up about why. I’ve written a letter to my former colleagues. In brief:
+
+I worry that Anthropic&#39;s belief that it needs to stay ahead for the sake of AI safety has both accelerated the AI race and made it considerably harder to bring it under control. I was there when we were debating whether pushing the frontier at all was a good idea. We have come quite far from there.
+
+Anthropic has spent years trying to convince the world to take AI risks seriously. Now that its competitors are increasingly doing so, there is an extraordinary opportunity for meaningful cooperation. I worry that Anthropic is squandering that opportunity by ignoring, downplaying, or ascribing ulterior motives to its competitors&#39; progress on safety.
+
+I believe Dario and most of the people at Anthropic are genuinely altruistic. But if you believe you&#39;re more likely than your competitors to do good in the world, staying ahead becomes an altruistic act. It also tempts you to read your competitor’s safety moves as strategic. When OpenAI publishes its pretraining loss, it’s easier to interpret this as a move rooted in competitive considerations than a sincere standard, because a sincere OpenAI forces you to question whether your own acceleration has been good for the world.
+
+I didn&#39;t fully appreciate the extent to which this kind of motivated reasoning had shaped my own judgment until I left.
+
+The labs now agree on so much about the risks of AI, and yet they continue to talk past each other in their public proposals for how to pace the frontier. OpenAI published its pretraining loss and proposed that metric for shared limits. Dario’s recent essay gives this a one sentence response. Anthropic instead implements embedded auditors, and even delayed its pretraining run, but Sam’s essay doesn’t respond to this. This dynamic of dueling essays and tweets over the course of weeks and months does not seem on track to converge in time.
+
+Very soon, if we&#39;re going to navigate the risks of AI successfully, the labs will need to make extraordinarily difficult decisions together. Mutual trust takes time to build. We should be working backwards from that reality – thinking not just about our actions on the merits in our own local context, but whether they are fostering unity or division.
+
+To my former colleagues: get to know more people at the other labs. Assume good intentions. Push for collaboration. Get Dario and Sam talking.
+
+I don&#39;t think it&#39;s too late for Anthropic to become the institution I hoped it would be.
+
+The full letter is linked below.
+
+https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>18:53</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="ptext seg">As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips
+Look out...
+https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny<a href="https://x.com/pstAsiatech/status/2128080053754114143" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">With the optimised code, the updated framework – separately open-sourced in October – achieved “world-leading levels of inference latency and cost efficiency” and was already handling large volumes of user traffic in production, DeepSeek said in a statement.<a href="https://x.com/pstAsiatech/status/2128080429865685063" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="fbermingham">
+      <div class="meta"><span>18:51</span> ·
+        <a class="who" href="https://x.com/fbermingham" target="_blank"
+           rel="noopener">@fbermingham</a> <span class="cn">Finbarr Bermingham</span></div>
+      
+      <div class="ptext seg">*Another coming clash*
+
+EU plans to regulate foreign investment &#34;now runs headlong into China’s new requirements for outbound capital&#34;
+
+Brussels wants Chinese firms to transfer tech, Beijing&#39;s new rules could restrict what those companies can agree to
+
+https://thediplomat.com/2026/12/chinas-new-outbound-investment-rules-put-europes-industrial-strategy-to-the-test/<a href="https://x.com/fbermingham/status/2128079723360035146" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>18:35</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say
+
+ https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/<a href="https://x.com/pstAsiatech/status/2128075481132200353" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>18:27</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">Congress Passes Sweeping Bill to Speed Up Pipelines, Power Lines and Mines
+The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying. President Trump is expected to sign it.
+
+https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html?smid=nytcore-ios-share via @NYTimes<a href="https://x.com/pstAsiatech/status/2128073553887346855" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="FollowCnRules">
+      <div class="meta"><span>17:52</span> ·
+        <a class="who alt" href="https://x.com/FollowCnRules" target="_blank"
+           rel="noopener">@FollowCnRules</a> <span class="cn">中规中矩</span></div>
+      
+      <div class="ptext seg">原内蒙古主席王莉霞，受贿1.44亿人民币，因有“重大立功”，被从宽判处终身监禁。卸去浓妆，似乎气质反而更坚毅沉稳了👍👍<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/FollowCnRules/status/2128064670082953621" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>17:19</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">Jensen Huang concedes Nvidia chips did reach China as lawmakers accuse him of &#39;willful blindness&#39; 
+&#34;There is a rich kind of absurdity to policy wonks in Washington telling Jensen Huang that he is blind to national security issues in a sector he pioneered and has forgotten more about than they ever understood about the technology.&#34;
+https://www.digitimes.com/news/a20261202VL225/nvidia-chips-jensen-huang-security.html<a href="https://x.com/pstAsiatech/status/2128056418947485760" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>16:16</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">“This is the first time that the four new energy vehicle makers have not debuted a new model at a major auto show.”<a href="https://x.com/kyleichan/status/2128040598800359857" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/yicaichina/status/2127710159715565963" target="_blank" rel="noopener">@yicaichina</a>Chinese EV Makers Tap the Brakes on New Model Launches, Shift Focus to Tech Upgrades https://buff.ly/6jLjUL1</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>16:10</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">Three main takeaways from China’s new robotics export controls:
+
+1. The big story is the controls on key components and software. This gives Beijing leverage over the development of other countries’ robotics industries, including the US, given China’s centrality in robotics supply chains.
+
+2. The export controls appear to be scoped to allow the sale of regular humanoid and quadruped robots while restricting high-performance models. This is China’s version of “small yard, high fence”—targeting high-end robots while trying to avoid hitting normal robot sales.
+
+3. Export controls are not automatic export bans. The key question will be how Beijing will choose to award licenses: which countries or end users can acquire which models or components? For example, at one extreme, Beijing could choose to block the export of everything on this control list. Another possibility is Beijing allows limited quantities to go to “friendly” countries but prevents any country from scaling up their own robotics production to compete with China.<a href="https://x.com/kyleichan/status/2128039161684996495" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/kyleichan/status/2127468278641729929" target="_blank" rel="noopener">@kyleichan</a>China’s new export controls on robotics target:
+- Legged and wheeled-legged robots above performance thresholds for speed, payload, range, thermal tolerance, etc. 
+- Integrated joints above a certain level of torque
+- Software: operating systems, data collection and training systems for all legged robots
+-Components: robotic arms, dexterous hands, multimodal sensors, sensor fusion, motion control tech, navigation, swarm tech</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>15:36</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">Alibaba’s investments in AI for science seem to be paying off.
+
+Qwen4-Max is quite strong on a set of biomedical AI benchmarks developed by competitor Tencent.<a href="https://x.com/kyleichan/status/2128030505782432236" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/teortaxesTex/status/2127701753269301752" target="_blank" rel="noopener">@teortaxesTex</a>One of Tencent&#39;s high-end evals.
+StepFun (not evaluated here), Tencent, Alibaba Qwen and Kimi (in that order) have started to seriously attack AI for Science. This also means that Chinese labs will be going after necessary datasets, at last.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>14:57</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">Chrystia Freeland, former Canadian Minister for International Trade, former Minister for Foreign Affairs and, most recently Minister of Finance and Deputy Prime Minister says in a recent interview: &#34;I’m a fan of the Michael Pettis book, Trade Wars Are Class Wars.&#34; It&#39;s actually the Michael Pettis/Matthew Klein book, but both of us are always glad to see that it has been helpful to policymakers.
+https://www.thepatrioticvanguard.com/this-week-s-selected-writer-chrystia-freeland<a href="https://x.com/michaelxpettis/status/2128020803807842380" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="AsiaLens">
+      <div class="meta"><span>14:44</span> ·
+        <a class="who" href="https://x.com/AsiaLens" target="_blank"
+           rel="noopener">@AsiaLens</a> <span class="cn">Demetri Sevastopulo</span></div>
+      
+      <div class="ptext seg">Jensen Huang admits Nvidia chips were smuggled into China https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450 via @ft<a href="https://x.com/AsiaLens/status/2128017326088011954" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>14:43</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">Caixin: &#34;Outstanding hidden local government debt fell nearly 55% at the end of 2025 from two years earlier. The number of LGFVs dropped 92% between March 2023 and September 2026. But exiting the official LGFV list does not ensure companies can operate independently. Their business capabilities have largely lagged behind the process of exiting the list.&#34;
+https://www.caixinglobal.com/2026-12-01/analysis-chinas-lgfvs-face-test-of-survival-after-debt-cleanup-102510512.html<a href="https://x.com/michaelxpettis/status/2128017264620568755" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>14:13</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">Xinhua: &#34;China on Tuesday marked 30 years since it made its currency convertible for current-account transactions, allowing firms and individuals to convert yuan into foreign currencies for trade, services and income payments, a landmark move that signaled its commitment to opening up its economy and helped lay the groundwork for decades of rapid trade growth.&#34;
+https://english.news.cn/20261202/3cdfc57ee2a54119a2b4ac495df73e72/c.html<a href="https://x.com/michaelxpettis/status/2128009582308114445" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="MacroMargin">
+      <div class="meta"><span>14:02</span> ·
+        <a class="who alt" href="https://x.com/MacroMargin" target="_blank"
+           rel="noopener">@MacroMargin</a> <span class="cn">宏观边际</span></div>
+      
+      <div class="ptext seg">11月30日，《求是》刊发之前第二十三次政治局集体学习的讲话：
+“我多次讲过，过不了互联网这一关，就过不了长期执政这一关，这绝不是危言耸听...要加大对网络平台、自媒体和网络信息内容多渠道分发服务机构的引导和约束...规范算法应用，防范流量滥用，自觉成为正能量传播者。”
+
+12月1日，广电总局召开微短剧专项治理推进会，认真学习了这篇讲话，然后部署了八方面举措<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2128006797206438363" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>13:43</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">Breugel&#39;s Alicia García-Herrero on the EU&#39;s trade-defense toolbox (or its lack).
+@Aligarciaherrer 
+https://www.bruegel.org/newsletter/europe-still-has-too-few-tools-defend-its-economy-against-china<a href="https://x.com/michaelxpettis/status/2128001971290624231" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>13:38</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">For Spanish speakers, Juan Manuel Muñoz, from the Dominican Republic, interviews former Mexican ambassador to China, Dr. Jorge Guajardo, on China and industrial policy in Latin America.
+https://open.spotify.com/episode/4QAPFYWmJpakdUMzww4UsZ?si=b4DfGhYiQ8-0Ugv0xYsyDQ&amp;utm_source=twitter&amp;nd=1&amp;dlsi=1a19033da08244d7<a href="https://x.com/michaelxpettis/status/2128000787456602172" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>12:51</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="ptext seg">“If high-end chips that could somehow cost the US its lead in super intelligence are finding their way in the hands of people that aren’t supposed to have them, this is something that should be investigated and is being looked into,” Rubio told reporters on Tuesday, per the report.
+&#34;Somehow&#34; is carrying a lot of weight here. Basically no-how.
+
+ https://gizmodo.com/marco-rubio-wants-a-probe-into-whether-nvidia-chips-got-diverted-to-china-2000847635<a href="https://x.com/pstAsiatech/status/2127989040498737523" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="Aligarciaherrer">
+      <div class="meta"><span>12:40</span> ·
+        <a class="who" href="https://x.com/Aligarciaherrer" target="_blank"
+           rel="noopener">@Aligarciaherrer</a> <span class="cn">Alicia García-Herrero</span></div>
+      
+      <div class="ptext seg">Sharing our latest piece in #Zhonghua Mundus series from @Bruegel_org: &#34;#Europe still has too few tools to defend its economy against #China&#34;.
+
+Europe faces a €360 billion goods deficit with China, driven by Chinese overcapacity, state support, intense price competition and an undervalued currency. Yet China’s success also reflects innovation and rising research investment, making its industrial expansion likely to persist. Europe is additionally vulnerable because China supplies many critical goods, and export controls have demonstrated how dependencies can become leverage. Existing EU trade-defence measures are either narrow, slow or blunt. France and Germany propose faster tools to counter systemic market distortions and encourage supplier diversification, complemented by conditions on foreign investment. Ultimately, these measures can buy time; European innovation is essential.
+
+https://www.bruegel.org/newsletter/europe-still-has-too-few-tools-defend-its-economy-against-china<a href="https://x.com/Aligarciaherrer/status/2127986331121004910" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>12:20</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="ptext seg">Despite US scrutiny, China pours billions into optical chips for AI data centres
+Investments spanning laser chips, semiconductor materials and new factories are expanding despite fears of new restrictions by the Trump administration
+ https://sc.mp/ys54r?utm_source=twitter&amp;utm_campaign=3376429&amp;utm_medium=share_widget via @scmpnews<a href="https://x.com/pstAsiatech/status/2127981262808011227" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">While Chinese companies such as InnoLight and Eoptolink have already established a strong presence in the global market for finished optical transceivers, their domestic suppliers are now racing to scale up production of the laser chips and semiconductor materials used in those products.<a href="https://x.com/pstAsiatech/status/2127981547915542922" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>12:12</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">Catch up on the latest episode!<a href="https://x.com/kyleichan/status/2127979080217985359" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/kyleichan/status/2125929461594157480" target="_blank" rel="noopener">@kyleichan</a>🚨 NEW HIGH CAPACITY PODCAST 🚨
+
+I talk with @pretentiouswhat about how China&#39;s massive energy buildout is powering its industrial growth and AI boom.
+
+YouTube: https://www.youtube.com/@HighCapacityPodcast
+Apple Podcasts: https://podcasts.apple.com/us/podcast/high-capacity/id1864408706
+Spotify: https://open.spotify.com/show/6kafwx4gzmxeZsUfLFv42u</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="ZichenWanghere">
+      <div class="meta"><span>08:57</span> ·
+        <a class="who" href="https://x.com/ZichenWanghere" target="_blank"
+           rel="noopener">@ZichenWanghere</a> <span class="cn">Zichen Wang 王子辰</span></div>
+      
+      <div class="ptext seg">Video and Livestreaming Star 峰哥 on Fame, Burnout and “Coming Down the Mountain” https://www.gingerriver.com/p/a-top-chinese-video-and-livestreaming Zhou Lifeng on the stock market, the responsibilities of online influence, fans and privacy, young people&#39;s anxieties, &amp; hopes for a quieter life. 
+via @JiangJiang43<a href="https://x.com/ZichenWanghere/status/2127930124049985585" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="vshih2">
+      <div class="meta"><span>08:04</span> ·
+        <a class="who" href="https://x.com/vshih2" target="_blank"
+           rel="noopener">@vshih2</a> <span class="cn">Victor Shih 史宗瀚</span></div>
+      
+      <div class="ptext seg">Sad to see Vietnam going down this road but now I want to read the book. Hope an English edition is forthcoming<a href="https://x.com/vshih2/status/2127916685030244809" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/KenRoth/status/2127883906691010865" target="_blank" rel="noopener">@KenRoth</a>A Vietnamese court jailed the author and publishers of a book about the founder of the country&#39;s ruling Communist Party, Ho Chi Minh, on anti-state charges, sentencing the author to six years in prison because it didn&#39;t like the book. https://trib.al/3FFJYyG</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kevinsxu">
+      <div class="meta"><span>07:46</span> ·
+        <a class="who" href="https://x.com/kevinsxu" target="_blank"
+           rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
+      
+      <div class="ptext seg">😢<a href="https://x.com/kevinsxu/status/2127912146843619407" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="vshih2">
+      <div class="meta"><span>07:24</span> ·
+        <a class="who" href="https://x.com/vshih2" target="_blank"
+           rel="noopener">@vshih2</a> <span class="cn">Victor Shih 史宗瀚</span></div>
+      
+      <div class="ptext seg">Believe the term is race baiting?<a href="https://x.com/vshih2/status/2127906632114094151" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/jordanschneider/status/2127874574163570705" target="_blank" rel="noopener">@jordanschneider</a>this is petty and stupid</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="GlennLuk">
+      <div class="meta"><span>07:16</span> ·
+        <a class="who" href="https://x.com/GlennLuk" target="_blank"
+           rel="noopener">@GlennLuk</a> <span class="cn">Glenn Luk</span></div>
+      
+      <div class="ptext seg">🖤🖤🖤🖤🖤 
+https://www.cnbc.com/amp/2026/12/01/warren-buffett-dies-at-age-96.html<a href="https://x.com/GlennLuk/status/2127904591089902035" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="ZichenWanghere">
+      <div class="meta"><span>07:01</span> ·
+        <a class="who" href="https://x.com/ZichenWanghere" target="_blank"
+           rel="noopener">@ZichenWanghere</a> <span class="cn">Zichen Wang 王子辰</span></div>
+      
+      <div class="ptext seg">挺没意思的<a href="https://x.com/ZichenWanghere/status/2127901046613926046" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="Guoguang_Wu">
+      <div class="meta"><span>06:33</span> ·
+        <a class="who alt" href="https://x.com/Guoguang_Wu" target="_blank"
+           rel="noopener">@Guoguang_Wu</a> <span class="cn">吴国光</span></div>
+      
+      <div class="ptext seg">谢谢推荐🙏<a href="https://x.com/guoguang_wu/status/2127893877042602144" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/dudao2024/status/2127253216111018040" target="_blank" rel="noopener">@dudao2024</a>看清中国之后，还能有希望吗？
+
+几位学者的回答真是非常精彩。秦晖老师说，正是因为未来的不确定性，现在做的事情才有意义。否则坐等和躺平、等待结果就好了。吴国光老师说，正是因为做不成的事情，他才去做。轻轻松松就能做成的事，大家都跑去做了，他愿意做西西弗斯。
+
+一诺最后的总结说，“希望感”是做一切事情的前提。这几位老师其实都选择了一条非常非主流的路。这种“边缘化”的选择，让他们“混得比同龄人差多了”。但因为“不绝望”，才让他们保持旺盛的精力，有可贵的创造。——这似乎也是一诺做出选择的“夫子自道”吧。
+
+中國人為何最不了解中國？許成鋼、林培瑞、秦暉、吳國光談制度改變、台灣與希望｜一諾對談四位学者 （下） https://youtu.be/ZzzYtJT7ILI?si=8BmysVqDMARM5xHo 来自 @YouTube</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="vshih2">
+      <div class="meta"><span>05:31</span> ·
+        <a class="who" href="https://x.com/vshih2" target="_blank"
+           rel="noopener">@vshih2</a> <span class="cn">Victor Shih 史宗瀚</span></div>
+      
+      <div class="ptext seg">Detailed take from my brilliant sister @clarashih . With software costs falling fast, why wouldn’t all the hyper scalers offer free inference (up to a point) to customers. This by the way is the approach of Chinese cloud companies….<a href="https://x.com/vshih2/status/2127878187300667858" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/clarashih/status/2127764120195723369" target="_blank" rel="noopener">@clarashih</a>Is tech headed toward Mutually Assured Commoditization? 
+
+In the 90s, Netscape had 80% share and threatened to disintermediate Windows, like how agents today threaten to disintermediate apps. Microsoft responded by making Internet Explorer free and bundling it into Windows. It was David vs. Goliath. 
+
+Today&#39;s dynamic is different. It&#39;s Big Tech vs. Big Tech. Every layer of the AI stack has a well-capitalized moat owner, and each has the incentive and war chest to commoditize its complements.
+❖ AI labs and hyperscalers are trying to commoditize Nvidia through custom silicon.
+❖ Nvidia, Apple, hyperscalers, and SaaS incumbents are trying to commoditize models with open source and model routers.
+❖ Nvidia is trying to commoditize hyperscalers by funding neoclouds. 
+❖ SpaceXAI plans to bypass hyperscalers entirely with data centers in space.
+
+There’s no longer even clear boundaries for what counts as a complement. Nearly every Big Tech firm is integrating cloud, data, models, chips, and interfaces simultaneously, to 1) commoditize their suppliers, 2) hedge against their own layer in the stack becoming commoditized, and 3) for RL. Each moat owner is spending $10s of billions to turn the others into low-margin utilities, all while remaining each other&#39;s largest customers, suppliers, and investors.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="Guoguang_Wu">
+      <div class="meta"><span>05:28</span> ·
+        <a class="who alt" href="https://x.com/Guoguang_Wu" target="_blank"
+           rel="noopener">@Guoguang_Wu</a> <span class="cn">吴国光</span></div>
+      
+      <div class="ptext seg">謝謝沈先生青眼與推薦🙏🙏<a href="https://x.com/guoguang_wu/status/2127877429373108625" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/DesmondShum/status/2126403120129290551" target="_blank" rel="noopener">@DesmondShum</a>@ChenggangXu2024 @guoguang_wu 
+@yinuopromise
+
+能把四位最有学问的”反贼”聚在一起，已经很难得。更想不到，攒这个局的竟是一位仍住在国内的大V。
+
+四位有学问、有故事的长者，从各自的亲身经历，聊到中共这套制度究竟如何运转。见识锋利，谈笑风生，连争论都精彩。
+
+极力推荐这个节目。
+
+https://youtu.be/7T-KQXToPC0?is=lV2WRBi6306SFqh5</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kevinsxu">
+      <div class="meta"><span>05:23</span> ·
+        <a class="who" href="https://x.com/kevinsxu" target="_blank"
+           rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
+      
+      <div class="ptext seg">If the goal here was to show that everything labeled &#34;Chinese&#34; is bad, Mast has succeeded<a href="https://x.com/kevinsxu/status/2127876203432546356" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/Katelyn_Caralle/status/2127794280043597890" target="_blank" rel="noopener">@Katelyn_Caralle</a>Very crucial SCOOP from Jensen Huang&#39;s testimony:
+
+House Foreign Affairs Chairman Brian Mast personally selected a taxpayer-funded lunch of P.F. Chang&#39;s to be catered during the Nvidia CEO&#39;s closed-door interview, according to a source familiar.
+
+per @pedrobrodrigue7</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kevinsxu">
+      <div class="meta"><span>05:22</span> ·
+        <a class="who" href="https://x.com/kevinsxu" target="_blank"
+           rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
+      
+      <div class="ptext seg">Looks like $GTLB is finally catching some tailwind that it was always well-positioned, but couldn&#39;t quite, catch, until now<a href="https://x.com/kevinsxu/status/2127875911857111502" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>05:16</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">this is petty and stupid<a href="https://x.com/jordanschneider/status/2127874574163570705" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/Katelyn_Caralle/status/2127794280043597890" target="_blank" rel="noopener">@Katelyn_Caralle</a>Very crucial SCOOP from Jensen Huang&#39;s testimony:
+
+House Foreign Affairs Chairman Brian Mast personally selected a taxpayer-funded lunch of P.F. Chang&#39;s to be catered during the Nvidia CEO&#39;s closed-door interview, according to a source familiar.
+
+per @pedrobrodrigue7</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="Brad_Setser">
+      <div class="meta"><span>05:14</span> ·
+        <a class="who" href="https://x.com/Brad_Setser" target="_blank"
+           rel="noopener">@Brad_Setser</a> <span class="cn">Brad Setser</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="ptext seg">Interesting piece --  
+
+The DRAM or chip dollar/ petrodollar analogy does break down in one way ...
+
+There isn&#39;t any visible flow from the chip surplus into Treasuries.  The chip surplus may support the dollar, but it isn&#39;t supporting the most important dollar asset<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2127873977578111314" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/greg_ip/status/2127838372039110811" target="_blank" rel="noopener">@greg_ip</a>I wrote about the Deutsche Bank report on semiconductors displacing oil as a determinant of dollar dominance and capital flows. Also, shout outs to @JessicaHoversen and @HistoryGPT   https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415</blockquote></div>
+      
+      <div class="ptext seg">There has been a flow into equities, tho not one as big as the overall surplus -- so a lot of the DRAM dollars and sinodollars are just floating around the offshore dollar market best I can tell ...<a href="https://x.com/Brad_Setser/status/2127874365836382298" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="vshih2">
+      <div class="meta"><span>05:08</span> ·
+        <a class="who" href="https://x.com/vshih2" target="_blank"
+           rel="noopener">@vshih2</a> <span class="cn">Victor Shih 史宗瀚</span></div>
+      
+      <div class="ptext seg">Yes indeed. I watched “The Eagle has Landed” and “a bridge too far” as a young child and his performance made a deep impression on me. He was the action hero of his days and also in more recent movies<a href="https://x.com/vshih2/status/2127872544019808432" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/wjhurst/status/2127815279803588970" target="_blank" rel="noopener">@wjhurst</a>Sad news:</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>03:29</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">so hype for this one<a href="https://x.com/jordanschneider/status/2127847547678990697" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/njtmulder/status/2127757316498079908" target="_blank" rel="noopener">@njtmulder</a>My book Age of Confiscation: Making and Taking Property in the Creation of the Modern World, is out today in the US with @littlebrown!</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>03:28</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">defining the conversation down to megaspeed is clever for them but he&#39;s probably wrong wrt megaspeed, def wrong wrt supermicro, which was also a giant customer!!!<a href="https://x.com/jordanschneider/status/2127847334025511421" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/alexbward/status/2127771341617271119" target="_blank" rel="noopener">@alexbward</a>At the end of the 4th of 5 pages, Jensen Huang gets to the heart of the matter:</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>03:12</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">millions for ai weed wackers and datacenters in space, not a cent for compliance<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/jordanschneider/status/2127843413567668383" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/lorandlaskai/status/2127751823423377502" target="_blank" rel="noopener">@lorandlaskai</a>When officials asked Nvidia to do due diligence on customers using H200s, Nvidia GC Tim Teter claimed his company wasn’t big enough to invest in compliance. 
+
+“We are not a big business,” he said. “We have a small team.”
+
+Nvidia was worth $4.5 trillion at the time. 
+
+One of many great nuggets in NYT’s story this morning on Nvidia’s compliance program: https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html?smid=nytcore-ios-share</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="GlennLuk">
+      <div class="meta"><span>02:01</span> ·
+        <a class="who" href="https://x.com/GlennLuk" target="_blank"
+           rel="noopener">@GlennLuk</a> <span class="cn">Glenn Luk</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span></div>
+      
+      <div class="ptext seg">The gap in compute performance is rapidly shrinking, and this is assuming no difference in electricity costs.
+
+Given China&#39;s non-compute advantages over others, the gap shrinks further (e.g. if you compare say a Chinese datacenter to a Malaysian or American one).
+
+https://x.com/zephyr_z9/status/2127758033589809491<a href="https://x.com/GlennLuk/status/2127825317167317010" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/zephyr_z9/status/2127758033589809491" target="_blank" rel="noopener">@zephyr_z9</a>WOW
+The gap between 950DT and Blackwell is much smaller than I expected
+Assuming 950DT costs $37,500 (Reuters/Bloomberg) and Blackwell costs $50,000.
+Blackwells are 2x more efficient than Ascend 950DT on Revenue generated/Capex (I used to think it was going to be 4x)</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="fbermingham">
+      <div class="meta"><span>01:45</span> ·
+        <a class="who" href="https://x.com/fbermingham" target="_blank"
+           rel="noopener">@fbermingham</a> <span class="cn">Finbarr Bermingham</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="ptext seg">At a hearing in the EU Parliament today, Marco Chirullo, DG trade China desk, says Chinese buyers committed to buying €2.5bn of medical devices during recent &#34;matchmaking&#34; event in Shanghai, 
+
+Now a matter of &#34;monitoring to make sure purchases materialise&#34;<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/fbermingham/status/2127821377038135628" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">Lange:
+
+&#34;Export orientation is one of the key elements for economic stability at the moment, if we really close the market here more stringently, then of course this might lead also to some conflicts, but I feel the necessity or possibility for escalation is not in their mindset&#34;<a href="https://x.com/fbermingham/status/2127821553899307332" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">Lange said European factories are like &#34;museums&#34; compared to Xiaomi&#39;s
+
+&#34;I visited also the Xiaomi car factory, and I was really impressed. Sometimes I felt in visiting European car manufacturers [I was] coming to an industrial museum. So there&#39;s a big difference...&#34;<a href="https://x.com/fbermingham/status/2127821575814553818" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="kevinsxu">
+      <div class="meta"><span>00:59</span> ·
+        <a class="who" href="https://x.com/kevinsxu" target="_blank"
+           rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
+      
+      <div class="ptext seg">A USG NVDA stake will likely be announced on Friday
+
+I don&#39;t make the rules 
+
+Will delete if wrong, will lament if right 
+
+😝<a href="https://x.com/kevinsxu/status/2127809797479432459" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="AsiaLens">
+      <div class="meta"><span>00:30</span> ·
+        <a class="who" href="https://x.com/AsiaLens" target="_blank"
+           rel="noopener">@AsiaLens</a> <span class="cn">Demetri Sevastopulo</span></div>
+      
+      <div class="ptext seg">Read the full story. The full quote is there Chris.<a href="https://x.com/AsiaLens/status/2127802574086480190" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/TheDragonFeeder/status/2127797816286450040" target="_blank" rel="noopener">@TheDragonFeeder</a>That&#39;s not what he said @FT.
+
+He said, &#34;To the best of my knowledge&#34;.
+
+That&#39;s the extent of his very weak disclaimer.</blockquote></div>
+      
+    </li>
+    
+  </ul>
+</section>
+
+<section class="day">
+  <h2><span class="t-en">Tuesday, December 1</span><span class="t-zh">12月1日 星期二</span></h2>
+  <ul class="posts">
+    
+    <li data-handle="fbermingham">
+      <div class="meta"><span>23:25</span> ·
+        <a class="who" href="https://x.com/fbermingham" target="_blank"
+           rel="noopener">@fbermingham</a> <span class="cn">Finbarr Bermingham</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="ptext seg">Portugal&#39;s China envoy sees HK-Macau handovers as models for Taiwan
+
+&#34;From our point of view, there&#39;s no doubt there&#39;s one China &amp; Taiwan is part of China. We, like others, hope the solution of Taiwan Question is going to be done peacefully, as it was in the cases of HK &amp; Macao&#34;<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/fbermingham/status/2127786097170059359" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">Portugal itself condemned Au&#39;s conviction.
+
+Five days after Carvalho&#39;s remarks, the European Parliament called for Au&#39;s release, noting that, according to his lawyers, meetings with the EU&#39;s own office in HK &amp; Macau had been used as evidence against him.<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/fbermingham/status/2127786170918604896" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">Read the full transcript:
+
+https://www.ccgupdate.org/p/transcript-panel-on-chinaeu-relations?utm_source=cross-post&amp;publication_id=1216917&amp;post_id=226894222&amp;utm_campaign=47580&amp;isFreemail=true&amp;r=7aduf&amp;triedRedirect=true&amp;utm_medium=email<a href="https://x.com/fbermingham/status/2127786193379053992" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>22:41</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">okay guy<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/jordanschneider/status/2127775016544620562" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/KobeissiLetter/status/2127764199422009645" target="_blank" rel="noopener">@KobeissiLetter</a>BREAKING: Jensen Huang&#39;s prepared statement for today&#39;s congressional testimony has been released.
+
+Full statement below:</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kevinsxu">
+      <div class="meta"><span>21:38</span> ·
+        <a class="who" href="https://x.com/kevinsxu" target="_blank"
+           rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
+      
+      <div class="ptext seg">As I was saying...<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kevinsxu/status/2127759229045838117" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2125447402475655191" target="_blank" rel="noopener">@kevinsxu</a>This could happen next week, when Jensen will be in DC for his many congressional hearings and GTC</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="GlennLuk">
+      <div class="meta"><span>21:11</span> ·
+        <a class="who" href="https://x.com/GlennLuk" target="_blank"
+           rel="noopener">@GlennLuk</a> <span class="cn">Glenn Luk</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span></div>
+      
+      <div class="ptext seg">Morris Chang re-iterates customer service (specifically oriented at fabless chip designers) as a critical competitive differentiator:
+
+https://x.com/tatthang/status/2127538917775966238<a href="https://x.com/GlennLuk/status/2127752415721996626" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/tatthang/status/2127538917775966238" target="_blank" rel="noopener">@tatthang</a>TSMC founder Morris Chang reveals why Intel lost Apple&#39;s chip business in 2011. 
+
+Over cafeteria trays in Cupertino, Tim Cook said there&#39;s nothing to worry about: &#34;Intel just does not know how to be a foundry.&#34;
+
+Morris Chang: &#34;Well anyway, so I showed up, and Tim was very nice to me and took me to lunch, to the cafeteria, I guess, where there was a lot of food. We each picked our food and carried our tray back to his office.&#34;
+
+&#34;And anyway, he told me there&#39;s nothing to worry about because Intel just does not know how to be a foundry. That&#39;s a very short, but a very satisfactory answer to me.&#34;
+
+Ben Gilbert: &#34;What is your interpretation of the meaning behind that statement?&#34;
+
+Morris Chang: &#34;I was explaining to you that we had the technology, the manufacturing. Subconsciously, I think I interpreted Jeff&#39;s explanation to me to be the third one: customer trust. I mean, they were always very superior, Intel, before this Apple thing.&#34;
+
+&#34;Before Apple became our customer, I knew a lot of Intel&#39;s customers in Taiwan. All the PC makers are Intel&#39;s customers. None of them liked Intel. None of them. Intel always acted like they were the only guy for the microprocessors.&#34;</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="FollowCnRules">
+      <div class="meta"><span>20:48</span> ·
+        <a class="who alt" href="https://x.com/FollowCnRules" target="_blank"
+           rel="noopener">@FollowCnRules</a> <span class="cn">中规中矩</span></div>
+      
+      <div class="ptext seg">12月1日朱德诞辰140周年座谈会。
+陈云长子、原全国政协副主席陈元。
+邓小平前妻金维映与政治局常委李维汉长子、原全国人大副委员长李铁映。
+还有发际线日益后退的胡春华副主席。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/FollowCnRules/status/2127746749779546268" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="FollowCnRules">
+      <div class="meta"><span>20:45</span> ·
+        <a class="who alt" href="https://x.com/FollowCnRules" target="_blank"
+           rel="noopener">@FollowCnRules</a> <span class="cn">中规中矩</span></div>
+      
+      <div class="ptext seg">2026年12月1日，朱德诞辰140周年座谈会。
+习远平、胡耀邦长子胡德平、万里长子万伯翱、薄熙来弟弟薄熙成等“红二代”出席。
+其实当天也是万里110周年诞辰。且万里与朱德都担任过全国人大委员长。
+但纪念规格悬殊。朱德是开国元勋，举行政治局七常委集体参加的纪念会。万里，只在人民日报刊登一篇纪念文章<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/FollowCnRules/status/2127745927612187012" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="CNPoliWatch">
+      <div class="meta"><span>20:40</span> ·
+        <a class="who alt" href="https://x.com/CNPoliWatch" target="_blank"
+           rel="noopener">@CNPoliWatch</a> <span class="cn">中国人事观察</span></div>
+      
+      <div class="ptext seg">新一届西藏党委常委，是所有已经完成换届的省级党委中老化最严重的。
+
+2021年的新一届西藏党委常委，平均年龄54.6岁，是全国第二年轻的，仅次于青海（53.9岁）。有四名“70后”党委常委，其中甚至包含一名“75后”，也就是任维。
+
+2026年的新一届西藏党委常委，平均年龄56.8岁，比五年前增加了2.2岁，是所有已经完成换届的省级党委中平均年龄增幅最大的。竟然只有一名“75后”党委常委，依旧是任维，自然没有“80后”。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2127744676463579520" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/cnpoliwatch/status/2093312339017630205" target="_blank" rel="noopener">@cnpoliwatch</a>西藏自治区党委书记王君正、自治区政府主席嘎玛泽登、自治区党委常委、常务副主席任维，在吉隆泥石流灾害前方指挥部会议上。
+
+作为西藏的常务副主席，任维的分工包括应急管理工作。</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="FollowCnRules">
+      <div class="meta"><span>20:29</span> ·
+        <a class="who alt" href="https://x.com/FollowCnRules" target="_blank"
+           rel="noopener">@FollowCnRules</a> <span class="cn">中规中矩</span></div>
+      
+      <div class="ptext seg">12月1日，中共中央政治局常委、全国政协主席王沪宁，会见“全国台湾同胞投资企业联谊会”代表。
+胡锦涛之子、民政部副部长胡海峰，中共中央台办主任宋涛陪同。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/FollowCnRules/status/2127741891575976382" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="FollowCnRules">
+      <div class="meta"><span>20:19</span> ·
+        <a class="who alt" href="https://x.com/FollowCnRules" target="_blank"
+           rel="noopener">@FollowCnRules</a> <span class="cn">中规中矩</span></div>
+      
+      <div class="ptext seg">中国科技部部长阴和俊、国家民族事务委员会主任陈瑞峰。请区分😁😁😁<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/FollowCnRules/status/2127739397936431447" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="Brad_Setser">
+      <div class="meta"><span>19:16</span> ·
+        <a class="who" href="https://x.com/Brad_Setser" target="_blank"
+           rel="noopener">@Brad_Setser</a> <span class="cn">Brad Setser</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="ptext seg">Is Britain also experiencing a bit of a China shock?
+
+@Mike_Weilandt and I think so 
+
+The broad pattern of the UK&#39;s trade with China is familiar -- falling exports and rising imports of the advanced manufactures that the UK used to sell to China
+
+1/<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2127723535208767801" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">At the end of the day, Britain and the EU have seen a remarkably similar evolution in their trade with China --  Brexit certainly didn&#39;t save the UK from a China shock
+
+8/
+
+https://www.cfr.org/articles/britains-china-shock<a href="https://x.com/Brad_Setser/status/2127726568004854180" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">The blog lays out some numbers the I mentioned on &#34;the Rest is Politics&#34;
+
+https://www.youtube.com/watch?v=D7hVxjqiNDI<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2127728134883553688" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="HankInBeijing">
+      <div class="meta"><span>18:46</span> ·
+        <a class="who alt" href="https://x.com/HankInBeijing" target="_blank"
+           rel="noopener">@HankInBeijing</a></div>
+      
+      <div class="ptext seg">我是饼叔的粉丝。<a href="https://x.com/hankinbeijing/status/2127715973251940791" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/SPD_Mr_bing/status/2127460843348709748" target="_blank" rel="noopener">@SPD_Mr_bing</a>欢迎大家观看我们的美食纪录片《何以当归2》，在这部纪录片里，我们详细记录了一位民进党籍候选人参与竞选里长的全过程。看完这个客观的记录，我相信大家会对台湾票选政治的娱乐化、社会的分裂有自己的观点。链接附下：
+
+【何 以 当 归 2-嗶哩嗶哩】 https://b23.tv/5Q1qtuZ</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="Brad_Setser">
+      <div class="meta"><span>18:36</span> ·
+        <a class="who" href="https://x.com/Brad_Setser" target="_blank"
+           rel="noopener">@Brad_Setser</a> <span class="cn">Brad Setser</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="ptext seg">China&#39;s October export volume increase pushed the trailing 3m average growth rate up to 8.5%, with the imports down y/y in volume. The 10 percentage point gap in export and import volumes is consistent with a ~ 2 percentage point of GDP net export contribution 
+
+1/<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2127713499509907743" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">last point there are all sorts of data issues in this year&#39;s data.   oil inventory draws depressed import volumes.  the surge in imports of financial gold though inflated import volumes.  and the delayed chip price adjustment inflated q1 exports and imports ....
+
+4/<a href="https://x.com/Brad_Setser/status/2127715679612637363" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">An IMF that look external surveillance of the largest surplus country seriously could presumably help sort this out and estimate what an accurate estimate of the net export contribution to growth should be.  It looks like the export contribution will be just under 2 pp of GDP -- as the y/y headline number will need to shaded down to reflect the inflated q1.  adjusting imports though is more technically demanding<a href="https://x.com/Brad_Setser/status/2127716459107217532" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="Brad_Setser">
+      <div class="meta"><span>18:16</span> ·
+        <a class="who" href="https://x.com/Brad_Setser" target="_blank"
+           rel="noopener">@Brad_Setser</a> <span class="cn">Brad Setser</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="ptext seg">South Korea&#39;s exports have basically doubled -- going from an annualized pace of just over $700b late last year to an annualized pace of around $1.4 trillion
+
+1/<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2127708471697273343" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">The DRAM dollar thesis rests on the similarities between the 70s surge in oil export revenues &amp; the current chip price shlock.  The initial wave of export proceeds was absorbed by unusual equity market dynamics, but the chip dollars are now piling up the banking system
+
+3/<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2127710316809326840" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">the strange equity market dynamic was good n ews for Samsung and TSMC  led their stock prices to go up, and then some institutional investors were forced sellers of the equity (and the currency) b/c of single name portfolio limits.  that dynamic has now faded.
+
+4/4<a href="https://x.com/Brad_Setser/status/2127710893823979787" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="Aligarciaherrer">
+      <div class="meta"><span>16:56</span> ·
+        <a class="who" href="https://x.com/Aligarciaherrer" target="_blank"
+           rel="noopener">@Aligarciaherrer</a> <span class="cn">Alicia García-Herrero</span></div>
+      
+      <div class="ptext seg">Thoughts for @AJEnglish: &#34;The practical purpose is simple: rebuild [the] #tariff leverage the Supreme Court stripped away and force Beijing to the table before the next summit.
+
+https://www.aljazeera.com/amp/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan<a href="https://x.com/Aligarciaherrer/status/2127688391743672607" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="theChinaDude">
+      <div class="meta"><span>15:07</span> ·
+        <a class="who" href="https://x.com/theChinaDude" target="_blank"
+           rel="noopener">@theChinaDude</a> <span class="cn">Manoj Kewalramani</span></div>
+      
+      <div class="ptext seg">The latest edition of the Qiushi journal carries an article by Xi Jinping. This is from Xi&#39;s speech delivered at the Politburo study session in November 2025. 
+
+Some excerpts from what Xi said:
+
+&#34;Cyberspace ecosystem governance occupies an important position in national governance. I have said on many occasions that if we cannot get through the Internet test, we will not be able to get through the test of long-term governance. This is by no means alarmist talk. We must deeply recognize the particular importance of cyberspace ecosystem governance, uphold the principle that positive energy is the general requirement, being able to keep it under control is the hard principle...&#34;
+
+Further, he calls to &#34;continuously improve our ability to use the Internet to understand public opinion, carry out work, guide public opinion, and respond to online public-opinion developments.&#34;
+
+And then there&#39;s this: 
+
+&#34;For online chaos that the masses react strongly against, we must dare to unsheathe the sword and strike with a heavy fist, sever the interest chains and industrial chains, and eradicate the soil and conditions in which they breed. For instance, regarding the chaos of ‘self-media’ livestreaming, we must improve industry entry mechanisms and advance whole-process management of online livestreaming accounts. Regarding ‘fan circle’ chaos, we must strengthen coordinated online and offline supervision, regulate the conduct of celebrity entertainers and brokerage companies, and crack down on unlawful profiteering by capital. Regarding the chaos of online violence, we must improve early-warning and prevention mechanisms and emergency response mechanisms, investigate and deal with problems such as doxxing in accordance with the law, and create a strong deterrent effect. Regarding the problem of online rumours, we must improve our ability to identify content and trace it back to its source, and clarify compliance requirements for the labelling of content generated by artificial intelligence.&#34;
+
+Xi further warns about a whole host of challenges and then says:
+
+&#34;by comprehensively raising the ability to govern the internet through technology, we must block the covert infiltration and fission-like spread of erroneous and harmful information, effectively guard against and control inducing and inciting online behaviour, and prevent it from developing offline.&#34;
+
+Finally, do note this perspective about broader global cyberspace: 
+
+&#34;We must strengthen the building of international communication network platforms and capabilities, support the internationalised operation of mainstream media and internet platforms, innovate in discourse and narrative, enrich cultural products, and vividly display a Chinese image that is credible, loveable, and respectable. In the face of online public-opinion warfare and cognitive warfare, we must have the courage to take up the challenge and be adept at making our own moves, set topics and agendas precisely, make good use of various platforms and channels, increase the intensity of positive messaging, and grasp the discourse power and initiative in the struggle over international public opinion.&#34;
+
+Do check out the full breakdown of the article and much more in my newsletter today: https://trackingpeoplesdaily.substack.com/p/xis-article-on-internet-as-important<a href="https://x.com/theChinaDude/status/2127660962534555973" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>14:42</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="ptext seg">1/3
+SCMP: &#34;The authorities have called on public sector procurement officers to look harder at other departments’ unused assets when in need of something new amid an austerity drive prompted by mounting fiscal pressure.&#34;
+ https://sc.mp/qkhpo?utm_source=twitter&amp;utm_campaign=3376388&amp;utm_medium=share_widget<a href="https://x.com/michaelxpettis/status/2127654619069452399" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">2/3
+&#34;In a renewed push for frugality,&#34; SCMP continues, &#34;the Ministry of Commerce called on departments and public institutions at every level to make greater use of surplus government assets.&#34;<a href="https://x.com/michaelxpettis/status/2127654621212705049" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">3/3
+This is an example of how local governments are locked into contradictions. While they are forced to engage in massive non-productive investment in order to meet their GDP growth targets, the enormous resulting debt burden is forcing them to spend more &#34;frugally&#34;.<a href="https://x.com/michaelxpettis/status/2127654623070798251" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>14:29</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">Very interesting Caixin article on the potential wave of redemptions on WMPs: &#34;The amount invested in fixed-income wealth products fell by about 400 billion yuan in the week ended Nov. 22, the largest weekly decline outside quarter-end periods since 2023. The share of wealth products valued below their initial unit value rose to 14.1%, from 2.3% four weeks earlier. The pressure risks spreading property-sector credit troubles through China’s financial markets, as investor withdrawals prompt asset sales and restrict financing for weaker borrowers.&#34;
+https://www.caixinglobal.com/2026-12-01/chinas-wealth-products-face-redemption-pressure-as-developer-debt-fears-mount-102510241.html?rkey=pAgjKe3ecjLgzOlntW1lHvFL%2FE7ci4pK4OqVZ9M7ZqGsRclRTfSE%2Fg%3D%3D&amp;cxg=web&amp;Sfrom=twitter<a href="https://x.com/michaelxpettis/status/2127651296740323640" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>14:25</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">Yicai: &#34;Sunac China has registered a computing power subsidiary, becoming the latest Chinese builder to set its sights on the new market against the backdrop of muted long-term real estate growth prospects.&#34;
+https://www.yicaiglobal.com/news/sunac-is-latest-chinese-builder-to-pivot-to-computing-power-amid-sluggish-growth-prospects-in-property-market<a href="https://x.com/michaelxpettis/status/2127650269790150739" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>14:22</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">Xinhua: &#34;China aims to double its biomanufacturing output value by 2030 from the 2025 level, according to a development plan released on Monday, by further improving its biomanufacturing industrial system in terms of completeness and technological advancement, and establishing biomanufacturing as an important production method.&#34;
+https://english.news.cn/20261130/03f8c1b9233d4bfcb865b79fcdf18b32/c.html<a href="https://x.com/michaelxpettis/status/2127649454157382054" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>14:15</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">Yicai: “China’s national trade union said negotiations with major digital platforms have yielded a number of improvements for the country’s growing ranks of gig workers, including the removal of late delivery penalties, lower commissions, and minimum hourly wages for ride-hailing car drivers.”
+
+With roughly 7% of China&#39;s employed population working in food delivery or ride-hailing (15.9 million in the former and 37.2 million in the latter in 2025), these are among the workers most in need of better protection. Their numbers are enormous, and many face unstable incomes, long hours, intense pressure from platform algorithms and inadequate social insurance. The real test will be whether these negotiations materially improve workers&#39; incomes and working conditions.
+https://www.yicaiglobal.com/news/chinas-national-trade-union-secures-new-protections-for-gig-workers<a href="https://x.com/michaelxpettis/status/2127647866437226839" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="ZichenWanghere">
+      <div class="meta"><span>13:22</span> ·
+        <a class="who" href="https://x.com/ZichenWanghere" target="_blank"
+           rel="noopener">@ZichenWanghere</a> <span class="cn">Zichen Wang 王子辰</span></div>
+      
+      <div class="ptext seg">记者打卡坐班，外出参加活动或采访需要专门申请外勤得到批准还需要按照小时来，太牛逼了。<a href="https://x.com/ZichenWanghere/status/2127634364993618099" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="AsiaLens">
+      <div class="meta"><span>13:22</span> ·
+        <a class="who" href="https://x.com/AsiaLens" target="_blank"
+           rel="noopener">@AsiaLens</a> <span class="cn">Demetri Sevastopulo</span></div>
+      
+      <div class="ptext seg">Nscale’s Chinese AI deals face scrutiny amid new US chip controls https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f via @ft<a href="https://x.com/AsiaLens/status/2127634301269180705" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="Aligarciaherrer">
+      <div class="meta"><span>10:57</span> ·
+        <a class="who" href="https://x.com/Aligarciaherrer" target="_blank"
+           rel="noopener">@Aligarciaherrer</a> <span class="cn">Alicia García-Herrero</span></div>
+      
+      <div class="ptext seg">Some thoughts for @Bloomberg News: &#34;The setback does not necessarily doom the KMT in 2028. The losses may ironically produce a change in the KMT while avoiding change in the DPP.  We may expect no major response from China to the mixed result.&#34;
+
+https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/<a href="https://x.com/Aligarciaherrer/status/2127597941099790408" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="vshih2">
+      <div class="meta"><span>10:21</span> ·
+        <a class="who" href="https://x.com/vshih2" target="_blank"
+           rel="noopener">@vshih2</a> <span class="cn">Victor Shih 史宗瀚</span></div>
+      
+      <div class="ptext seg">Well…..<a href="https://x.com/vshih2/status/2127588823018426400" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/dlippman/status/2127541640520732826" target="_blank" rel="noopener">@dlippman</a>NEW: Top Hill China hawks, House China Committee Chair John Moolenaar (R-Mich.) and Sen. Jim Banks (R-Ind.), are blasting The Asia Group, co-founded by Dem China expert Kurt Campbell, for expanding the firm’s work in China by opening a Beijing office soon. https://www.politico.com/newsletters/politico-influence/2026/11/30/asia-groups-china-expansion-draws-fire-01185209</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="ZichenWanghere">
+      <div class="meta"><span>08:54</span> ·
+        <a class="who" href="https://x.com/ZichenWanghere" target="_blank"
+           rel="noopener">@ZichenWanghere</a> <span class="cn">Zichen Wang 王子辰</span></div>
+      
+      <div class="ptext seg">Do you remember when you joined X? I don&#39;t #MyXAnniversary<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/ZichenWanghere/status/2127566946032050611" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>08:52</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">this is dark<a href="https://x.com/jordanschneider/status/2127566542111936583" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/lennysan/status/2127550878064554290" target="_blank" rel="noopener">@lennysan</a>By popular request, the most mentioned fiction books</blockquote></div>
+      
+    </li>
+    
+  </ul>
+</section>
+
+
+<footer>
+  <span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span>
+</footer>
+
+<script>
+  (function () {
+    var active = "";   // "" = 全部
+    var chips = document.querySelectorAll("#chips .chip");
+    function apply() {
+      document.querySelectorAll("ul.posts li").forEach(function (li) {
+        li.style.display = (!active || li.dataset.handle === active) ? "" : "none";
+      });
+      document.querySelectorAll("section.day").forEach(function (sec) {
+        var any = Array.prototype.some.call(
+          sec.querySelectorAll("li"), function (li) { return li.style.display !== "none"; });
+        sec.style.display = any ? "" : "none";
+      });
+      chips.forEach(function (c) {
+        c.classList.toggle("on", c.dataset.handle === active);
+      });
+    }
+    chips.forEach(function (c) {
+      c.addEventListener("click", function () {
+        active = (active === c.dataset.handle) ? "" : c.dataset.handle;
+        apply();
+      });
+    });
+  })();
+  /* theme + language toggles: same contract as the main site; the tab
+     title is the one string CSS can't swap */
+  (function () {
+    var root = document.documentElement;
+    var themeBtn = document.getElementById("themeToggle");
+    if (themeBtn) themeBtn.addEventListener("click", function () {
+      var toLight = root.getAttribute("data-theme") !== "light";
+      if (toLight) root.setAttribute("data-theme", "light");
+      else root.removeAttribute("data-theme");
+      try { localStorage.setItem("ttt-theme", toLight ? "light" : "dark"); }
+      catch (e) {}
+    });
+    var TITLE_EN = "ChinaX \u00b7 2026-12 (experimental)";
+    var TITLE_ZH = "\u574a\u95f4 \u00b7 2026-12 (experimental)";
+    function applyTitle() {
+      document.title = root.getAttribute("data-lang") === "zh" ? TITLE_ZH : TITLE_EN;
+    }
+    applyTitle();
+    var langBtn = document.getElementById("langToggle");
+    if (langBtn) langBtn.addEventListener("click", function () {
+      var toZh = root.getAttribute("data-lang") !== "zh";
+      if (toZh) { root.setAttribute("data-lang", "zh"); root.lang = "zh-Hans"; }
+      else { root.removeAttribute("data-lang"); root.lang = "en"; }
+      try { localStorage.setItem("ttt-lang", toZh ? "zh" : "en"); } catch (e) {}
+      applyTitle();
+    });
+  })();
+</script>
+</body>
+</html>
