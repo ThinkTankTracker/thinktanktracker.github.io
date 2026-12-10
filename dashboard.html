@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Think Tank Tracker — dashboard</title>
+<meta name="description" content="Publication analytics for the Think Tank Tracker — output trends, themes, and most active sources across the tracked institutions.">
+<link rel="canonical" href="https://thinktanktracker.github.io/dashboard.html">
+<meta property="og:url" content="https://thinktanktracker.github.io/dashboard.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Think Tank Tracker">
+<meta property="og:title" content="Think Tank Tracker — Dashboard">
+<meta property="og:description" content="Publication analytics for the Think Tank Tracker — output trends, themes, and most active sources across the tracked institutions.">
+<meta property="og:image" content="https://thinktanktracker.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Think Tank Tracker">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Think Tank Tracker" href="feed.xml">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0d1117; --panel: #161b22;
+    --line: #21262d; --line-2: #30363d;
+    --ink: #e6edf3; --soft: #b7bfc7; --muted: #9198a1;
+    --accent: #4cc9f0; --accent-dim: #1f6f8b; --star: #f0b72f;
+    --shadow: 0 6px 18px rgba(0,0,0,.35);
+    --cjk: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei",
+           "Noto Sans CJK SC", "Noto Sans SC";
+    --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New",
+            var(--cjk), monospace;
+    --sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+            var(--cjk), sans-serif;
+  }
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f6f8fa; --panel: #ffffff;
+    --line: #d8dee4; --line-2: #afb8c1;
+    --ink: #1f2328; --soft: #424a53; --muted: #656d76;
+    --accent: #077799; --accent-dim: #9ecfe0; --star: #9a6700;
+    --shadow: 0 6px 18px rgba(31,35,40,.12);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scrollbar-gutter: stable; }
+  body { font-family: var(--sans); font-size: 15px; line-height: 1.55;
+         color: var(--ink); background: var(--bg); overflow-x: clip; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 24px 80px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  :root:not([data-lang="zh"]) .t-zh { display: none; }
+  :root[data-lang="zh"] .t-en { display: none; }
+  :root[data-lang="zh"] .stat .k, :root[data-lang="zh"] .panel-sub,
+  :root[data-lang="zh"] .panel-note, :root[data-lang="zh"] .cell-h .name,
+  :root[data-lang="zh"] .disclose { font-size: 12px; }
+
+  h1 { font-size: 27px; font-weight: 650; letter-spacing: -.01em; margin: 0 0 2px; }
+  h1 a { color: inherit; }
+  h1 a:hover { color: var(--accent); text-decoration: none; }
+  .issue { font: 500 15px var(--mono); color: var(--soft); }
+
+  .topnav { position: sticky; top: 0; z-index: 30; display: flex;
+            align-items: center; gap: 22px; margin: 10px 0 0;
+            height: 44px; font: 13.5px var(--mono); letter-spacing: .05em;
+            background: var(--bg);
+            transition: background-color .25s ease, border-color .25s ease,
+                        font-size .2s ease; }
+  .topnav a { color: var(--accent); padding-bottom: 2px;
+              border-bottom: 1px solid transparent; }
+  .topnav a:hover { border-bottom-color: var(--accent); text-decoration: none; }
+  .topnav .here { color: var(--ink); border-bottom: 1px solid var(--line-2);
+                  padding-bottom: 2px; }
+  .topnav .brand { display: none; font: 700 11.5px var(--mono);
+                   letter-spacing: .22em; color: var(--accent);
+                   text-transform: uppercase; margin-right: auto;
+                   white-space: nowrap; padding-bottom: 0; border-bottom: none; }
+  .topnav.stuck { font-size: 14px;
+                  background: color-mix(in srgb, var(--bg) 90%, transparent);
+                  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+                  border-bottom: 1px solid var(--line);
+                  margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+                  padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+  .topnav.stuck .brand { display: inline; animation: brandin .28s ease; }
+  @media (max-width: 560px) { .topnav.stuck .brand { display: none; } }
+  @keyframes brandin { from { opacity: 0; transform: translateY(5px); } }
+  .langtoggle, .themetoggle { font: inherit; letter-spacing: inherit;
+                 color: var(--muted); background: none; border: 0;
+                 cursor: pointer; padding: 2px 0; }
+  .langtoggle { margin-left: auto; }
+  .langtoggle .lt-sep { color: var(--line-2); margin: 0 4px; }
+  :root:not([data-lang="zh"]) .langtoggle .lt-en,
+  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--ink); }
+  :root:not([data-lang="zh"]) .langtoggle:hover .lt-zh,
+  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--accent); }
+  .themetoggle:hover { color: var(--accent); }
+  .themetoggle::before { content: "◐ "; }
+  .themetoggle::after { content: "light"; }
+  :root[data-theme="light"] .themetoggle::after { content: "dark"; }
+  :root[data-lang="zh"] .themetoggle::after { content: "浅色"; }
+  :root[data-lang="zh"][data-theme="light"] .themetoggle::after { content: "深色"; }
+  @media (max-width: 700px) { .themetoggle::after { display: none; } }
+  /* narrow screens: the page links scroll sideways inside the bar while the
+     toggles stay put. The pinned English bar (brand + links + toggles) needs
+     ~890px plus any scrollbar, so the strip takes over below 960px; where
+     everything fits it looks as before. The right padding is the fade lane,
+     so the last link clears the fade once scrolled to the end. */
+  .navlinks { display: contents; }
+  @media (max-width: 960px) {
+    .topnav { white-space: nowrap; }
+    .navlinks { display: flex; align-items: center; gap: inherit; min-width: 0;
+                padding: 4px 16px 4px 0; overflow-x: auto;
+                overscroll-behavior-x: contain; scrollbar-width: none;
+                -webkit-mask-image: linear-gradient(to left, transparent, #000 16px);
+                mask-image: linear-gradient(to left, transparent, #000 16px); }
+    .navlinks::-webkit-scrollbar { display: none; }
+  }
+  @media (max-width: 560px) { .topnav { gap: 16px; } }
+
+  /* masthead strip: KPI tiles + disclosure */
+  .mastmeta { border-bottom: 1px solid var(--line-2); padding-bottom: 18px;
+              margin-bottom: 26px; }
+  .stats { display: flex; align-items: flex-start; gap: 30px; flex-wrap: wrap;
+           margin-top: 18px; }
+  .stat .v { font: 600 22px var(--mono); color: var(--ink); }
+  .stat .v.hi { color: var(--star); }
+  .stat .k { font: 10px var(--mono); letter-spacing: .14em; text-transform: uppercase;
+             color: var(--muted); margin-top: 2px; }
+  a.stat:hover { text-decoration: none; }
+  a.stat:hover .k { color: var(--accent); }
+  .stat .meter { width: 64px; height: 3px; margin-top: 6px; border-radius: 2px;
+                 background: color-mix(in srgb, var(--star) 22%, transparent); }
+  .stat .meter span { display: block; height: 100%; border-radius: 2px;
+                      background: var(--star); }
+  .disclose { font: 11px var(--mono); color: var(--muted); margin-top: 14px; }
+
+  /* panels */
+  .grid-2 { display: grid; grid-template-columns: 2fr 1fr; gap: 14px;
+            margin-bottom: 14px; }
+  .grid-h { display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+            margin-bottom: 14px; }
+  .panel { background: var(--panel); border: 1px solid var(--line);
+           border-radius: 8px; padding: 14px 16px 12px; min-width: 0; }
+  .panel-h { font: 700 13px var(--mono); letter-spacing: .12em;
+             text-transform: uppercase; color: var(--ink);
+             padding-left: 9px; border-left: 3px solid var(--accent);
+             display: flex; align-items: baseline; gap: 10px; }
+  .panel-h .cnt { color: var(--muted); letter-spacing: 0; font-size: 11px;
+                  font-weight: 500; }
+  .panel-sub { font: 11px var(--mono); color: var(--muted);
+               margin: 4px 0 12px 12px; }
+  .panel-note { font: 10px var(--mono); color: var(--muted); margin-top: 8px; }
+  .panel svg { display: block; width: 100%; height: auto; }
+
+  /* svg marks: CSS vars keep every mark theme-correct in both schemes */
+  .col { fill: var(--accent); opacity: .32; }
+  .col.prov { opacity: .14; }
+  .ln-halo { stroke: var(--panel); stroke-width: 5; fill: none;
+             stroke-linejoin: round; stroke-linecap: round; }
+  .gl { stroke: var(--line); stroke-width: 1; }
+  .refline { stroke: var(--line-2); stroke-width: 1; }
+  .ax { font: 9px var(--mono); fill: var(--muted); }
+  .vlab { font: 600 10px var(--mono); fill: var(--soft); }
+  .ln { stroke: var(--accent); stroke-width: 2; fill: none;
+        stroke-linejoin: round; stroke-linecap: round; }
+  .ar { fill: var(--accent); opacity: .1; }
+  .dot { fill: var(--accent); stroke: var(--panel); stroke-width: 2; }
+  .hit { fill: transparent; outline: none; }
+  .hit:focus-visible { stroke: var(--accent-dim); stroke-width: 1; }
+
+  /* theme small multiples */
+  .cells { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 18px; }
+  .cell { min-width: 0; }
+  .cell-h { display: flex; justify-content: space-between; align-items: baseline;
+            font: 11px var(--mono); margin-bottom: 2px; }
+  .cell-h .name { letter-spacing: .1em; text-transform: uppercase;
+                  color: var(--soft); white-space: nowrap; overflow: hidden;
+                  text-overflow: ellipsis; }
+  .cell-h .n { color: var(--muted); }
+
+  /* china panel */
+  .china-recent { display: flex; gap: 26px; margin-top: 10px; }
+
+  /* source / tag bar rows (the site's facet-row idiom) */
+  .brow { position: relative; display: flex; align-items: baseline; gap: 8px;
+          padding: 4px 8px; border-radius: 4px; font: 12px var(--mono);
+          color: var(--soft); overflow: hidden; }
+  .brow .fill { position: absolute; left: 0; top: 0; bottom: 0;
+                background: color-mix(in srgb, var(--accent) 8%, transparent);
+                border-radius: 4px; pointer-events: none; }
+  .brow .name { position: relative; flex: 1; white-space: nowrap;
+                overflow: hidden; text-overflow: ellipsis; }
+  .brow .n { position: relative; color: var(--muted); }
+  .brow .star { position: relative; font-size: 10.5px; color: var(--muted); }
+  .brow .star .s { color: var(--star); }
+  a.brow { color: var(--soft); }
+  a.brow:hover { color: var(--accent); background: var(--panel);
+                 text-decoration: none; }
+  .rowfoot { font: 11px var(--mono); color: var(--muted); margin: 8px 8px 0; }
+  .rowfoot a { letter-spacing: .02em; }
+
+  /* tooltip layer (shared) */
+  .tip { position: fixed; z-index: 40; background: var(--panel);
+         border: 1px solid var(--line-2); border-radius: 6px;
+         padding: 5px 9px; font: 11px var(--mono); color: var(--ink);
+         box-shadow: var(--shadow); pointer-events: none; opacity: 0;
+         transition: opacity .1s ease; white-space: nowrap; }
+  .tip.show { opacity: 1; }
+
+  footer { margin-top: 42px; border-top: 1px solid var(--line); padding-top: 14px;
+           font: 11px var(--mono); color: var(--muted); display: flex; gap: 16px;
+           flex-wrap: wrap; }
+  footer .geninfo { margin-left: auto; }
+
+  @media (max-width: 900px) {
+    .grid-2, .grid-h { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 700px) {
+    .cells { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @view-transition { navigation: auto; }
+  h1 { view-transition-name: ttt-title; }
+  .topnav { view-transition-name: ttt-nav; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important;
+                             transition: none !important; }
+    ::view-transition-group(*), ::view-transition-old(*),
+    ::view-transition-new(*) { animation: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+<script>
+  /* pre-paint: a stored choice wins; otherwise follow the OS scheme, live */
+  (function () {
+    var root = document.documentElement;
+    var mq = window.matchMedia && matchMedia("(prefers-color-scheme: light)");
+    function stored() {
+      try { var t = localStorage.getItem("ttt-theme"); } catch (e) { return null; }
+      return t === "light" || t === "dark" ? t : null;
+    }
+    function apply() {
+      var t = stored() || (mq && mq.matches ? "light" : "dark");
+      if (t === "light") root.setAttribute("data-theme", "light");
+      else root.removeAttribute("data-theme");
+    }
+    apply();
+    if (mq && mq.addEventListener)
+      mq.addEventListener("change", function () { if (!stored()) apply(); });
+  })();
+  /* pre-paint, language: param > stored > visit > browser language */
+  (function () {
+    var root = document.documentElement;
+    var lang = null;
+    try { lang = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+    if (lang === "zh" || lang === "en") {
+      try { sessionStorage.setItem("ttt-lang-visit", lang); } catch (e) {}
+    } else {
+      try { lang = localStorage.getItem("ttt-lang"); } catch (e) { lang = null; }
+      if (lang !== "zh" && lang !== "en") {
+        try { lang = sessionStorage.getItem("ttt-lang-visit"); } catch (e) { lang = null; }
+      }
+      if (lang !== "zh" && lang !== "en") {
+        var prefs = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < prefs.length; i++) {
+          if (/^zh/i.test(prefs[i])) { lang = "zh"; break; }
+          if (/^en/i.test(prefs[i])) { break; }
+        }
+      }
+    }
+    if (lang === "zh") { root.setAttribute("data-lang", "zh"); root.lang = "zh-Hans"; }
+  })();
+</script>
+</head>
+<body>
+
+
+<div class="wrap">
+
+  <header class="masthead">
+    <h1><a href="index.html">Think Tank Tracker</a></h1>
+    <div class="issue"><span class="t-en">dashboard · data through 2026-12-10</span><span class="t-zh">统计面板 · 数据截至 2026-12-10</span></div>
+  </header>
+  <div id="navSentinel"></div>
+  <nav class="topnav" id="topnav">
+    <a class="brand" href="index.html">Think Tank Tracker</a>
+    <div class="navlinks">
+      <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+      <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+      <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+      <span class="here"><span class="t-en">dashboard</span><span class="t-zh">统计</span></span>
+      <a href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
+      <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+    </div>
+    <button type="button" class="langtoggle" id="langToggle"
+            aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button>
+    <button type="button" class="themetoggle" id="themeToggle"
+            aria-label="switch color theme"></button>
+  </nav>
+
+  <div class="mastmeta">
+    <div class="stats">
+      <a class="stat" href="all-items.html"><div class="v">6,955</div><div class="k"><span class="t-en">items tracked</span><span class="t-zh">累计收录</span></div></a>
+      <div class="stat"><div class="v">1,181</div><div class="k"><span class="t-en">last 4 weeks</span><span class="t-zh">近4周</span></div></div>
+      <a class="stat" href="about.html"><div class="v">25</div><div class="k"><span class="t-en">sources</span><span class="t-zh">来源</span></div></a>
+      <div class="stat"><div class="v hi">1,279</div><div class="k"><span class="t-en">top reads · 18%</span><span class="t-zh">精选 · 18%</span></div>
+        <div class="meter"><span style="width: 18%"></span></div>
+      </div>
+    </div>
+    <div class="disclose"><span class="t-en">All figures count items tracked on this site — press mentions excluded.</span><span class="t-zh">所有统计以本站收录条目为准（不含媒体报道）。</span></div>
+  </div>
+
+  <section class="grid-2">
+    <div class="panel">
+      <h2 class="panel-h"><span class="t-en">daily output</span><span class="t-zh">每日产出</span><span class="cnt"><span class="t-en">7-day avg 48/day</span><span class="t-zh">7日均值 48 条/日</span></span></h2>
+      <div class="panel-sub"><span class="t-en">items per day, by publication date · line: 7-day average · last 4 weeks</span><span class="t-zh">每日条目数，按发布日期 · 折线为7日均值 · 近4周</span></div>
+      <svg viewBox="0 0 640 190" role="img"
+           aria-label="Daily items published over the last 4 weeks, with a 7-day average line">
+        
+        <line class="gl" x1="34" x2="634" y1="164.0" y2="164.0"/>
+        <text class="ax" x="28" y="167.0" text-anchor="end">0</text>
+        
+        <line class="gl" x1="34" x2="634" y1="88.0" y2="88.0"/>
+        <text class="ax" x="28" y="91.0" text-anchor="end">40</text>
+        
+        <line class="gl" x1="34" x2="634" y1="12.0" y2="12.0"/>
+        <text class="ax" x="28" y="15.0" text-anchor="end">80</text>
+        
+        <path class="col" d="M37.0,164.0 V51.1 Q37.0,48.1 40.0,48.1 H49.4 Q52.4,48.1 52.4,51.1 V164.0 Z"/><path class="col" d="M58.4,164.0 V164.0 Q58.4,162.1 60.3,162.1 H72.0 Q73.9,162.1 73.9,164.0 V164.0 Z"/><path class="col" d="M79.9,164.0 V157.5 Q79.9,154.5 82.9,154.5 H92.3 Q95.3,154.5 95.3,157.5 V164.0 Z"/><path class="col" d="M101.3,164.0 V22.6 Q101.3,19.6 104.3,19.6 H113.7 Q116.7,19.6 116.7,22.6 V164.0 Z"/><path class="col" d="M122.7,164.0 V20.7 Q122.7,17.7 125.7,17.7 H135.1 Q138.1,17.7 138.1,20.7 V164.0 Z"/><path class="col" d="M144.1,164.0 V37.8 Q144.1,34.8 147.1,34.8 H156.6 Q159.6,34.8 159.6,37.8 V164.0 Z"/><path class="col" d="M165.6,164.0 V34.0 Q165.6,31.0 168.6,31.0 H178.0 Q181.0,31.0 181.0,34.0 V164.0 Z"/><path class="col" d="M187.0,164.0 V68.2 Q187.0,65.2 190.0,65.2 H199.4 Q202.4,65.2 202.4,68.2 V164.0 Z"/><path class="col" d="M229.9,164.0 V142.3 Q229.9,139.3 232.9,139.3 H242.3 Q245.3,139.3 245.3,142.3 V164.0 Z"/><path class="col" d="M251.3,164.0 V26.4 Q251.3,23.4 254.3,23.4 H263.7 Q266.7,23.4 266.7,26.4 V164.0 Z"/><path class="col" d="M272.7,164.0 V32.1 Q272.7,29.1 275.7,29.1 H285.1 Q288.1,29.1 288.1,32.1 V164.0 Z"/><path class="col" d="M294.1,164.0 V87.2 Q294.1,84.2 297.1,84.2 H306.6 Q309.6,84.2 309.6,87.2 V164.0 Z"/><path class="col" d="M315.6,164.0 V134.7 Q315.6,131.7 318.6,131.7 H328.0 Q331.0,131.7 331.0,134.7 V164.0 Z"/><path class="col" d="M337.0,164.0 V138.5 Q337.0,135.5 340.0,135.5 H349.4 Q352.4,135.5 352.4,138.5 V164.0 Z"/><path class="col" d="M358.4,164.0 V159.4 Q358.4,156.4 361.4,156.4 H370.9 Q373.9,156.4 373.9,159.4 V164.0 Z"/><path class="col" d="M379.9,164.0 V159.4 Q379.9,156.4 382.9,156.4 H392.3 Q395.3,156.4 395.3,159.4 V164.0 Z"/><path class="col" d="M401.3,164.0 V41.6 Q401.3,38.6 404.3,38.6 H413.7 Q416.7,38.6 416.7,41.6 V164.0 Z"/><path class="col" d="M422.7,164.0 V47.3 Q422.7,44.3 425.7,44.3 H435.1 Q438.1,44.3 438.1,47.3 V164.0 Z"/><path class="col" d="M444.1,164.0 V35.9 Q444.1,32.9 447.1,32.9 H456.6 Q459.6,32.9 459.6,35.9 V164.0 Z"/><path class="col" d="M465.6,164.0 V16.9 Q465.6,13.9 468.6,13.9 H478.0 Q481.0,13.9 481.0,16.9 V164.0 Z"/><path class="col" d="M487.0,164.0 V62.5 Q487.0,59.5 490.0,59.5 H499.4 Q502.4,59.5 502.4,62.5 V164.0 Z"/><path class="col" d="M508.4,164.0 V163.2 Q508.4,160.2 511.4,160.2 H520.9 Q523.9,160.2 523.9,163.2 V164.0 Z"/><path class="col" d="M529.9,164.0 V159.4 Q529.9,156.4 532.9,156.4 H542.3 Q545.3,156.4 545.3,159.4 V164.0 Z"/><path class="col" d="M551.3,164.0 V54.9 Q551.3,51.9 554.3,51.9 H563.7 Q566.7,51.9 566.7,54.9 V164.0 Z"/><path class="col" d="M572.7,164.0 V41.6 Q572.7,38.6 575.7,38.6 H585.1 Q588.1,38.6 588.1,41.6 V164.0 Z"/><path class="col prov" d="M594.1,164.0 V58.7 Q594.1,55.7 597.1,55.7 H606.6 Q609.6,55.7 609.6,58.7 V164.0 Z"/><path class="col prov" d="M615.6,164.0 V146.1 Q615.6,143.1 618.6,143.1 H628.0 Q631.0,143.1 631.0,146.1 V164.0 Z"/>
+        <path class="ln-halo" d="M44.7,84.2 L66.1,84.2 L87.6,83.4 L109.0,82.6 L130.4,77.1 L151.9,69.8 L173.3,66.8 L194.7,69.3 L216.1,69.5 L237.6,67.4 L259.0,67.9 L280.4,69.5 L301.9,76.6 L323.3,91.0 L344.7,101.0 L366.1,99.9 L387.6,102.4 L409.0,104.6 L430.4,106.7 L451.9,99.4 L473.3,82.6 L494.7,71.7 L516.1,72.3 L537.6,72.3 L559.0,74.2 L580.4,73.3"/>
+        <path class="ln" d="M44.7,84.2 L66.1,84.2 L87.6,83.4 L109.0,82.6 L130.4,77.1 L151.9,69.8 L173.3,66.8 L194.7,69.3 L216.1,69.5 L237.6,67.4 L259.0,67.9 L280.4,69.5 L301.9,76.6 L323.3,91.0 L344.7,101.0 L366.1,99.9 L387.6,102.4 L409.0,104.6 L430.4,106.7 L451.9,99.4 L473.3,82.6 L494.7,71.7 L516.1,72.3 L537.6,72.3 L559.0,74.2 L580.4,73.3"/>
+        <circle class="dot" cx="580.4" cy="73.3" r="3.5"/>
+        <text class="ax" x="109.0" y="182" text-anchor="middle">11-16</text><text class="ax" x="259.0" y="182" text-anchor="middle">11-23</text><text class="ax" x="409.0" y="182" text-anchor="middle">11-30</text><text class="ax" x="559.0" y="182" text-anchor="middle">12-07</text>
+        <rect class="hit" tabindex="0" x="34.0" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 13 — 61 items · 7-day avg 42.0&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月13日 — 61 条 · 7日均值 42.0&lt;/span&gt;"/><rect class="hit" tabindex="0" x="55.4" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 14 — 1 items · 7-day avg 42.0&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月14日 — 1 条 · 7日均值 42.0&lt;/span&gt;"/><rect class="hit" tabindex="0" x="76.9" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 15 — 5 items · 7-day avg 42.4&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月15日 — 5 条 · 7日均值 42.4&lt;/span&gt;"/><rect class="hit" tabindex="0" x="98.3" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 16 — 76 items · 7-day avg 42.9&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月16日 — 76 条 · 7日均值 42.9&lt;/span&gt;"/><rect class="hit" tabindex="0" x="119.7" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 17 — 77 items · 7-day avg 45.7&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月17日 — 77 条 · 7日均值 45.7&lt;/span&gt;"/><rect class="hit" tabindex="0" x="141.1" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 18 — 68 items · 7-day avg 49.6&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月18日 — 68 条 · 7日均值 49.6&lt;/span&gt;"/><rect class="hit" tabindex="0" x="162.6" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 19 — 70 items · 7-day avg 51.1&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月19日 — 70 条 · 7日均值 51.1&lt;/span&gt;"/><rect class="hit" tabindex="0" x="184.0" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 20 — 52 items · 7-day avg 49.9&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月20日 — 52 条 · 7日均值 49.9&lt;/span&gt;"/><rect class="hit" tabindex="0" x="205.4" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 21 — 0 items · 7-day avg 49.7&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月21日 — 0 条 · 7日均值 49.7&lt;/span&gt;"/><rect class="hit" tabindex="0" x="226.9" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 22 — 13 items · 7-day avg 50.9&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月22日 — 13 条 · 7日均值 50.9&lt;/span&gt;"/><rect class="hit" tabindex="0" x="248.3" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 23 — 74 items · 7-day avg 50.6&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月23日 — 74 条 · 7日均值 50.6&lt;/span&gt;"/><rect class="hit" tabindex="0" x="269.7" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 24 — 71 items · 7-day avg 49.7&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月24日 — 71 条 · 7日均值 49.7&lt;/span&gt;"/><rect class="hit" tabindex="0" x="291.1" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 25 — 42 items · 7-day avg 46.0&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月25日 — 42 条 · 7日均值 46.0&lt;/span&gt;"/><rect class="hit" tabindex="0" x="312.6" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 26 — 17 items · 7-day avg 38.4&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月26日 — 17 条 · 7日均值 38.4&lt;/span&gt;"/><rect class="hit" tabindex="0" x="334.0" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 27 — 15 items · 7-day avg 33.1&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月27日 — 15 条 · 7日均值 33.1&lt;/span&gt;"/><rect class="hit" tabindex="0" x="355.4" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 28 — 4 items · 7-day avg 33.7&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月28日 — 4 条 · 7日均值 33.7&lt;/span&gt;"/><rect class="hit" tabindex="0" x="376.9" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 29 — 4 items · 7-day avg 32.4&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月29日 — 4 条 · 7日均值 32.4&lt;/span&gt;"/><rect class="hit" tabindex="0" x="398.3" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Nov 30 — 66 items · 7-day avg 31.3&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月30日 — 66 条 · 7日均值 31.3&lt;/span&gt;"/><rect class="hit" tabindex="0" x="419.7" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 1 — 63 items · 7-day avg 30.1&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月1日 — 63 条 · 7日均值 30.1&lt;/span&gt;"/><rect class="hit" tabindex="0" x="441.1" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 2 — 69 items · 7-day avg 34.0&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月2日 — 69 条 · 7日均值 34.0&lt;/span&gt;"/><rect class="hit" tabindex="0" x="462.6" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 3 — 79 items · 7-day avg 42.9&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月3日 — 79 条 · 7日均值 42.9&lt;/span&gt;"/><rect class="hit" tabindex="0" x="484.0" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 4 — 55 items · 7-day avg 48.6&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月4日 — 55 条 · 7日均值 48.6&lt;/span&gt;"/><rect class="hit" tabindex="0" x="505.4" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 5 — 2 items · 7-day avg 48.3&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月5日 — 2 条 · 7日均值 48.3&lt;/span&gt;"/><rect class="hit" tabindex="0" x="526.9" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 6 — 4 items · 7-day avg 48.3&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月6日 — 4 条 · 7日均值 48.3&lt;/span&gt;"/><rect class="hit" tabindex="0" x="548.3" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 7 — 59 items · 7-day avg 47.3&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月7日 — 59 条 · 7日均值 47.3&lt;/span&gt;"/><rect class="hit" tabindex="0" x="569.7" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 8 — 66 items · 7-day avg 47.7&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月8日 — 66 条 · 7日均值 47.7&lt;/span&gt;"/><rect class="hit" tabindex="0" x="591.1" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 9 — 57 items, still filling in&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月9日 — 57 条（补录中）&lt;/span&gt;"/><rect class="hit" tabindex="0" x="612.6" y="12" width="21.4" height="152" data-tip="&lt;span class=&#34;t-en&#34;&gt;Dec 10 — 11 items, still filling in&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;12月10日 — 11 条（补录中）&lt;/span&gt;"/>
+      </svg>
+      <div class="panel-note"><span class="t-en">dimmed bars: the most recent days are still filling in</span><span class="t-zh">浅色柱：近几日数据仍在补录</span></div>
+    </div>
+    <div class="panel">
+      <h2 class="panel-h"><span class="t-en">china focus</span><span class="t-zh">中国专题</span></h2>
+      <div class="panel-sub"><span class="t-en">weekly share of items in the China theme</span><span class="t-zh">中国主题条目的每周占比</span></div>
+      <svg viewBox="0 0 340 170" role="img"
+           aria-label="Weekly share of China-theme items">
+        
+        <line class="gl" x1="30" x2="304" y1="150.0" y2="150.0"/>
+        <text class="ax" x="24" y="153.0" text-anchor="end">0%</text>
+        
+        <line class="gl" x1="30" x2="304" y1="84.7" y2="84.7"/>
+        <text class="ax" x="24" y="87.7" text-anchor="end">12%</text>
+        
+        <line class="gl" x1="30" x2="304" y1="14.0" y2="14.0"/>
+        <text class="ax" x="24" y="17.0" text-anchor="end">25%</text>
+        
+        <line class="refline" x1="30" x2="304" y1="63.0" y2="63.0"/>
+        
+        <text class="ax t-en" x="308" y="66.0">avg</text>
+        <text class="ax t-zh" x="308" y="66.0">均值</text>
+        <path class="ln" d="M30.0,68.4 L54.9,24.9 L79.8,68.4 L104.7,68.4 L129.6,73.8 L154.5,79.3 L179.5,73.8 L204.4,79.3 L229.3,46.6 L254.2,52.1 L279.1,14.0 L304.0,73.8"/>
+        <circle class="dot" cx="304.0" cy="73.8" r="3.5"/>
+        <text class="vlab" x="311.0" y="76.8">14%</text>
+        <text class="ax" x="30" y="164">09-14</text>
+        <text class="ax" x="304" y="164" text-anchor="end">11-30</text>
+        <rect class="hit" tabindex="0" x="17.5" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Sep 14 — 15% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;9月14日当周 — 中国主题 15%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="42.5" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Sep 21 — 23% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;9月21日当周 — 中国主题 23%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="67.4" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Sep 28 — 15% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;9月28日当周 — 中国主题 15%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="92.3" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Oct 5 — 15% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;10月5日当周 — 中国主题 15%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="117.2" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Oct 12 — 14% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;10月12日当周 — 中国主题 14%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="142.1" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Oct 19 — 13% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;10月19日当周 — 中国主题 13%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="167.0" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Oct 26 — 14% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;10月26日当周 — 中国主题 14%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="191.9" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Nov 2 — 13% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月2日当周 — 中国主题 13%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="216.8" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Nov 9 — 19% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月9日当周 — 中国主题 19%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="241.7" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Nov 16 — 18% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月16日当周 — 中国主题 18%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="266.6" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Nov 23 — 25% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月23日当周 — 中国主题 25%&lt;/span&gt;"/><rect class="hit" tabindex="0" x="291.5" y="14" width="24.9" height="136" data-tip="&lt;span class=&#34;t-en&#34;&gt;wk of Nov 30 — 14% China&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;11月30日当周 — 中国主题 14%&lt;/span&gt;"/>
+      </svg>
+      <div class="china-recent">
+        <div class="stat"><div class="v">18%</div><div class="k"><span class="t-en">last 4 weeks</span><span class="t-zh">近4周占比</span></div></div>
+        <div class="stat"><div class="v">16%</div><div class="k"><span class="t-en">12-week average</span><span class="t-zh">近12周均值</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" style="margin-bottom: 14px;">
+    <h2 class="panel-h"><span class="t-en">themes over time</span><span class="t-zh">主题走势</span><span class="cnt"><span class="t-en">12 complete weeks</span><span class="t-zh">近 12 个完整周</span></span></h2>
+    <div class="panel-sub"><span class="t-en">weekly items per theme · shared scale · ordered by total</span><span class="t-zh">各主题每周条目数 · 同一坐标 · 按累计量排序</span></div>
+    <div class="cells">
+      
+      <div class="cell">
+        <div class="cell-h"><span class="name" title="Geopolitics"><span class="t-en">Geopolitics</span><span class="t-zh">地缘政治</span></span><span class="n">1150</span></div>
+        <svg viewBox="0 0 160 52" role="img" aria-label="Geopolitics weekly trend">
+          <path class="ar" d="M4.0,21.8 L17.5,22.8 L30.9,20.7 L44.4,28.6 L57.8,25.4 L71.3,16.5 L84.7,20.2 L98.2,13.9 L111.6,20.7 L125.1,19.6 L138.5,37.5 L152.0,25.9 L152.0,48.0 L4.0,48.0 Z"/>
+          <path class="ln" d="M4.0,21.8 L17.5,22.8 L30.9,20.7 L44.4,28.6 L57.8,25.4 L71.3,16.5 L84.7,20.2 L98.2,13.9 L111.6,20.7 L125.1,19.6 L138.5,37.5 L152.0,25.9"/>
+          <circle class="dot" cx="152.0" cy="25.9" r="3"/>
+          <rect class="hit" tabindex="0" x="-2.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Sep 14: 50&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 9月14日当周: 50 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="10.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Sep 21: 48&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 9月21日当周: 48 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="24.2" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Sep 28: 52&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 9月28日当周: 52 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="37.6" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Oct 5: 37&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 10月5日当周: 37 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="51.1" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Oct 12: 43&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 10月12日当周: 43 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="64.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Oct 19: 60&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 10月19日当周: 60 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="78.0" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Oct 26: 53&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 10月26日当周: 53 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="91.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Nov 2: 65&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 11月2日当周: 65 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="104.9" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Nov 9: 52&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 11月9日当周: 52 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="118.4" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Nov 16: 54&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 11月16日当周: 54 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="131.8" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Nov 23: 20&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 11月23日当周: 20 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="145.3" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Geopolitics — wk of Nov 30: 42&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;地缘政治 — 11月30日当周: 42 条&lt;/span&gt;"/>
+        </svg>
+      </div>
+      
+      <div class="cell">
+        <div class="cell-h"><span class="name" title="China"><span class="t-en">China</span><span class="t-zh">中国</span></span><span class="n">1122</span></div>
+        <svg viewBox="0 0 160 52" role="img" aria-label="China weekly trend">
+          <path class="ar" d="M4.0,21.8 L17.5,9.7 L30.9,20.7 L44.4,24.9 L57.8,27.5 L71.3,27.5 L84.7,24.4 L98.2,27.5 L111.6,19.1 L125.1,14.4 L138.5,18.6 L152.0,23.9 L152.0,48.0 L4.0,48.0 Z"/>
+          <path class="ln" d="M4.0,21.8 L17.5,9.7 L30.9,20.7 L44.4,24.9 L57.8,27.5 L71.3,27.5 L84.7,24.4 L98.2,27.5 L111.6,19.1 L125.1,14.4 L138.5,18.6 L152.0,23.9"/>
+          <circle class="dot" cx="152.0" cy="23.9" r="3"/>
+          <rect class="hit" tabindex="0" x="-2.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Sep 14: 50&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 9月14日当周: 50 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="10.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Sep 21: 73&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 9月21日当周: 73 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="24.2" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Sep 28: 52&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 9月28日当周: 52 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="37.6" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Oct 5: 44&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 10月5日当周: 44 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="51.1" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Oct 12: 39&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 10月12日当周: 39 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="64.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Oct 19: 39&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 10月19日当周: 39 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="78.0" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Oct 26: 45&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 10月26日当周: 45 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="91.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Nov 2: 39&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 11月2日当周: 39 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="104.9" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Nov 9: 55&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 11月9日当周: 55 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="118.4" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Nov 16: 64&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 11月16日当周: 64 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="131.8" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Nov 23: 56&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 11月23日当周: 56 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="145.3" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;China — wk of Nov 30: 46&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;中国 — 11月30日当周: 46 条&lt;/span&gt;"/>
+        </svg>
+      </div>
+      
+      <div class="cell">
+        <div class="cell-h"><span class="name" title="Global Macro"><span class="t-en">Global Macro</span><span class="t-zh">全球宏观</span></span><span class="n">1058</span></div>
+        <svg viewBox="0 0 160 52" role="img" aria-label="Global Macro weekly trend">
+          <path class="ar" d="M4.0,21.2 L17.5,27.5 L30.9,19.1 L44.4,20.2 L57.8,29.1 L71.3,27.0 L84.7,17.0 L98.2,27.0 L111.6,23.3 L125.1,23.3 L138.5,28.6 L152.0,9.1 L152.0,48.0 L4.0,48.0 Z"/>
+          <path class="ln" d="M4.0,21.2 L17.5,27.5 L30.9,19.1 L44.4,20.2 L57.8,29.1 L71.3,27.0 L84.7,17.0 L98.2,27.0 L111.6,23.3 L125.1,23.3 L138.5,28.6 L152.0,9.1"/>
+          <circle class="dot" cx="152.0" cy="9.1" r="3"/>
+          <rect class="hit" tabindex="0" x="-2.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Sep 14: 51&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 9月14日当周: 51 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="10.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Sep 21: 39&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 9月21日当周: 39 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="24.2" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Sep 28: 55&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 9月28日当周: 55 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="37.6" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Oct 5: 53&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 10月5日当周: 53 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="51.1" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Oct 12: 36&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 10月12日当周: 36 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="64.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Oct 19: 40&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 10月19日当周: 40 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="78.0" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Oct 26: 59&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 10月26日当周: 59 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="91.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Nov 2: 40&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 11月2日当周: 40 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="104.9" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Nov 9: 47&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 11月9日当周: 47 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="118.4" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Nov 16: 47&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 11月16日当周: 47 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="131.8" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Nov 23: 37&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 11月23日当周: 37 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="145.3" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Global Macro — wk of Nov 30: 74&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;全球宏观 — 11月30日当周: 74 条&lt;/span&gt;"/>
+        </svg>
+      </div>
+      
+      <div class="cell">
+        <div class="cell-h"><span class="name" title="Tech"><span class="t-en">Tech</span><span class="t-zh">科技</span></span><span class="n">754</span></div>
+        <svg viewBox="0 0 160 52" role="img" aria-label="Tech weekly trend">
+          <path class="ar" d="M4.0,24.9 L17.5,29.6 L30.9,29.1 L44.4,29.6 L57.8,30.1 L71.3,29.6 L84.7,28.1 L98.2,30.1 L111.6,33.8 L125.1,24.4 L138.5,35.9 L152.0,28.1 L152.0,48.0 L4.0,48.0 Z"/>
+          <path class="ln" d="M4.0,24.9 L17.5,29.6 L30.9,29.1 L44.4,29.6 L57.8,30.1 L71.3,29.6 L84.7,28.1 L98.2,30.1 L111.6,33.8 L125.1,24.4 L138.5,35.9 L152.0,28.1"/>
+          <circle class="dot" cx="152.0" cy="28.1" r="3"/>
+          <rect class="hit" tabindex="0" x="-2.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Sep 14: 44&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 9月14日当周: 44 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="10.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Sep 21: 35&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 9月21日当周: 35 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="24.2" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Sep 28: 36&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 9月28日当周: 36 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="37.6" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Oct 5: 35&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 10月5日当周: 35 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="51.1" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Oct 12: 34&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 10月12日当周: 34 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="64.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Oct 19: 35&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 10月19日当周: 35 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="78.0" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Oct 26: 38&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 10月26日当周: 38 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="91.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Nov 2: 34&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 11月2日当周: 34 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="104.9" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Nov 9: 27&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 11月9日当周: 27 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="118.4" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Nov 16: 45&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 11月16日当周: 45 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="131.8" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Nov 23: 23&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 11月23日当周: 23 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="145.3" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Tech — wk of Nov 30: 38&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;科技 — 11月30日当周: 38 条&lt;/span&gt;"/>
+        </svg>
+      </div>
+      
+      <div class="cell">
+        <div class="cell-h"><span class="name" title="Trade"><span class="t-en">Trade</span><span class="t-zh">贸易</span></span><span class="n">682</span></div>
+        <svg viewBox="0 0 160 52" role="img" aria-label="Trade weekly trend">
+          <path class="ar" d="M4.0,31.7 L17.5,33.8 L30.9,30.1 L44.4,27.5 L57.8,35.9 L71.3,32.8 L84.7,31.7 L98.2,34.4 L111.6,30.1 L125.1,30.7 L138.5,37.0 L152.0,30.1 L152.0,48.0 L4.0,48.0 Z"/>
+          <path class="ln" d="M4.0,31.7 L17.5,33.8 L30.9,30.1 L44.4,27.5 L57.8,35.9 L71.3,32.8 L84.7,31.7 L98.2,34.4 L111.6,30.1 L125.1,30.7 L138.5,37.0 L152.0,30.1"/>
+          <circle class="dot" cx="152.0" cy="30.1" r="3"/>
+          <rect class="hit" tabindex="0" x="-2.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Sep 14: 31&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 9月14日当周: 31 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="10.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Sep 21: 27&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 9月21日当周: 27 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="24.2" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Sep 28: 34&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 9月28日当周: 34 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="37.6" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Oct 5: 39&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 10月5日当周: 39 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="51.1" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Oct 12: 23&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 10月12日当周: 23 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="64.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Oct 19: 29&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 10月19日当周: 29 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="78.0" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Oct 26: 31&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 10月26日当周: 31 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="91.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Nov 2: 26&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 11月2日当周: 26 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="104.9" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Nov 9: 34&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 11月9日当周: 34 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="118.4" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Nov 16: 33&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 11月16日当周: 33 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="131.8" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Nov 23: 21&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 11月23日当周: 21 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="145.3" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Trade — wk of Nov 30: 34&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;贸易 — 11月30日当周: 34 条&lt;/span&gt;"/>
+        </svg>
+      </div>
+      
+      <div class="cell">
+        <div class="cell-h"><span class="name" title="US Macro"><span class="t-en">US Macro</span><span class="t-zh">美国宏观</span></span><span class="n">615</span></div>
+        <svg viewBox="0 0 160 52" role="img" aria-label="US Macro weekly trend">
+          <path class="ar" d="M4.0,33.3 L17.5,35.9 L30.9,28.1 L44.4,33.8 L57.8,31.2 L71.3,26.5 L84.7,34.4 L98.2,29.6 L111.6,38.6 L125.1,23.3 L138.5,38.6 L152.0,32.2 L152.0,48.0 L4.0,48.0 Z"/>
+          <path class="ln" d="M4.0,33.3 L17.5,35.9 L30.9,28.1 L44.4,33.8 L57.8,31.2 L71.3,26.5 L84.7,34.4 L98.2,29.6 L111.6,38.6 L125.1,23.3 L138.5,38.6 L152.0,32.2"/>
+          <circle class="dot" cx="152.0" cy="32.2" r="3"/>
+          <rect class="hit" tabindex="0" x="-2.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Sep 14: 28&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 9月14日当周: 28 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="10.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Sep 21: 23&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 9月21日当周: 23 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="24.2" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Sep 28: 38&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 9月28日当周: 38 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="37.6" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Oct 5: 27&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 10月5日当周: 27 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="51.1" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Oct 12: 32&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 10月12日当周: 32 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="64.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Oct 19: 41&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 10月19日当周: 41 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="78.0" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Oct 26: 26&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 10月26日当周: 26 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="91.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Nov 2: 35&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 11月2日当周: 35 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="104.9" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Nov 9: 18&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 11月9日当周: 18 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="118.4" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Nov 16: 47&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 11月16日当周: 47 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="131.8" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Nov 23: 18&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 11月23日当周: 18 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="145.3" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;US Macro — wk of Nov 30: 30&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;美国宏观 — 11月30日当周: 30 条&lt;/span&gt;"/>
+        </svg>
+      </div>
+      
+      <div class="cell">
+        <div class="cell-h"><span class="name" title="Energy"><span class="t-en">Energy</span><span class="t-zh">能源</span></span><span class="n">214</span></div>
+        <svg viewBox="0 0 160 52" role="img" aria-label="Energy weekly trend">
+          <path class="ar" d="M4.0,42.8 L17.5,39.6 L30.9,42.2 L44.4,43.8 L57.8,40.6 L71.3,43.3 L84.7,41.7 L98.2,45.4 L111.6,45.4 L125.1,44.3 L138.5,42.8 L152.0,43.3 L152.0,48.0 L4.0,48.0 Z"/>
+          <path class="ln" d="M4.0,42.8 L17.5,39.6 L30.9,42.2 L44.4,43.8 L57.8,40.6 L71.3,43.3 L84.7,41.7 L98.2,45.4 L111.6,45.4 L125.1,44.3 L138.5,42.8 L152.0,43.3"/>
+          <circle class="dot" cx="152.0" cy="43.3" r="3"/>
+          <rect class="hit" tabindex="0" x="-2.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Sep 14: 10&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 9月14日当周: 10 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="10.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Sep 21: 16&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 9月21日当周: 16 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="24.2" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Sep 28: 11&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 9月28日当周: 11 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="37.6" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Oct 5: 8&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 10月5日当周: 8 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="51.1" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Oct 12: 14&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 10月12日当周: 14 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="64.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Oct 19: 9&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 10月19日当周: 9 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="78.0" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Oct 26: 12&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 10月26日当周: 12 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="91.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Nov 2: 5&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 11月2日当周: 5 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="104.9" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Nov 9: 5&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 11月9日当周: 5 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="118.4" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Nov 16: 7&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 11月16日当周: 7 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="131.8" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Nov 23: 10&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 11月23日当周: 10 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="145.3" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Energy — wk of Nov 30: 9&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;能源 — 11月30日当周: 9 条&lt;/span&gt;"/>
+        </svg>
+      </div>
+      
+      <div class="cell">
+        <div class="cell-h"><span class="name" title="Other"><span class="t-en">Other</span><span class="t-zh">其他</span></span><span class="n">1360</span></div>
+        <svg viewBox="0 0 160 52" role="img" aria-label="Other weekly trend">
+          <path class="ar" d="M4.0,7.1 L17.5,16.5 L30.9,6.0 L44.4,23.3 L57.8,13.9 L71.3,23.3 L84.7,18.6 L98.2,18.1 L111.6,17.0 L125.1,17.0 L138.5,25.9 L152.0,13.9 L152.0,48.0 L4.0,48.0 Z"/>
+          <path class="ln" d="M4.0,7.1 L17.5,16.5 L30.9,6.0 L44.4,23.3 L57.8,13.9 L71.3,23.3 L84.7,18.6 L98.2,18.1 L111.6,17.0 L125.1,17.0 L138.5,25.9 L152.0,13.9"/>
+          <circle class="dot" cx="152.0" cy="13.9" r="3"/>
+          <rect class="hit" tabindex="0" x="-2.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Sep 14: 78&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 9月14日当周: 78 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="10.7" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Sep 21: 60&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 9月21日当周: 60 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="24.2" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Sep 28: 80&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 9月28日当周: 80 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="37.6" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Oct 5: 47&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 10月5日当周: 47 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="51.1" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Oct 12: 65&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 10月12日当周: 65 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="64.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Oct 19: 47&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 10月19日当周: 47 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="78.0" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Oct 26: 56&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 10月26日当周: 56 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="91.5" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Nov 2: 57&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 11月2日当周: 57 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="104.9" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Nov 9: 59&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 11月9日当周: 59 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="118.4" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Nov 16: 59&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 11月16日当周: 59 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="131.8" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Nov 23: 42&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 11月23日当周: 42 条&lt;/span&gt;"/><rect class="hit" tabindex="0" x="145.3" y="0" width="13.5" height="52" data-tip="&lt;span class=&#34;t-en&#34;&gt;Other — wk of Nov 30: 65&lt;/span&gt;&lt;span class=&#34;t-zh&#34;&gt;其他 — 11月30日当周: 65 条&lt;/span&gt;"/>
+        </svg>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="grid-h">
+    <div class="panel">
+      <h2 class="panel-h"><span class="t-en">most active sources</span><span class="t-zh">最活跃来源</span><span class="cnt"><span class="t-en">top 10 · all time</span><span class="t-zh">前10 · 累计</span></span></h2>
+      <div class="panel-sub"><span class="t-en">items tracked per institution · ★ top reads</span><span class="t-zh">各机构收录条目数 · ★ 精选数</span></div>
+      
+      <div class="brow" title="Foreign Policy" data-name-zh="《外交政策》">
+        <span class="fill" style="width: 100%"></span>
+        <span class="name"><span class="t-en">Foreign Policy</span><span class="t-zh">《外交政策》</span></span>
+        <span class="star"><span class="s">★</span> 120</span>
+        <span class="n">896</span>
+      </div>
+      
+      <div class="brow" title="Cato Institute" data-name-zh="加图研究所">
+        <span class="fill" style="width: 80%"></span>
+        <span class="name"><span class="t-en">Cato Institute</span><span class="t-zh">加图研究所</span></span>
+        <span class="star"><span class="s">★</span> 102</span>
+        <span class="n">714</span>
+      </div>
+      
+      <div class="brow" title="Lowy Institute" data-name-zh="洛伊研究所">
+        <span class="fill" style="width: 59%"></span>
+        <span class="name"><span class="t-en">Lowy Institute</span><span class="t-zh">洛伊研究所</span></span>
+        <span class="star"><span class="s">★</span> 96</span>
+        <span class="n">527</span>
+      </div>
+      
+      <div class="brow" title="Atlantic Council" data-name-zh="大西洋理事会">
+        <span class="fill" style="width: 58%"></span>
+        <span class="name"><span class="t-en">Atlantic Council</span><span class="t-zh">大西洋理事会</span></span>
+        <span class="star"><span class="s">★</span> 90</span>
+        <span class="n">521</span>
+      </div>
+      
+      <div class="brow" title="AEI" data-name-zh="美国企业研究所">
+        <span class="fill" style="width: 52%"></span>
+        <span class="name"><span class="t-en">AEI</span><span class="t-zh">美国企业研究所</span></span>
+        <span class="star"><span class="s">★</span> 56</span>
+        <span class="n">470</span>
+      </div>
+      
+      <div class="brow" title="CSIS" data-name-zh="战略与国际研究中心">
+        <span class="fill" style="width: 45%"></span>
+        <span class="name"><span class="t-en">CSIS</span><span class="t-zh">战略与国际研究中心</span></span>
+        <span class="star"><span class="s">★</span> 107</span>
+        <span class="n">407</span>
+      </div>
+      
+      <div class="brow" title="Brookings" data-name-zh="布鲁金斯学会">
+        <span class="fill" style="width: 45%"></span>
+        <span class="name"><span class="t-en">Brookings</span><span class="t-zh">布鲁金斯学会</span></span>
+        <span class="star"><span class="s">★</span> 64</span>
+        <span class="n">405</span>
+      </div>
+      
+      <div class="brow" title="RAND" data-name-zh="兰德公司">
+        <span class="fill" style="width: 41%"></span>
+        <span class="name"><span class="t-en">RAND</span><span class="t-zh">兰德公司</span></span>
+        <span class="star"><span class="s">★</span> 19</span>
+        <span class="n">364</span>
+      </div>
+      
+      <div class="brow" title="Heritage Foundation" data-name-zh="传统基金会">
+        <span class="fill" style="width: 37%"></span>
+        <span class="name"><span class="t-en">Heritage Foundation</span><span class="t-zh">传统基金会</span></span>
+        <span class="star"><span class="s">★</span> 44</span>
+        <span class="n">331</span>
+      </div>
+      
+      <div class="brow" title="Urban Institute" data-name-zh="城市研究所">
+        <span class="fill" style="width: 35%"></span>
+        <span class="name"><span class="t-en">Urban Institute</span><span class="t-zh">城市研究所</span></span>
+        <span class="star"><span class="s">★</span> 3</span>
+        <span class="n">317</span>
+      </div>
+      
+      <div class="rowfoot"><a href="about.html"><span class="t-en">all 25 sources →</span><span class="t-zh">全部 25 个来源 →</span></a></div>
+    </div>
+    <div class="panel">
+      <h2 class="panel-h"><span class="t-en">top topics</span><span class="t-zh">热门标签</span><span class="cnt"><span class="t-en">top 10 · all time</span><span class="t-zh">前10 · 累计</span></span></h2>
+      <div class="panel-sub"><span class="t-en">tag frequency across tracked items</span><span class="t-zh">标签出现频次</span></div>
+      
+      <a class="brow" href="all-items.html?q=geopolitics">
+        <span class="fill" style="width: 100%"></span>
+        <span class="name">#geopolitics</span>
+        <span class="n">2574</span>
+      </a>
+      
+      <a class="brow" href="all-items.html?q=security">
+        <span class="fill" style="width: 66%"></span>
+        <span class="name">#security</span>
+        <span class="n">1700</span>
+      </a>
+      
+      <a class="brow" href="all-items.html?q=us-politics">
+        <span class="fill" style="width: 63%"></span>
+        <span class="name">#us-politics</span>
+        <span class="n">1621</span>
+      </a>
+      
+      <a class="brow" href="all-items.html?q=technology">
+        <span class="fill" style="width: 46%"></span>
+        <span class="name">#technology</span>
+        <span class="n">1183</span>
+      </a>
+      
+      <a class="brow" href="all-items.html?q=china">
+        <span class="fill" style="width: 44%"></span>
+        <span class="name">#china</span>
+        <span class="n">1122</span>
+      </a>
+      
+      <a class="brow" href="all-items.html?q=trade">
+        <span class="fill" style="width: 31%"></span>
+        <span class="name">#trade</span>
+        <span class="n">793</span>
+      </a>
+      
+      <a class="brow" href="all-items.html?q=europe">
+        <span class="fill" style="width: 27%"></span>
+        <span class="name">#europe</span>
+        <span class="n">688</span>
+      </a>
+      
+      <a class="brow" href="all-items.html?q=energy-climate">
+        <span class="fill" style="width: 24%"></span>
+        <span class="name">#energy-climate</span>
+        <span class="n">606</span>
+      </a>
+      
+      <a class="brow" href="all-items.html?q=fiscal">
+        <span class="fill" style="width: 20%"></span>
+        <span class="name">#fiscal</span>
+        <span class="n">512</span>
+      </a>
+      
+      <a class="brow" href="all-items.html?q=finance">
+        <span class="fill" style="width: 17%"></span>
+        <span class="name">#finance</span>
+        <span class="n">440</span>
+      </a>
+      
+      <div class="rowfoot"><a href="all-items.html"><span class="t-en">browse all items →</span><span class="t-zh">浏览全部条目 →</span></a></div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+    <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+    <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+    <a href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
+    <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+    <a href="feed.xml"><span class="t-en">feed</span><span class="t-zh">订阅</span></a>
+    <span class="geninfo"><time class="updated" datetime="2026-12-10T18:38:05Z"><span class="t-en">updated 2026-12-10</span><span class="t-zh">更新于 2026-12-10</span></time>
+<script>
+(function () {
+  var el = document.querySelector("time.updated");
+  var then = Date.parse(el.getAttribute("datetime"));
+  function show() {
+    var min = Math.floor((Date.now() - then) / 60000);
+    if (isNaN(min) || min >= 7 * 1440) return;
+    var en = "updated just now", zh = "刚刚更新";
+    if (min >= 1) {
+      var unit = min < 60 ? [min, "minute", "分钟"]
+               : min < 1440 ? [Math.floor(min / 60), "hour", "小时"]
+               : [Math.floor(min / 1440), "day", "天"];
+      en = "updated " + unit[0] + " " + unit[1] + (unit[0] === 1 ? "" : "s") + " ago";
+      zh = unit[0] + unit[2] + "前更新";
+    }
+    el.querySelector(".t-en").textContent = en;
+    el.querySelector(".t-zh").textContent = zh;
+  }
+  show();
+  setInterval(show, 60000);
+})();
+</script></span>
+  </footer>
+</div>
+
+<div class="tip" id="tip" aria-hidden="true"></div>
+
+<script>
+(function () {
+  // shared tooltip: hover and keyboard focus read the same data-tip, whose
+  // content is build-time dual-language markup (our own constants, no feed
+  // text), so innerHTML is safe here — same contract as the digest's labels
+  var tip = document.getElementById("tip");
+  function place(x, y) {
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.min(x + 14, innerWidth - w - 8) + "px";
+    tip.style.top = (y + 16 + h > innerHeight ? y - h - 10 : y + 16) + "px";
+  }
+  document.querySelectorAll("[data-tip]").forEach(function (el) {
+    el.addEventListener("mouseenter", function () {
+      tip.innerHTML = el.dataset.tip; tip.classList.add("show");
+    });
+    el.addEventListener("mousemove", function (e) { place(e.clientX, e.clientY); });
+    el.addEventListener("mouseleave", function () { tip.classList.remove("show"); });
+    el.addEventListener("focus", function () {
+      tip.innerHTML = el.dataset.tip; tip.classList.add("show");
+      var r = el.getBoundingClientRect(); place(r.left + r.width / 2, r.top + 4);
+    });
+    el.addEventListener("blur", function () { tip.classList.remove("show"); });
+  });
+
+  // condense the title nav into a pinned bar once it reaches the top
+  var nav = document.getElementById("topnav");
+  var sentinel = document.getElementById("navSentinel");
+  if (nav && sentinel && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      nav.classList.toggle("stuck", !entries[0].isIntersecting);
+    }).observe(sentinel);
+  }
+  // narrow screens: keep the current page in view in the scrolling link
+  // strip, on load and after a language switch changes the label widths
+  var navLinks = nav && nav.querySelector(".navlinks");
+  var navHere = navLinks && navLinks.querySelector(".here");
+  function showNavHere() {
+    if (navHere && navLinks.scrollWidth > navLinks.clientWidth)
+      navLinks.scrollLeft = navHere.offsetLeft - navLinks.offsetLeft
+        - (navLinks.clientWidth - navHere.offsetWidth) / 2;
+  }
+  showNavHere();
+
+  // theme toggle: an explicit choice, stored, overriding the OS scheme
+  var themeBtn = document.getElementById("themeToggle");
+  if (themeBtn) themeBtn.addEventListener("click", function () {
+    var root = document.documentElement;
+    var toLight = root.getAttribute("data-theme") !== "light";
+    if (toLight) root.setAttribute("data-theme", "light");
+    else root.removeAttribute("data-theme");
+    try { localStorage.setItem("ttt-theme", toLight ? "light" : "dark"); }
+    catch (e) {}
+  });
+
+  // language toggle: chrome swaps via CSS; only attribute strings need JS
+  var TITLE_EN = "Think Tank Tracker \u2014 dashboard";
+  var TITLE_ZH = "Think Tank Tracker \u2014 \u7edf\u8ba1\u9762\u677f";
+  function applyLangAttrs() {
+    var zh = document.documentElement.getAttribute("data-lang") === "zh";
+    document.title = zh ? TITLE_ZH : TITLE_EN;
+    document.querySelectorAll("[data-name-zh]").forEach(function (el) {
+      if (!el.dataset.nameEn) el.dataset.nameEn = el.getAttribute("title") || "";
+      el.setAttribute("title", zh ? el.dataset.nameZh : el.dataset.nameEn);
+    });
+  }
+  applyLangAttrs();
+  var langBtn = document.getElementById("langToggle");
+  if (langBtn) langBtn.addEventListener("click", function () {
+    var root = document.documentElement;
+    var toZh = root.getAttribute("data-lang") !== "zh";
+    if (toZh) { root.setAttribute("data-lang", "zh"); root.lang = "zh-Hans"; }
+    else { root.removeAttribute("data-lang"); root.lang = "en"; }
+    try { localStorage.setItem("ttt-lang", toZh ? "zh" : "en"); } catch (e) {}
+    applyLangAttrs();
+    showNavHere();
+  });
+})();
+</script>
+</body>
+</html>

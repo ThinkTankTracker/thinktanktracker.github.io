@@ -1,0 +1,1221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Think Tank Tracker — Archive</title>
+<meta name="description" content="Daily issues of the Think Tank Tracker digest, archived by date.">
+<link rel="canonical" href="https://thinktanktracker.github.io/archive.html">
+<meta property="og:url" content="https://thinktanktracker.github.io/archive.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Think Tank Tracker">
+<meta property="og:title" content="Think Tank Tracker — Archive">
+<meta property="og:description" content="Daily issues of the Think Tank Tracker digest, archived by date.">
+<meta property="og:image" content="https://thinktanktracker.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Think Tank Tracker">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Think Tank Tracker" href="feed.xml">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0d1117; --panel: #161b22; --line: #21262d; --line-2: #30363d;
+    --ink: #e6edf3; --soft: #b7bfc7; --muted: #9198a1; --accent: #4cc9f0;
+    /* CJK families trail the latin ones in BOTH stacks: they only catch
+       glyphs the latin fonts miss (same contract as the digest page) */
+    --cjk: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei",
+           "Noto Sans CJK SC", "Noto Sans SC";
+    --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New",
+            var(--cjk), monospace;
+    --sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+            var(--cjk), sans-serif;
+  }
+  /* light scheme: follows the OS until the toggle stores a choice */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f6f8fa; --panel: #ffffff; --line: #d8dee4; --line-2: #afb8c1;
+    --ink: #1f2328; --soft: #424a53; --muted: #656d76; --accent: #077799;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scrollbar-gutter: stable; }
+  body { font-family: var(--sans); font-size: 14px; line-height: 1.55;
+         color: var(--ink); background: var(--bg); overflow-x: clip; }
+  /* language mode: dual .t-en/.t-zh nodes, root data-lang picks one; English
+     is the no-JS fallback (same contract as the digest page) */
+  :root:not([data-lang="zh"]) .t-zh { display: none; }
+  :root[data-lang="zh"] .t-en { display: none; }
+  :root[data-lang="zh"] h2 { font-size: 12px; }
+  /* container width matches the other pages so the nav/title never shift
+     between views; content blocks cap narrower for reading comfort */
+  main { max-width: 1080px; margin: 0 auto; padding: 36px 24px 80px; }
+  main h2, main ul { max-width: 860px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1 { font-size: 27px; font-weight: 650; margin: 0 0 2px; }
+  /* the title is the way home — styled as a title, not a link */
+  h1 a { color: inherit; }
+  h1 a:hover { color: var(--accent); text-decoration: none; }
+  .issue { font: 500 15px var(--mono); color: var(--soft); }
+  .topnav { position: sticky; top: 0; z-index: 30; display: flex;
+            align-items: center; gap: 22px; margin: 10px 0 8px;
+            height: 44px; font: 13.5px var(--mono); letter-spacing: .05em;
+            background: var(--bg);  /* solid under no-JS pinning; .stuck adds the glass */
+            view-transition-name: ttt-nav;
+            transition: background-color .25s ease, border-color .25s ease,
+                        font-size .2s ease; }
+  .topnav a { color: var(--accent); padding-bottom: 2px;
+              border-bottom: 1px solid transparent; }
+  .topnav a:hover { border-bottom-color: var(--accent); text-decoration: none; }
+  .topnav .here { color: var(--ink); border-bottom: 1px solid var(--line-2);
+                  padding-bottom: 2px; }
+  .topnav .brand { display: none; font: 700 11.5px var(--mono);
+                   letter-spacing: .22em; color: var(--accent);
+                   text-transform: uppercase; margin-right: auto;
+                   white-space: nowrap; padding-bottom: 0; border-bottom: none; }
+  .topnav.stuck { font-size: 14px;
+                  background: color-mix(in srgb, var(--bg) 90%, transparent);
+                  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+                  border-bottom: 1px solid var(--line);
+                  margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+                  padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+  .topnav.stuck .brand { display: inline; animation: brandin .28s ease; }
+  @media (max-width: 560px) { .topnav.stuck .brand { display: none; } }
+  @keyframes brandin { from { opacity: 0; transform: translateY(5px); } }
+  /* language + theme toggles: rightmost nav items (same idiom as the digest
+     page — both language labels shown, current one in ink) */
+  .langtoggle, .themetoggle { font: inherit; letter-spacing: inherit;
+                 color: var(--muted); background: none; border: 0;
+                 cursor: pointer; padding: 2px 0; }
+  .langtoggle { margin-left: auto; }
+  .langtoggle .lt-sep { color: var(--line-2); margin: 0 4px; }
+  :root:not([data-lang="zh"]) .langtoggle .lt-en,
+  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--ink); }
+  :root:not([data-lang="zh"]) .langtoggle:hover .lt-zh,
+  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--accent); }
+  .themetoggle:hover { color: var(--accent); }
+  .themetoggle::before { content: "◐ "; }
+  .themetoggle::after { content: "light"; }
+  :root[data-theme="light"] .themetoggle::after { content: "dark"; }
+  :root[data-lang="zh"] .themetoggle::after { content: "浅色"; }
+  :root[data-lang="zh"][data-theme="light"] .themetoggle::after { content: "深色"; }
+  @media (max-width: 700px) { .themetoggle::after { display: none; } }
+  /* narrow screens: the page links scroll sideways inside the bar while the
+     toggles stay put. The pinned English bar (brand + links + toggles) needs
+     ~890px plus any scrollbar, so the strip takes over below 960px; where
+     everything fits it looks as before. The right padding is the fade lane,
+     so the last link clears the fade once scrolled to the end. */
+  .navlinks { display: contents; }
+  @media (max-width: 960px) {
+    .topnav { white-space: nowrap; }
+    .navlinks { display: flex; align-items: center; gap: inherit; min-width: 0;
+                padding: 4px 16px 4px 0; overflow-x: auto;
+                overscroll-behavior-x: contain; scrollbar-width: none;
+                -webkit-mask-image: linear-gradient(to left, transparent, #000 16px);
+                mask-image: linear-gradient(to left, transparent, #000 16px); }
+    .navlinks::-webkit-scrollbar { display: none; }
+  }
+  @media (max-width: 560px) { .topnav { gap: 16px; } }
+  h2 { font: 11px var(--mono); letter-spacing: .2em; text-transform: uppercase;
+       color: var(--muted); margin: 28px 0 8px; display: flex;
+       align-items: center; gap: 10px; }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  li { list-style: none; background: var(--panel); border: 1px solid var(--line);
+       border-radius: 8px; padding: 10px 14px; margin-bottom: 8px;
+       transition: border-color .12s; }
+  li:hover { border-color: var(--line-2); }
+  .m { font: 11px var(--mono); color: var(--muted); }
+  footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 14px;
+           font: 11px var(--mono); color: var(--muted); display: flex; gap: 16px;
+           flex-wrap: wrap; }
+
+  /* back to top: appears once the masthead is well out of view */
+  .totop { position: fixed; right: 18px; bottom: 18px; z-index: 25;
+           width: 36px; height: 36px; font: 15px var(--mono);
+           color: var(--muted); background: var(--panel);
+           border: 1px solid var(--line-2); border-radius: 6px;
+           cursor: pointer; box-shadow: var(--shadow);
+           opacity: 0; visibility: hidden; transform: translateY(6px);
+           transition: opacity .18s ease, transform .18s ease, visibility .18s,
+                       color .15s ease, border-color .15s ease; }
+  .totop.show { opacity: 1; visibility: visible; transform: none; }
+  .totop:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* motion */
+  @view-transition { navigation: auto; }
+  h1 { view-transition-name: ttt-title; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important;
+                             transition: none !important; }
+    /* the universal selector cannot reach the view-transition pseudo tree */
+    ::view-transition-group(*), ::view-transition-old(*),
+    ::view-transition-new(*) { animation: none !important; }
+  }
+</style>
+<script>
+  /* pre-paint: a stored choice wins; otherwise follow the OS scheme, live */
+  (function () {
+    var root = document.documentElement;
+    var mq = window.matchMedia && matchMedia("(prefers-color-scheme: light)");
+    function stored() {
+      try { var t = localStorage.getItem("ttt-theme"); } catch (e) { return null; }
+      return t === "light" || t === "dark" ? t : null;
+    }
+    function apply() {
+      var t = stored() || (mq && mq.matches ? "light" : "dark");
+      if (t === "light") root.setAttribute("data-theme", "light");
+      else root.removeAttribute("data-theme");
+    }
+    apply();
+    if (mq && mq.addEventListener)
+      mq.addEventListener("change", function () { if (!stored()) apply(); });
+  })();
+  /* pre-paint, language: ?lang= wins for the visit and sticks for the TAB
+     (sessionStorage) so a shared-link reader keeps their language across
+     internal navigation — without ever touching the durable preference,
+     which only the toggle writes. Priority: param > stored > visit. */
+  (function () {
+    var root = document.documentElement;
+    var lang = null;
+    try { lang = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+    if (lang === "zh" || lang === "en") {
+      try { sessionStorage.setItem("ttt-lang-visit", lang); } catch (e) {}
+    } else {
+      try { lang = localStorage.getItem("ttt-lang"); } catch (e) { lang = null; }
+      if (lang !== "zh" && lang !== "en") {
+        try { lang = sessionStorage.getItem("ttt-lang-visit"); } catch (e) { lang = null; }
+      }
+      if (lang !== "zh" && lang !== "en") {
+        /* first visit: follow the browser language, as the theme follows the
+           OS scheme — first decisive entry wins (zh* -> Chinese, en* -> stop
+           at the English default; other languages defer to later entries) */
+        var prefs = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < prefs.length; i++) {
+          if (/^zh/i.test(prefs[i])) { lang = "zh"; break; }
+          if (/^en/i.test(prefs[i])) { break; }
+        }
+      }
+    }
+    if (lang === "zh") { root.setAttribute("data-lang", "zh"); root.lang = "zh-Hans"; }
+  })();
+</script>
+</head>
+<body>
+
+
+<main>
+  <h1><a href="index.html">Think Tank Tracker</a></h1>
+  <div class="issue"><span class="t-en">Digest Archive</span><span class="t-zh">日报档案</span></div>
+  <div id="navSentinel"></div>
+  <nav class="topnav" id="topnav">
+    <a class="brand" href="index.html">Think Tank Tracker</a>
+    <div class="navlinks">
+      <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+      <span class="here"><span class="t-en">archive</span><span class="t-zh">往期</span></span>
+      <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+      <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+      <a href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
+      <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+    </div>
+    <button type="button" class="langtoggle" id="langToggle"
+            aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button>
+    <button type="button" class="themetoggle" id="themeToggle"
+            aria-label="switch color theme"></button>
+  </nav>
+  
+  <h2><span class="t-en">December 2026</span><span class="t-zh">2026年12月</span></h2>
+  <ul>
+    
+    <li>
+      <a href="digest-2026-12-10.html"><span class="t-en">Thursday, December 10</span><span class="t-zh">12月10日 星期四</span></a>
+      <span class="m"> · <span class="t-en">67 items</span><span class="t-zh">67 条</span></span>
+      <div class="m"><span class="t-en">Legal Limitations on the Use of Export Controls for AI Models</span><span class="t-zh">对AI模型适用出口管制的法律限制</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-12-09.html"><span class="t-en">Wednesday, December 09</span><span class="t-zh">12月9日 星期三</span></a>
+      <span class="m"> · <span class="t-en">65 items</span><span class="t-zh">65 条</span></span>
+      <div class="m"><span class="t-en">On the political economy of trade liberalisation: tariff versus non-tariff measures</span><span class="t-zh">贸易自由化的政治经济学：降低关税与减少非关税措施</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-12-08.html"><span class="t-en">Tuesday, December 08</span><span class="t-zh">12月8日 星期二</span></a>
+      <span class="m"> · <span class="t-en">58 items</span><span class="t-zh">58 条</span></span>
+      <div class="m"><span class="t-en">What Problem Do They Solve? The Dwindling Case for DSTs</span><span class="t-zh">数字服务税究竟能解决什么问题</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-12-07.html"><span class="t-en">Monday, December 07</span><span class="t-zh">12月7日 星期一</span></a>
+      <span class="m"> · <span class="t-en">17 items</span><span class="t-zh">17 条</span></span>
+      <div class="m"><span class="t-en">After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling?</span><span class="t-zh">黄仁勋听证会后，美国能否遏制AI芯片走私</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-12-05.html"><span class="t-en">Saturday, December 05</span><span class="t-zh">12月5日 星期六</span></a>
+      <span class="m"> · <span class="t-en">48 items</span><span class="t-zh">48 条</span></span>
+      <div class="m"><span class="t-en">US-Canada energy flows</span><span class="t-zh">美加能源贸易：加拿大如何拓展出口并维系对美联系</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-12-04.html"><span class="t-en">Friday, December 04</span><span class="t-zh">12月4日 星期五</span></a>
+      <span class="m"> · <span class="t-en">75 items</span><span class="t-zh">75 条</span></span>
+      <div class="m"><span class="t-en">US–China Summitry and the Restraint Gap</span><span class="t-zh">美中峰会外交与“克制落差”</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-12-03.html"><span class="t-en">Thursday, December 03</span><span class="t-zh">12月3日 星期四</span></a>
+      <span class="m"> · <span class="t-en">38 items</span><span class="t-zh">38 条</span></span>
+      <div class="m"><span class="t-en">Decoding China’s Green Development Via the 15th 5-Year Plan</span><span class="t-zh">从“十五五”规划看中国绿色发展的转向</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-12-02.html"><span class="t-en">Wednesday, December 02</span><span class="t-zh">12月2日 星期三</span></a>
+      <span class="m"> · <span class="t-en">97 items</span><span class="t-zh">97 条</span></span>
+      <div class="m"><span class="t-en">Increased prosperity among retirees is a success story, giving reason to rethink benefits</span><span class="t-zh">退休人群日益富足是成功故事，也是重新审视福利的理由</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-12-01.html"><span class="t-en">Tuesday, December 01</span><span class="t-zh">12月1日 星期二</span></a>
+      <span class="m"> · <span class="t-en">76 items</span><span class="t-zh">76 条</span></span>
+      <div class="m"><span class="t-en">Macroeconomic implications of immigration flows, 2025–2028: December 2026 update</span><span class="t-zh">2025至2028年移民流动的宏观经济影响：2026年12月更新</span></div>
+    </li>
+    
+  </ul>
+  
+  <h2><span class="t-en">November 2026</span><span class="t-zh">2026年11月</span></h2>
+  <ul>
+    
+    <li>
+      <a href="digest-2026-11-30.html"><span class="t-en">Monday, November 30</span><span class="t-zh">11月30日 星期一</span></a>
+      <span class="m"> · <span class="t-en">10 items</span><span class="t-zh">10 条</span></span>
+      <div class="m"><span class="t-en">A Primer on Private Investment Funds for Everyday Investors</span><span class="t-zh">普通投资者的私募基金入门指南</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-29.html"><span class="t-en">Sunday, November 29</span><span class="t-zh">11月29日 星期日</span></a>
+      <span class="m"> · <span class="t-en">2 items</span><span class="t-zh">2 条</span></span>
+      <div class="m"><span class="t-en">Public Comment re: Social Security: The Reality</span><span class="t-zh">美国社会保障现状：提交国会的书面证词</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-28.html"><span class="t-en">Saturday, November 28</span><span class="t-zh">11月28日 星期六</span></a>
+      <span class="m"> · <span class="t-en">13 items</span><span class="t-zh">13 条</span></span>
+      <div class="m"><span class="t-en">Ron Johnson’s Social Security ‘Fix’ Would Make a Bad Problem Worse</span><span class="t-zh">罗恩·约翰逊的社保改革方案将加剧资金缺口问题</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-27.html"><span class="t-en">Friday, November 27</span><span class="t-zh">11月27日 星期五</span></a>
+      <span class="m"> · <span class="t-en">16 items</span><span class="t-zh">16 条</span></span>
+      <div class="m"><span class="t-en">Latin America’s ‘Orange Wave’ Is Not Spurning China</span><span class="t-zh">拉美右翼为何仍离不开中国</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-26.html"><span class="t-en">Thursday, November 26</span><span class="t-zh">11月26日 星期四</span></a>
+      <span class="m"> · <span class="t-en">39 items</span><span class="t-zh">39 条</span></span>
+      <div class="m"><span class="t-en">Strengthening the resilience and liquidity of the US Treasury market</span><span class="t-zh">增强美国国债市场的韧性与流动性</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-25.html"><span class="t-en">Wednesday, November 25</span><span class="t-zh">11月25日 星期三</span></a>
+      <span class="m"> · <span class="t-en">70 items</span><span class="t-zh">70 条</span></span>
+      <div class="m"><span class="t-en">Moving closer: the EU-UK economic and security relationship</span><span class="t-zh">欧盟与英国深化经济和安全合作</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-24.html"><span class="t-en">Tuesday, November 24</span><span class="t-zh">11月24日 星期二</span></a>
+      <span class="m"> · <span class="t-en">76 items</span><span class="t-zh">76 条</span></span>
+      <div class="m"><span class="t-en">The Real Nvidia Scandal</span><span class="t-zh">英伟达丑闻的真相：中国如何钻了国家安全的大漏洞</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-23.html"><span class="t-en">Monday, November 23</span><span class="t-zh">11月23日 星期一</span></a>
+      <span class="m"> · <span class="t-en">18 items</span><span class="t-zh">18 条</span></span>
+      <div class="m"><span class="t-en">The Democratic Party’s Three Conflicting Camps on AI</span><span class="t-zh">美国民主党在AI政策上分成三派</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-22.html"><span class="t-en">Sunday, November 22</span><span class="t-zh">11月22日 星期日</span></a>
+      <span class="m"> · <span class="t-en">4 items</span><span class="t-zh">4 条</span></span>
+      <div class="m"><span class="t-en">Like A Complete (Known) Unknown? A Brief History of Nuclear Weaponization</span><span class="t-zh">已知的未知：核武器发展简史</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-21.html"><span class="t-en">Saturday, November 21</span><span class="t-zh">11月21日 星期六</span></a>
+      <span class="m"> · <span class="t-en">46 items</span><span class="t-zh">46 条</span></span>
+      <div class="m"><span class="t-en">What is happening to the convenience yield on US Treasuries?</span><span class="t-zh">美国国债的便利收益率正在发生什么变化</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-20.html"><span class="t-en">Friday, November 20</span><span class="t-zh">11月20日 星期五</span></a>
+      <span class="m"> · <span class="t-en">65 items</span><span class="t-zh">65 条</span></span>
+      <div class="m"><span class="t-en">The Significance of Trump, Xi, and Putin’s First Trilateral Meeting</span><span class="t-zh">特朗普、习近平、普京首次三方会晤意味着什么</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-19.html"><span class="t-en">Thursday, November 19</span><span class="t-zh">11月19日 星期四</span></a>
+      <span class="m"> · <span class="t-en">69 items</span><span class="t-zh">69 条</span></span>
+      <div class="m"><span class="t-en">What is the federal debt ceiling?</span><span class="t-zh">什么是联邦债务上限</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-18.html"><span class="t-en">Wednesday, November 18</span><span class="t-zh">11月18日 星期三</span></a>
+      <span class="m"> · <span class="t-en">81 items</span><span class="t-zh">81 条</span></span>
+      <div class="m"><span class="t-en">On the founding of the OECD Steel Committee and looking to the future of international...</span><span class="t-zh">沃尔夫谈经合组织钢铁委员会的创立与钢铁领域国际合作的未来</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-17.html"><span class="t-en">Tuesday, November 17</span><span class="t-zh">11月17日 星期二</span></a>
+      <span class="m"> · <span class="t-en">72 items</span><span class="t-zh">72 条</span></span>
+      <div class="m"><span class="t-en">Is China Misreading the Moment?</span><span class="t-zh">中国是否误判了形势？</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-16.html"><span class="t-en">Monday, November 16</span><span class="t-zh">11月16日 星期一</span></a>
+      <span class="m"> · <span class="t-en">15 items</span><span class="t-zh">15 条</span></span>
+      <div class="m"><span class="t-en">When the lights go out, how will Europeans access their money?</span><span class="t-zh">一旦断电，欧洲人如何动用自己的钱？</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-15.html"><span class="t-en">Sunday, November 15</span><span class="t-zh">11月15日 星期日</span></a>
+      <span class="m"> · <span class="t-en">3 items</span><span class="t-zh">3 条</span></span>
+      <div class="m"><span class="t-en">How do Australians feel about AI?</span><span class="t-zh">澳大利亚人如何看待人工智能？</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-14.html"><span class="t-en">Saturday, November 14</span><span class="t-zh">11月14日 星期六</span></a>
+      <span class="m"> · <span class="t-en">52 items</span><span class="t-zh">52 条</span></span>
+      <div class="m"><span class="t-en">How Congress might take back its trade powers and limit Trump&#39;s tariffs</span><span class="t-zh">国会如何收回贸易权力、约束特朗普的关税</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-13.html"><span class="t-en">Friday, November 13</span><span class="t-zh">11月13日 星期五</span></a>
+      <span class="m"> · <span class="t-en">54 items</span><span class="t-zh">54 条</span></span>
+      <div class="m"><span class="t-en">Lame-Duck Trump Heads to Asia</span><span class="t-zh">中期选举受挫的特朗普访问亚洲</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-12.html"><span class="t-en">Thursday, November 12</span><span class="t-zh">11月12日 星期四</span></a>
+      <span class="m"> · <span class="t-en">35 items</span><span class="t-zh">35 条</span></span>
+      <div class="m"><span class="t-en">Fit and proper in Frankfurt</span><span class="t-zh">法兰克福的“适任”之问</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-11.html"><span class="t-en">Wednesday, November 11</span><span class="t-zh">11月11日 星期三</span></a>
+      <span class="m"> · <span class="t-en">58 items</span><span class="t-zh">58 条</span></span>
+      <div class="m"><span class="t-en">Memory Chips Are Completely Distorting South Korea’s Economy</span><span class="t-zh">存储芯片正在严重扭曲韩国经济</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-10.html"><span class="t-en">Tuesday, November 10</span><span class="t-zh">11月10日 星期二</span></a>
+      <span class="m"> · <span class="t-en">72 items</span><span class="t-zh">72 条</span></span>
+      <div class="m"><span class="t-en">As Lagarde steps down from the ECB, climate risks remain monetary risks</span><span class="t-zh">拉加德即将卸任欧洲央行，气候风险仍是货币风险</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-09.html"><span class="t-en">Monday, November 09</span><span class="t-zh">11月9日 星期一</span></a>
+      <span class="m"> · <span class="t-en">16 items</span><span class="t-zh">16 条</span></span>
+      <div class="m"><span class="t-en">Last Chance for Republicans on China</span><span class="t-zh">共和党对华立法的最后机会</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-08.html"><span class="t-en">Sunday, November 08</span><span class="t-zh">11月8日 星期日</span></a>
+      <span class="m"> · <span class="t-en">2 items</span><span class="t-zh">2 条</span></span>
+      <div class="m"><span class="t-en">Asia Power Snapshot: China, the United States, and the race for AI dominance</span><span class="t-zh">亚洲实力快照：中美AI主导权之争</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-07.html"><span class="t-en">Saturday, November 07</span><span class="t-zh">11月7日 星期六</span></a>
+      <span class="m"> · <span class="t-en">46 items</span><span class="t-zh">46 条</span></span>
+      <div class="m"><span class="t-en">Democrats Won the Tariff Argument—Now  Comes the Hard but Necessary Part</span><span class="t-zh">民主党赢了关税之争，接下来是艰难但必要的一步</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-06.html"><span class="t-en">Friday, November 06</span><span class="t-zh">11月6日 星期五</span></a>
+      <span class="m"> · <span class="t-en">63 items</span><span class="t-zh">63 条</span></span>
+      <div class="m"><span class="t-en">Is the US exorbitant privilege eroding?</span><span class="t-zh">美国的“嚣张特权”在消退吗？</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-05.html"><span class="t-en">Thursday, November 05</span><span class="t-zh">11月5日 星期四</span></a>
+      <span class="m"> · <span class="t-en">76 items</span><span class="t-zh">76 条</span></span>
+      <div class="m"><span class="t-en">China’s Economics of Denial</span><span class="t-zh">中国的“否认经济学”</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-04.html"><span class="t-en">Wednesday, November 04</span><span class="t-zh">11月4日 星期三</span></a>
+      <span class="m"> · <span class="t-en">45 items</span><span class="t-zh">45 条</span></span>
+      <div class="m"><span class="t-en">The Missing Critical Minerals Investment</span><span class="t-zh">关键矿产布局缺了什么投资</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-03.html"><span class="t-en">Tuesday, November 03</span><span class="t-zh">11月3日 星期二</span></a>
+      <span class="m"> · <span class="t-en">56 items</span><span class="t-zh">56 条</span></span>
+      <div class="m"><span class="t-en">America’s AI Ambitions Depend on Taiwan</span><span class="t-zh">美国的AI雄心离不开台湾</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-02.html"><span class="t-en">Monday, November 02</span><span class="t-zh">11月2日 星期一</span></a>
+      <span class="m"> · <span class="t-en">14 items</span><span class="t-zh">14 条</span></span>
+      <div class="m"><span class="t-en">More flexible European Union spending needs stronger parliamentary scrutiny</span><span class="t-zh">欧盟支出更灵活，议会监督须更强</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-11-01.html"><span class="t-en">Sunday, November 01</span><span class="t-zh">11月1日 星期日</span></a>
+      <span class="m"> · <span class="t-en">1 item</span><span class="t-zh">1 条</span></span>
+      <div class="m"><span class="t-en">India-Australia defence ties: Advancing a vital Indo-Pacific partnership</span><span class="t-zh">印澳防务关系：推进关键的印太伙伴关系</span></div>
+    </li>
+    
+  </ul>
+  
+  <h2><span class="t-en">October 2026</span><span class="t-zh">2026年10月</span></h2>
+  <ul>
+    
+    <li>
+      <a href="digest-2026-10-31.html"><span class="t-en">Saturday, October 31</span><span class="t-zh">10月31日 星期六</span></a>
+      <span class="m"> · <span class="t-en">54 items</span><span class="t-zh">54 条</span></span>
+      <div class="m"><span class="t-en">American Farmers Get More “Election Candy,” Courtesy of American Taxpayers</span><span class="t-zh">美国农民再获“选举糖果”，账单由纳税人买单</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-30.html"><span class="t-en">Friday, October 30</span><span class="t-zh">10月30日 星期五</span></a>
+      <span class="m"> · <span class="t-en">66 items</span><span class="t-zh">66 条</span></span>
+      <div class="m"><span class="t-en">An opportunity to stocktake and strengthen the governance and policies of the European...</span><span class="t-zh">欧洲央行换届之际，治理与政策亟待盘点和加固</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-29.html"><span class="t-en">Thursday, October 29</span><span class="t-zh">10月29日 星期四</span></a>
+      <span class="m"> · <span class="t-en">64 items</span><span class="t-zh">64 条</span></span>
+      <div class="m"><span class="t-en">Don&#39;t Go Backward on China Policy</span><span class="t-zh">别在对华政策上走回头路</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-28.html"><span class="t-en">Wednesday, October 28</span><span class="t-zh">10月28日 星期三</span></a>
+      <span class="m"> · <span class="t-en">67 items</span><span class="t-zh">67 条</span></span>
+      <div class="m"><span class="t-en">The Fed Is Off Its Own Reaction Function. It Should Tell Us Why.</span><span class="t-zh">美联储偏离了自身的反应函数，应当说明原因</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-27.html"><span class="t-en">Tuesday, October 27</span><span class="t-zh">10月27日 星期二</span></a>
+      <span class="m"> · <span class="t-en">64 items</span><span class="t-zh">64 条</span></span>
+      <div class="m"><span class="t-en">China Is Building Its Way Around Europe’s EV Tariffs</span><span class="t-zh">中国在摩洛哥设厂，绕开欧洲电动车关税</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-26.html"><span class="t-en">Monday, October 26</span><span class="t-zh">10月26日 星期一</span></a>
+      <span class="m"> · <span class="t-en">8 items</span><span class="t-zh">8 条</span></span>
+      <div class="m"><span class="t-en">Asia braces for Europe’s turn on Chinese overcapacity</span><span class="t-zh">亚洲严阵以待：欧洲将轮到应对中国产能过剩</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-25.html"><span class="t-en">Sunday, October 25</span><span class="t-zh">10月25日 星期日</span></a>
+      <span class="m"> · <span class="t-en">2 items</span><span class="t-zh">2 条</span></span>
+      <div class="m"><span class="t-en">Time for Saudi Clarity on Normalization with Israel</span><span class="t-zh">沙特该就与以色列关系正常化表明立场了</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-24.html"><span class="t-en">Saturday, October 24</span><span class="t-zh">10月24日 星期六</span></a>
+      <span class="m"> · <span class="t-en">42 items</span><span class="t-zh">42 条</span></span>
+      <div class="m"><span class="t-en">Trump Equity Portfolio Hits 40—Democrats Have Plans for It</span><span class="t-zh">特朗普政府持股组合增至40家，民主党已有后续打算</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-23.html"><span class="t-en">Friday, October 23</span><span class="t-zh">10月23日 星期五</span></a>
+      <span class="m"> · <span class="t-en">49 items</span><span class="t-zh">49 条</span></span>
+      <div class="m"><span class="t-en">Do we finally agree on overcapacity? Now what?</span><span class="t-zh">产能过剩终成共识？接下来怎么办</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-22.html"><span class="t-en">Thursday, October 22</span><span class="t-zh">10月22日 星期四</span></a>
+      <span class="m"> · <span class="t-en">74 items</span><span class="t-zh">74 条</span></span>
+      <div class="m"><span class="t-en">Surging Export Similarity is Fueling Advanced Economy Trade Tensions With China</span><span class="t-zh">出口结构日益趋同，加剧发达经济体与中国的贸易摩擦</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-21.html"><span class="t-en">Wednesday, October 21</span><span class="t-zh">10月21日 星期三</span></a>
+      <span class="m"> · <span class="t-en">58 items</span><span class="t-zh">58 条</span></span>
+      <div class="m"><span class="t-en">Principled Pragmatism: Fourteen Years on the European Central Bank’s Governing Council</span><span class="t-zh">有原则的务实：欧洲央行管委会十四年</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-20.html"><span class="t-en">Tuesday, October 20</span><span class="t-zh">10月20日 星期二</span></a>
+      <span class="m"> · <span class="t-en">62 items</span><span class="t-zh">62 条</span></span>
+      <div class="m"><span class="t-en">The China Price</span><span class="t-zh">“中国价格”：北京以绿色路径终结美元霸权</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-19.html"><span class="t-en">Monday, October 19</span><span class="t-zh">10月19日 星期一</span></a>
+      <span class="m"> · <span class="t-en">13 items</span><span class="t-zh">13 条</span></span>
+      <div class="m"><span class="t-en">US rate rises are being amplified in global markets</span><span class="t-zh">美国加息正在全球市场被放大</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-18.html"><span class="t-en">Sunday, October 18</span><span class="t-zh">10月18日 星期日</span></a>
+      <span class="m"> · <span class="t-en">2 items</span><span class="t-zh">2 条</span></span>
+      <div class="m"><span class="t-en">Ukraine’s Attacks on Russian Data Centers Lay Bare a Global Risk to AI</span><span class="t-zh">乌克兰袭击俄罗斯数据中心，暴露全球AI面临的风险</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-17.html"><span class="t-en">Saturday, October 17</span><span class="t-zh">10月17日 星期六</span></a>
+      <span class="m"> · <span class="t-en">33 items</span><span class="t-zh">33 条</span></span>
+      <div class="m"><span class="t-en">The Government’s Unprecedented Equity Portfolio Has a Distressingly Weak Legal Foundation</span><span class="t-zh">政府史无前例的股权组合法律基础薄弱得令人担忧</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-16.html"><span class="t-en">Friday, October 16</span><span class="t-zh">10月16日 星期五</span></a>
+      <span class="m"> · <span class="t-en">62 items</span><span class="t-zh">62 条</span></span>
+      <div class="m"><span class="t-en">Time Bought, Leverage Preserved: Outcomes of the Trump–Xi Summit in Washington</span><span class="t-zh">争取时间，保住筹码：特朗普与习近平华盛顿峰会成果评估</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-15.html"><span class="t-en">Thursday, October 15</span><span class="t-zh">10月15日 星期四</span></a>
+      <span class="m"> · <span class="t-en">65 items</span><span class="t-zh">65 条</span></span>
+      <div class="m"><span class="t-en">Is there a ‘China problem’ and how can the World Trade Organization address it?</span><span class="t-zh">是否存在“中国问题”，世贸组织如何应对</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-14.html"><span class="t-en">Wednesday, October 14</span><span class="t-zh">10月14日 星期三</span></a>
+      <span class="m"> · <span class="t-en">58 items</span><span class="t-zh">58 条</span></span>
+      <div class="m"><span class="t-en">Estimating Industrial Policy Subsidies in China</span><span class="t-zh">中国产业政策补贴规模究竟几何</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-13.html"><span class="t-en">Tuesday, October 13</span><span class="t-zh">10月13日 星期二</span></a>
+      <span class="m"> · <span class="t-en">46 items</span><span class="t-zh">46 条</span></span>
+      <div class="m"><span class="t-en">The Global AI Bust</span><span class="t-zh">全球AI泡沫破裂</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-12.html"><span class="t-en">Monday, October 12</span><span class="t-zh">10月12日 星期一</span></a>
+      <span class="m"> · <span class="t-en">11 items</span><span class="t-zh">11 条</span></span>
+      <div class="m"><span class="t-en">Live updates from the IMF-World Bank Annual Meetings in Thailand as financial leaders...</span><span class="t-zh">国际货币基金组织（IMF）与世界银行曼谷年会实时追踪：金融领袖直面人工智能、债务与地缘剧变</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-11.html"><span class="t-en">Sunday, October 11</span><span class="t-zh">10月11日 星期日</span></a>
+      <span class="m"> · <span class="t-en">14 items</span><span class="t-zh">14 条</span></span>
+      <div class="m"><span class="t-en">China remains largest infrastructure partner, but new project signings have stalled</span><span class="t-zh">中国仍是最大基础设施伙伴，但新项目签约陷入停滞</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-10.html"><span class="t-en">Saturday, October 10</span><span class="t-zh">10月10日 星期六</span></a>
+      <span class="m"> · <span class="t-en">50 items</span><span class="t-zh">50 条</span></span>
+      <div class="m"><span class="t-en">A First Look at Fiscal Year 2026’s Final Numbers</span><span class="t-zh">2026财年最终数据初探：财政状况继续恶化</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-09.html"><span class="t-en">Friday, October 09</span><span class="t-zh">10月9日 星期五</span></a>
+      <span class="m"> · <span class="t-en">52 items</span><span class="t-zh">52 条</span></span>
+      <div class="m"><span class="t-en">Trump Is Gutting America’s Core Geopolitical Advantage</span><span class="t-zh">特朗普正在掏空美国最核心的地缘优势</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-08.html"><span class="t-en">Thursday, October 08</span><span class="t-zh">10月8日 星期四</span></a>
+      <span class="m"> · <span class="t-en">55 items</span><span class="t-zh">55 条</span></span>
+      <div class="m"><span class="t-en">The Danes, the Dutch, the Swedes and the feasibility of walking away from...</span><span class="t-zh">丹麦、荷兰、瑞典的经验：告别现收现付养老金是否可行</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-07.html"><span class="t-en">Wednesday, October 07</span><span class="t-zh">10月7日 星期三</span></a>
+      <span class="m"> · <span class="t-en">51 items</span><span class="t-zh">51 条</span></span>
+      <div class="m"><span class="t-en">Trump&#39;s state capitalism reaches a high-water mark</span><span class="t-zh">特朗普的国家资本主义达到顶峰</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-06.html"><span class="t-en">Tuesday, October 06</span><span class="t-zh">10月6日 星期二</span></a>
+      <span class="m"> · <span class="t-en">66 items</span><span class="t-zh">66 条</span></span>
+      <div class="m"><span class="t-en">Christine Lagarde’s Impossible Challenge</span><span class="t-zh">拉加德面临的不可能任务</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-05.html"><span class="t-en">Monday, October 05</span><span class="t-zh">10月5日 星期一</span></a>
+      <span class="m"> · <span class="t-en">12 items</span><span class="t-zh">12 条</span></span>
+      <div class="m"><span class="t-en">China’s Long Twilight</span><span class="t-zh">中国的漫长暮色</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-04.html"><span class="t-en">Sunday, October 04</span><span class="t-zh">10月4日 星期日</span></a>
+      <span class="m"> · <span class="t-en">2 items</span><span class="t-zh">2 条</span></span>
+      <div class="m"><span class="t-en">The Debt Toll Booth: A Modular Solution to Addressing Sovereign Debt Crises</span><span class="t-zh">“债务收费站”：化解主权债务危机的模块化方案</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-03.html"><span class="t-en">Saturday, October 03</span><span class="t-zh">10月3日 星期六</span></a>
+      <span class="m"> · <span class="t-en">47 items</span><span class="t-zh">47 条</span></span>
+      <div class="m"><span class="t-en">Lost in tabulation: Diverging US-China trade data point to tariff evasion</span><span class="t-zh">统计失真：中美贸易数据背离指向规避关税</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-02.html"><span class="t-en">Friday, October 02</span><span class="t-zh">10月2日 星期五</span></a>
+      <span class="m"> · <span class="t-en">70 items</span><span class="t-zh">70 条</span></span>
+      <div class="m"><span class="t-en">How Trump’s tariff policies have shifted economic opportunity for Black Americans</span><span class="t-zh">特朗普关税政策如何改变黑人美国人的经济机会</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-10-01.html"><span class="t-en">Thursday, October 01</span><span class="t-zh">10月1日 星期四</span></a>
+      <span class="m"> · <span class="t-en">13 items</span><span class="t-zh">13 条</span></span>
+      <div class="m"><span class="t-en">Would Better U.S.-China Ties Harm India?</span><span class="t-zh">美中关系改善会损害印度吗？</span></div>
+    </li>
+    
+  </ul>
+  
+  <h2><span class="t-en">September 2026</span><span class="t-zh">2026年9月</span></h2>
+  <ul>
+    
+    <li>
+      <a href="digest-2026-09-30.html"><span class="t-en">Wednesday, September 30</span><span class="t-zh">9月30日 星期三</span></a>
+      <span class="m"> · <span class="t-en">157 items</span><span class="t-zh">157 条</span></span>
+      <div class="m"><span class="t-en">An assessment of the 2028-2034 EU budget’s contribution to closing Europe’s investment gap</span><span class="t-zh">评估2028至2034年欧盟预算对弥合欧洲投资缺口的贡献</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-29.html"><span class="t-en">Tuesday, September 29</span><span class="t-zh">9月29日 星期二</span></a>
+      <span class="m"> · <span class="t-en">60 items</span><span class="t-zh">60 条</span></span>
+      <div class="m"><span class="t-en">What Actually Happened at the Xi-Trump Summit</span><span class="t-zh">习特峰会究竟谈成了什么</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-28.html"><span class="t-en">Monday, September 28</span><span class="t-zh">9月28日 星期一</span></a>
+      <span class="m"> · <span class="t-en">12 items</span><span class="t-zh">12 条</span></span>
+      <div class="m"><span class="t-en">Battery Ecosystems: A Comparative Analysis of Lithium-Ion Tech Policy</span><span class="t-zh">锂电池产业政策全球比较：中美欧日韩得失几何</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-27.html"><span class="t-en">Sunday, September 27</span><span class="t-zh">9月27日 星期日</span></a>
+      <span class="m"> · <span class="t-en">1 item</span><span class="t-zh">1 条</span></span>
+      <div class="m"><span class="t-en">Nucor Cheered Forced Labor Tariffs, but Its Own Supply Chain Tells a Different Story</span><span class="t-zh">纽柯为强迫劳动关税欢呼，供应链却讲述了另一个故事</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-26.html"><span class="t-en">Saturday, September 26</span><span class="t-zh">9月26日 星期六</span></a>
+      <span class="m"> · <span class="t-en">43 items</span><span class="t-zh">43 条</span></span>
+      <div class="m"><span class="t-en">The Latest Projections from the Congressional Budget Office on Social Security...</span><span class="t-zh">CBO最新预测：社会保障基金将于2032年耗尽</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-25.html"><span class="t-en">Friday, September 25</span><span class="t-zh">9月25日 星期五</span></a>
+      <span class="m"> · <span class="t-en">55 items</span><span class="t-zh">55 条</span></span>
+      <div class="m"><span class="t-en">Japan’s critical-minerals strategy</span><span class="t-zh">日本关键矿产战略：供应多元化还不够</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-24.html"><span class="t-en">Thursday, September 24</span><span class="t-zh">9月24日 星期四</span></a>
+      <span class="m"> · <span class="t-en">73 items</span><span class="t-zh">73 条</span></span>
+      <div class="m"><span class="t-en">Demand-driven inflation</span><span class="t-zh">新研究：美欧疫后通胀主要由需求拉动，非供应冲击</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-23.html"><span class="t-en">Wednesday, September 23</span><span class="t-zh">9月23日 星期三</span></a>
+      <span class="m"> · <span class="t-en">71 items</span><span class="t-zh">71 条</span></span>
+      <div class="m"><span class="t-en">Ten Issues to Watch at the Trump-Xi Summit in Washington</span><span class="t-zh">特朗普会习近平：十个看点解读峰会走向</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-22.html"><span class="t-en">Tuesday, September 22</span><span class="t-zh">9月22日 星期二</span></a>
+      <span class="m"> · <span class="t-en">57 items</span><span class="t-zh">57 条</span></span>
+      <div class="m"><span class="t-en">The European Union’s automotive sector needs a plan, not undue protection</span><span class="t-zh">欧盟汽车业需要规划，而非过度保护</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-21.html"><span class="t-en">Monday, September 21</span><span class="t-zh">9月21日 星期一</span></a>
+      <span class="m"> · <span class="t-en">19 items</span><span class="t-zh">19 条</span></span>
+      <div class="m"><span class="t-en">China Still Has What America Needs</span><span class="t-zh">中国仍握有美国离不开的筹码</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-20.html"><span class="t-en">Sunday, September 20</span><span class="t-zh">9月20日 星期日</span></a>
+      <span class="m"> · <span class="t-en">1 item</span><span class="t-zh">1 条</span></span>
+      <div class="m"><span class="t-en">What the Greenland deal means for the transatlantic alliance</span><span class="t-zh">格陵兰协议对跨大西洋联盟意味着什么</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-19.html"><span class="t-en">Saturday, September 19</span><span class="t-zh">9月19日 星期六</span></a>
+      <span class="m"> · <span class="t-en">51 items</span><span class="t-zh">51 条</span></span>
+      <div class="m"><span class="t-en">Will the Trump-Xi summit make limited progress on AI?</span><span class="t-zh">特朗普习近平峰会：AI合作能否取得有限进展</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-18.html"><span class="t-en">Friday, September 18</span><span class="t-zh">9月18日 星期五</span></a>
+      <span class="m"> · <span class="t-en">67 items</span><span class="t-zh">67 条</span></span>
+      <div class="m"><span class="t-en">Three Facts Straightening Out the Debate Over Bonus Depreciation</span><span class="t-zh">关于加速折旧的三个事实，别再误读了</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-17.html"><span class="t-en">Thursday, September 17</span><span class="t-zh">9月17日 星期四</span></a>
+      <span class="m"> · <span class="t-en">70 items</span><span class="t-zh">70 条</span></span>
+      <div class="m"><span class="t-en">75% of Americans Say Tariffs Will Be Important to Their Vote in the Midterms</span><span class="t-zh">七成五美国人称关税将影响中期选举投票</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-16.html"><span class="t-en">Wednesday, September 16</span><span class="t-zh">9月16日 星期三</span></a>
+      <span class="m"> · <span class="t-en">61 items</span><span class="t-zh">61 条</span></span>
+      <div class="m"><span class="t-en">Trump and Xi Can’t Stop the U.S.-China Spiral</span><span class="t-zh">特朗普与习近平难止美中关系螺旋式下滑</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-15.html"><span class="t-en">Tuesday, September 15</span><span class="t-zh">9月15日 星期二</span></a>
+      <span class="m"> · <span class="t-en">80 items</span><span class="t-zh">80 条</span></span>
+      <div class="m"><span class="t-en">Power and Tax Policy: When Does Leveraging Market Access as a Coercive Geoeconomic...</span><span class="t-zh">当关税与税收成为胁迫工具：地缘经济博弈的成败之道</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-14.html"><span class="t-en">Monday, September 14</span><span class="t-zh">9月14日 星期一</span></a>
+      <span class="m"> · <span class="t-en">31 items</span><span class="t-zh">31 条</span></span>
+      <div class="m"><span class="t-en">Europe’s Hidden Trade Advantage</span><span class="t-zh">欧洲隐藏的贸易优势</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-12.html"><span class="t-en">Saturday, September 12</span><span class="t-zh">9月12日 星期六</span></a>
+      <span class="m"> · <span class="t-en">55 items</span><span class="t-zh">55 条</span></span>
+      <div class="m"><span class="t-en">Forward Guidance Keeps Forcing Bad Monetary Policy</span><span class="t-zh">前瞻指引为何一再制造糟糕的货币政策</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-11.html"><span class="t-en">Friday, September 11</span><span class="t-zh">9月11日 星期五</span></a>
+      <span class="m"> · <span class="t-en">68 items</span><span class="t-zh">68 条</span></span>
+      <div class="m"><span class="t-en">You&#39;re already getting socialism—and Democratic Socialists have nothing to do with it</span><span class="t-zh">你已经身处“社会主义”之中——与美国民主社会主义者组织（DSA）无关</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-10.html"><span class="t-en">Thursday, September 10</span><span class="t-zh">9月10日 星期四</span></a>
+      <span class="m"> · <span class="t-en">62 items</span><span class="t-zh">62 条</span></span>
+      <div class="m"><span class="t-en">China’s artificial intelligence goals and strategic choices for Europe</span><span class="t-zh">中国人工智能战略的目标与欧洲的选择</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-09.html"><span class="t-en">Wednesday, September 09</span><span class="t-zh">9月9日 星期三</span></a>
+      <span class="m"> · <span class="t-en">83 items</span><span class="t-zh">83 条</span></span>
+      <div class="m"><span class="t-en">American Power: A View from China</span><span class="t-zh">美国实力：一种中国视角</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-08.html"><span class="t-en">Tuesday, September 08</span><span class="t-zh">9月8日 星期二</span></a>
+      <span class="m"> · <span class="t-en">18 items</span><span class="t-zh">18 条</span></span>
+      <div class="m"><span class="t-en">What is driving the global rise in long-term interest rates?</span><span class="t-zh">全球长期利率为何持续攀升</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-07.html"><span class="t-en">Monday, September 07</span><span class="t-zh">9月7日 星期一</span></a>
+      <span class="m"> · <span class="t-en">10 items</span><span class="t-zh">10 条</span></span>
+      <div class="m"><span class="t-en">Tough choices ahead as the US pushes a global artificial-intelligence divide</span><span class="t-zh">美国推动全球AI阵营分裂，盟友陷入两难</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-05.html"><span class="t-en">Saturday, September 05</span><span class="t-zh">9月5日 星期六</span></a>
+      <span class="m"> · <span class="t-en">42 items</span><span class="t-zh">42 条</span></span>
+      <div class="m"><span class="t-en">Windfall Profits Taxes in Europe, 2026</span><span class="t-zh">2026年欧洲暴利税全景：从能源公司转向银行业</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-04.html"><span class="t-en">Friday, September 04</span><span class="t-zh">9月4日 星期五</span></a>
+      <span class="m"> · <span class="t-en">59 items</span><span class="t-zh">59 条</span></span>
+      <div class="m"><span class="t-en">Has the Chinese yuan&#39;s rise in global usage hit a wall?</span><span class="t-zh">人民币国际化的上升势头触及瓶颈</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-03.html"><span class="t-en">Thursday, September 03</span><span class="t-zh">9月3日 星期四</span></a>
+      <span class="m"> · <span class="t-en">44 items</span><span class="t-zh">44 条</span></span>
+      <div class="m"><span class="t-en">What Five Revenue Raisers in the Options Guide Tell Us About Sound Tax Reform</span><span class="t-zh">从五项增收方案看合理税改应遵循的原则</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-02.html"><span class="t-en">Wednesday, September 02</span><span class="t-zh">9月2日 星期三</span></a>
+      <span class="m"> · <span class="t-en">67 items</span><span class="t-zh">67 条</span></span>
+      <div class="m"><span class="t-en">Strengthening the U.S. Semiconductor Manufacturing Workforce</span><span class="t-zh">强化美国半导体制造业劳动力</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-09-01.html"><span class="t-en">Tuesday, September 01</span><span class="t-zh">9月1日 星期二</span></a>
+      <span class="m"> · <span class="t-en">59 items</span><span class="t-zh">59 条</span></span>
+      <div class="m"><span class="t-en">Waiting for the Trade Deficit to Go Away</span><span class="t-zh">美国贸易逆差为何迟迟未见收窄</span></div>
+    </li>
+    
+  </ul>
+  
+  <h2><span class="t-en">August 2026</span><span class="t-zh">2026年8月</span></h2>
+  <ul>
+    
+    <li>
+      <a href="digest-2026-08-31.html"><span class="t-en">Monday, August 31</span><span class="t-zh">8月31日 星期一</span></a>
+      <span class="m"> · <span class="t-en">12 items</span><span class="t-zh">12 条</span></span>
+      <div class="m"><span class="t-en">Tax Policy Options to Promote Employment and Mitigate Federal Revenue Impacts in the Age of AI</span><span class="t-zh">AI冲击就业与税基，RAND提六类税改方案</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-30.html"><span class="t-en">Sunday, August 30</span><span class="t-zh">8月30日 星期日</span></a>
+      <span class="m"> · <span class="t-en">3 items</span><span class="t-zh">3 条</span></span>
+      <div class="m"><span class="t-en">A revolutionary coffee: The impact of Syria’s removal from the terrorism sponsor list</span><span class="t-zh">除名之后：一杯咖啡里的叙利亚新变局</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-29.html"><span class="t-en">Saturday, August 29</span><span class="t-zh">8月29日 星期六</span></a>
+      <span class="m"> · <span class="t-en">37 items</span><span class="t-zh">37 条</span></span>
+      <div class="m"><span class="t-en">An AI Tax Boom Could Curtail America’s Debt. But Not Solve It: Andrew Duehren in NYT</span><span class="t-zh">AI税收热潮能缓解美债但无法根治</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-28.html"><span class="t-en">Friday, August 28</span><span class="t-zh">8月28日 星期五</span></a>
+      <span class="m"> · <span class="t-en">65 items</span><span class="t-zh">65 条</span></span>
+      <div class="m"><span class="t-en">A Great Rebalancing Is Coming</span><span class="t-zh">大再平衡将至：谁来承担全球贸易调整的代价</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-27.html"><span class="t-en">Thursday, August 27</span><span class="t-zh">8月27日 星期四</span></a>
+      <span class="m"> · <span class="t-en">57 items</span><span class="t-zh">57 条</span></span>
+      <div class="m"><span class="t-en">Profit shifting, tax harmonisation and investment in the EU single market: a trilemma</span><span class="t-zh">欧盟利润转移治理成功后的公司税三难困境</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-26.html"><span class="t-en">Wednesday, August 26</span><span class="t-zh">8月26日 星期三</span></a>
+      <span class="m"> · <span class="t-en">58 items</span><span class="t-zh">58 条</span></span>
+      <div class="m"><span class="t-en">The White House’s Science Strategy Gets Two Big Things Right</span><span class="t-zh">白宫科学战略抓对了两件大事</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-25.html"><span class="t-en">Tuesday, August 25</span><span class="t-zh">8月25日 星期二</span></a>
+      <span class="m"> · <span class="t-en">45 items</span><span class="t-zh">45 条</span></span>
+      <div class="m"><span class="t-en">Did the 2022 energy inflation surge dent European Central Bank and Fed credibility?...</span><span class="t-zh">欧美央行信誉经受住2022年能源通胀冲击考验</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-24.html"><span class="t-en">Monday, August 24</span><span class="t-zh">8月24日 星期一</span></a>
+      <span class="m"> · <span class="t-en">60 items</span><span class="t-zh">60 条</span></span>
+      <div class="m"><span class="t-en">China’s Arctic Silk Road is now a reality</span><span class="t-zh">中国“北极丝路”已成现实</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-23.html"><span class="t-en">Sunday, August 23</span><span class="t-zh">8月23日 星期日</span></a>
+      <span class="m"> · <span class="t-en">3 items</span><span class="t-zh">3 条</span></span>
+      <div class="m"><span class="t-en">The ROAD to Housing Act Calls on HUD to Expand Access to Small-Dollar Loans. Here Are...</span><span class="t-zh">《通往住房之路法案》（ROAD to Housing Act）要求扩大小额贷款，两条路径可行</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-22.html"><span class="t-en">Saturday, August 22</span><span class="t-zh">8月22日 星期六</span></a>
+      <span class="m"> · <span class="t-en">37 items</span><span class="t-zh">37 条</span></span>
+      <div class="m"><span class="t-en">Sixty Years of Steel Tariffs Haven&#39;t Worked. More Won&#39;t Either</span><span class="t-zh">六十年钢铁关税政策效果不彰</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-21.html"><span class="t-en">Friday, August 21</span><span class="t-zh">8月21日 星期五</span></a>
+      <span class="m"> · <span class="t-en">73 items</span><span class="t-zh">73 条</span></span>
+      <div class="m"><span class="t-en">Why Criminals Love the Chinese Economy</span><span class="t-zh">为何罪犯钟爱中国经济</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-20.html"><span class="t-en">Thursday, August 20</span><span class="t-zh">8月20日 星期四</span></a>
+      <span class="m"> · <span class="t-en">39 items</span><span class="t-zh">39 条</span></span>
+      <div class="m"><span class="t-en">The “Miracle” of the Japan-US Alliance Continues</span><span class="t-zh">日美同盟在印太战略中的持续价值</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-19.html"><span class="t-en">Wednesday, August 19</span><span class="t-zh">8月19日 星期三</span></a>
+      <span class="m"> · <span class="t-en">68 items</span><span class="t-zh">68 条</span></span>
+      <div class="m"><span class="t-en">A China Strategy That Lasts</span><span class="t-zh">持久的中国战略</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-18.html"><span class="t-en">Tuesday, August 18</span><span class="t-zh">8月18日 星期二</span></a>
+      <span class="m"> · <span class="t-en">51 items</span><span class="t-zh">51 条</span></span>
+      <div class="m"><span class="t-en">How secure is Taiwan? The view from Taipei</span><span class="t-zh">台湾的安全处境如何？来自台北的视角</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-17.html"><span class="t-en">Monday, August 17</span><span class="t-zh">8月17日 星期一</span></a>
+      <span class="m"> · <span class="t-en">15 items</span><span class="t-zh">15 条</span></span>
+      <div class="m"><span class="t-en">The Cost of Keeping China Out</span><span class="t-zh">拒华的代价</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-16.html"><span class="t-en">Sunday, August 16</span><span class="t-zh">8月16日 星期日</span></a>
+      <span class="m"> · <span class="t-en">2 items</span><span class="t-zh">2 条</span></span>
+      <div class="m"><span class="t-en">Letter to the Editor: Fighting Fraud Won’t Fix the Federal Budget</span><span class="t-zh">评论：打击欺诈无法解决联邦预算问题</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-15.html"><span class="t-en">Saturday, August 15</span><span class="t-zh">8月15日 星期六</span></a>
+      <span class="m"> · <span class="t-en">10 items</span><span class="t-zh">10 条</span></span>
+      <div class="m"><span class="t-en">The DSA Can Abolish Bills—It Can’t Abolish Costs</span><span class="t-zh">民主社会主义能废除账单，却无法废除成本</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-14.html"><span class="t-en">Friday, August 14</span><span class="t-zh">8月14日 星期五</span></a>
+      <span class="m"> · <span class="t-en">40 items</span><span class="t-zh">40 条</span></span>
+      <div class="m"><span class="t-en">The Long Shadow of the Iran Shock</span><span class="t-zh">伊朗冲击的长期影响</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-13.html"><span class="t-en">Thursday, August 13</span><span class="t-zh">8月13日 星期四</span></a>
+      <span class="m"> · <span class="t-en">89 items</span><span class="t-zh">89 条</span></span>
+      <div class="m"><span class="t-en">The Next Global Economic Crisis Could Be Made in China</span><span class="t-zh">下一场全球经济危机可能由中国引发</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-12.html"><span class="t-en">Wednesday, August 12</span><span class="t-zh">8月12日 星期三</span></a>
+      <span class="m"> · <span class="t-en">55 items</span><span class="t-zh">55 条</span></span>
+      <div class="m"><span class="t-en">The AI Growth Paradox</span><span class="t-zh">人工智能增长悖论</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-11.html"><span class="t-en">Tuesday, August 11</span><span class="t-zh">8月11日 星期二</span></a>
+      <span class="m"> · <span class="t-en">56 items</span><span class="t-zh">56 条</span></span>
+      <div class="m"><span class="t-en">The renminbi’s hardest mile is only now beginning</span><span class="t-zh">人民币最艰难的里程碑才刚开始</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-10.html"><span class="t-en">Monday, August 10</span><span class="t-zh">8月10日 星期一</span></a>
+      <span class="m"> · <span class="t-en">10 items</span><span class="t-zh">10 条</span></span>
+      <div class="m"><span class="t-en">Why China Worries About North Korea</span><span class="t-zh">中国为何担忧朝鲜</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-08.html"><span class="t-en">Saturday, August 08</span><span class="t-zh">8月8日 星期六</span></a>
+      <span class="m"> · <span class="t-en">54 items</span><span class="t-zh">54 条</span></span>
+      <div class="m"><span class="t-en">China&#39;s property bust is spilling across its borders</span><span class="t-zh">中国房地产危机向海外蔓延</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-07.html"><span class="t-en">Friday, August 07</span><span class="t-zh">8月7日 星期五</span></a>
+      <span class="m"> · <span class="t-en">49 items</span><span class="t-zh">49 条</span></span>
+      <div class="m"><span class="t-en">The Chinese Way of Lawfare</span><span class="t-zh">中国的司法战术</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-06.html"><span class="t-en">Thursday, August 06</span><span class="t-zh">8月6日 星期四</span></a>
+      <span class="m"> · <span class="t-en">52 items</span><span class="t-zh">52 条</span></span>
+      <div class="m"><span class="t-en">The Dollar Boomerang Threat: Washington’s Push to Back the Yen</span><span class="t-zh">美元回旋威胁：华盛顿支持日元的动机</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-05.html"><span class="t-en">Wednesday, August 05</span><span class="t-zh">8月5日 星期三</span></a>
+      <span class="m"> · <span class="t-en">60 items</span><span class="t-zh">60 条</span></span>
+      <div class="m"><span class="t-en">Can Europe survive China Shock 2.0?</span><span class="t-zh">欧洲能否度过“中国冲击2.0”</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-04.html"><span class="t-en">Tuesday, August 04</span><span class="t-zh">8月4日 星期二</span></a>
+      <span class="m"> · <span class="t-en">97 items</span><span class="t-zh">97 条</span></span>
+      <div class="m"><span class="t-en">The War China Might Choose</span><span class="t-zh">中国可能选择的台湾战争方案</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-03.html"><span class="t-en">Monday, August 03</span><span class="t-zh">8月3日 星期一</span></a>
+      <span class="m"> · <span class="t-en">8 items</span><span class="t-zh">8 条</span></span>
+      <div class="m"><span class="t-en">China’s Quiet Quest to Dominate Latin America</span><span class="t-zh">中国悄然谋求主导拉美</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-02.html"><span class="t-en">Sunday, August 02</span><span class="t-zh">8月2日 星期日</span></a>
+      <span class="m"> · <span class="t-en">44 items</span><span class="t-zh">44 条</span></span>
+      <div class="m"><span class="t-en">Defusing Japan and China’s unmanaged security dilemma</span><span class="t-zh">化解日中未管控的安全困境</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-08-01.html"><span class="t-en">Saturday, August 01</span><span class="t-zh">8月1日 星期六</span></a>
+      <span class="m"> · <span class="t-en">42 items</span><span class="t-zh">42 条</span></span>
+      <div class="m"><span class="t-en">How “Liberation Day” Cost America Its Tourists</span><span class="t-zh">《解放日》如何让美国失去了游客</span></div>
+    </li>
+    
+  </ul>
+  
+  <h2><span class="t-en">July 2026</span><span class="t-zh">2026年7月</span></h2>
+  <ul>
+    
+    <li>
+      <a href="digest-2026-07-31.html"><span class="t-en">Friday, July 31</span><span class="t-zh">7月31日 星期五</span></a>
+      <span class="m"> · <span class="t-en">65 items</span><span class="t-zh">65 条</span></span>
+      <div class="m"><span class="t-en">How did Trump’s 2025 trade war affect the decoupling of US-China supply chains?</span><span class="t-zh">特朗普2025年贸易战如何影响美中供应链脱钩</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-30.html"><span class="t-en">Thursday, July 30</span><span class="t-zh">7月30日 星期四</span></a>
+      <span class="m"> · <span class="t-en">28 items</span><span class="t-zh">28 条</span></span>
+      <div class="m"><span class="t-en">The Next Phase of China’s Minority Crackdown</span><span class="t-zh">中国少数民族打压进入新阶段</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-29.html"><span class="t-en">Wednesday, July 29</span><span class="t-zh">7月29日 星期三</span></a>
+      <span class="m"> · <span class="t-en">117 items</span><span class="t-zh">117 条</span></span>
+      <div class="m"><span class="t-en">2026 Pacific Aid Map Report</span><span class="t-zh">2026年《太平洋援助地图》报告</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-28.html"><span class="t-en">Tuesday, July 28</span><span class="t-zh">7月28日 星期二</span></a>
+      <span class="m"> · <span class="t-en">58 items</span><span class="t-zh">58 条</span></span>
+      <div class="m"><span class="t-en">A new US rule to restrict student visas will hurt the US economy</span><span class="t-zh">美国新规限制学生签证将损害美国经济</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-27.html"><span class="t-en">Monday, July 27</span><span class="t-zh">7月27日 星期一</span></a>
+      <span class="m"> · <span class="t-en">12 items</span><span class="t-zh">12 条</span></span>
+      <div class="m"><span class="t-en">How Asia Learned to Live With “America First”</span><span class="t-zh">亚洲如何学会与“美国优先”共处</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-26.html"><span class="t-en">Sunday, July 26</span><span class="t-zh">7月26日 星期日</span></a>
+      <span class="m"> · <span class="t-en">4 items</span><span class="t-zh">4 条</span></span>
+      <div class="m"><span class="t-en">A Path Forward on AI Safety for the United States and China</span><span class="t-zh">中美在人工智能安全领域的破局之道</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-25.html"><span class="t-en">Saturday, July 25</span><span class="t-zh">7月25日 星期六</span></a>
+      <span class="m"> · <span class="t-en">54 items</span><span class="t-zh">54 条</span></span>
+      <div class="m"><span class="t-en">Puzzles in the world economy</span><span class="t-zh">世界经济的未解之谜</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-24.html"><span class="t-en">Friday, July 24</span><span class="t-zh">7月24日 星期五</span></a>
+      <span class="m"> · <span class="t-en">63 items</span><span class="t-zh">63 条</span></span>
+      <div class="m"><span class="t-en">America Still Has the Upper Hand Over China</span><span class="t-zh">美国对华仍占上风</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-23.html"><span class="t-en">Thursday, July 23</span><span class="t-zh">7月23日 星期四</span></a>
+      <span class="m"> · <span class="t-en">50 items</span><span class="t-zh">50 条</span></span>
+      <div class="m"><span class="t-en">Conflict-Driven Chokepoint Disruptions</span><span class="t-zh">冲突下的全球咽喉要道中断风险</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-22.html"><span class="t-en">Wednesday, July 22</span><span class="t-zh">7月22日 星期三</span></a>
+      <span class="m"> · <span class="t-en">78 items</span><span class="t-zh">78 条</span></span>
+      <div class="m"><span class="t-en">When China Gets Its Own Mythos</span><span class="t-zh">当中国拥有了自己的Mythos</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-21.html"><span class="t-en">Tuesday, July 21</span><span class="t-zh">7月21日 星期二</span></a>
+      <span class="m"> · <span class="t-en">57 items</span><span class="t-zh">57 条</span></span>
+      <div class="m"><span class="t-en">Will China replace America on the world stage?</span><span class="t-zh">中国会在世界舞台上取代美国吗？</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-20.html"><span class="t-en">Monday, July 20</span><span class="t-zh">7月20日 星期一</span></a>
+      <span class="m"> · <span class="t-en">10 items</span><span class="t-zh">10 条</span></span>
+      <div class="m"><span class="t-en">Why Chinese claims of sovereignty over the Batanes cannot be ignored</span><span class="t-zh">中国对巴坦群岛主权主张为何不容忽视</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-19.html"><span class="t-en">Sunday, July 19</span><span class="t-zh">7月19日 星期日</span></a>
+      <span class="m"> · <span class="t-en">2 items</span><span class="t-zh">2 条</span></span>
+      <div class="m"><span class="t-en">Messi’s last dance—and America’s arrival</span><span class="t-zh">梅西谢幕在即，美国足球迎来高光时刻</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-18.html"><span class="t-en">Saturday, July 18</span><span class="t-zh">7月18日 星期六</span></a>
+      <span class="m"> · <span class="t-en">102 items</span><span class="t-zh">102 条</span></span>
+      <div class="m"><span class="t-en">Trump’s New Tariffs: What to Know</span><span class="t-zh">特朗普关税新政：你需要知道的</span></div>
+    </li>
+    
+    <li>
+      <a href="digest-2026-07-17.html"><span class="t-en">Friday, July 17</span><span class="t-zh">7月17日 星期五</span></a>
+      <span class="m"> · <span class="t-en">426 items</span><span class="t-zh">426 条</span></span>
+      <div class="m"><span class="t-en">China Has Caught Up in Frontier AI</span><span class="t-zh">中国前沿AI技术已迎头赶上</span></div>
+    </li>
+    
+  </ul>
+  
+  <footer>
+    <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+    <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+    <a href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
+    <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+    <a href="feed.xml"><span class="t-en">feed</span><span class="t-zh">订阅</span></a>
+    <span><time class="updated" datetime="2026-12-10T18:38:02Z"><span class="t-en">updated 2026-12-10</span><span class="t-zh">更新于 2026-12-10</span></time>
+<script>
+(function () {
+  var el = document.querySelector("time.updated");
+  var then = Date.parse(el.getAttribute("datetime"));
+  function show() {
+    var min = Math.floor((Date.now() - then) / 60000);
+    if (isNaN(min) || min >= 7 * 1440) return;
+    var en = "updated just now", zh = "刚刚更新";
+    if (min >= 1) {
+      var unit = min < 60 ? [min, "minute", "分钟"]
+               : min < 1440 ? [Math.floor(min / 60), "hour", "小时"]
+               : [Math.floor(min / 1440), "day", "天"];
+      en = "updated " + unit[0] + " " + unit[1] + (unit[0] === 1 ? "" : "s") + " ago";
+      zh = unit[0] + unit[2] + "前更新";
+    }
+    el.querySelector(".t-en").textContent = en;
+    el.querySelector(".t-zh").textContent = zh;
+  }
+  show();
+  setInterval(show, 60000);
+})();
+</script></span>
+  </footer>
+</main>
+<button type="button" class="totop" id="toTop" aria-label="back to top / 返回顶部">↑</button>
+<script>
+(function () {
+  var nav = document.getElementById("topnav");
+  var sentinel = document.getElementById("navSentinel");
+  if (nav && sentinel && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      nav.classList.toggle("stuck", !entries[0].isIntersecting);
+    }).observe(sentinel);
+  }
+  // narrow screens: keep the current page in view in the scrolling link
+  // strip, on load and after a language switch changes the label widths
+  var navLinks = nav && nav.querySelector(".navlinks");
+  var navHere = navLinks && navLinks.querySelector(".here");
+  function showNavHere() {
+    if (navHere && navLinks.scrollWidth > navLinks.clientWidth)
+      navLinks.scrollLeft = navHere.offsetLeft - navLinks.offsetLeft
+        - (navLinks.clientWidth - navHere.offsetWidth) / 2;
+  }
+  showNavHere();
+
+  // theme toggle: an explicit choice, stored, overriding the OS scheme
+  var themeBtn = document.getElementById("themeToggle");
+  if (themeBtn) themeBtn.addEventListener("click", function () {
+    var root = document.documentElement;
+    var toLight = root.getAttribute("data-theme") !== "light";
+    if (toLight) root.setAttribute("data-theme", "light");
+    else root.removeAttribute("data-theme");
+    try { localStorage.setItem("ttt-theme", toLight ? "light" : "dark"); }
+    catch (e) {}
+  });
+
+  // language toggle: same contract as the theme toggle (chrome swaps via
+  // CSS; only document.title needs JS)
+  var TITLE_EN = "Think Tank Tracker \u2014 Archive";
+  var TITLE_ZH = "Think Tank Tracker \u2014 \u5f80\u671f";
+  function applyLangAttrs() {
+    var zh = document.documentElement.getAttribute("data-lang") === "zh";
+    document.title = zh ? TITLE_ZH : TITLE_EN;
+  }
+  applyLangAttrs();
+  var langBtn = document.getElementById("langToggle");
+  if (langBtn) langBtn.addEventListener("click", function () {
+    var root = document.documentElement;
+    var toZh = root.getAttribute("data-lang") !== "zh";
+    if (toZh) { root.setAttribute("data-lang", "zh"); root.lang = "zh-Hans"; }
+    else { root.removeAttribute("data-lang"); root.lang = "en"; }
+    try { localStorage.setItem("ttt-lang", toZh ? "zh" : "en"); } catch (e) {}
+    applyLangAttrs();
+    showNavHere();
+  });
+
+  // back to top: rides in once the reader is a screen down; the click is
+  // the only smooth scroll on the site, so it defers to reduced motion
+  var topBtn = document.getElementById("toTop");
+  if (topBtn) {
+    var topTick = false;
+    var syncTop = function () {
+      topBtn.classList.toggle("show", window.scrollY > 600);
+      topTick = false;
+    };
+    addEventListener("scroll", function () {
+      if (!topTick) { topTick = true; requestAnimationFrame(syncTop); }
+    }, { passive: true });
+    syncTop();
+    topBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior:
+        matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    });
+  }
+})();
+</script>
+</body>
+</html>
