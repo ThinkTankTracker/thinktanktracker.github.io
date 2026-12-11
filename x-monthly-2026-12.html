@@ -21,56 +21,131 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="alternate" type="application/atom+xml" title="Think Tank Tracker" href="feed.xml">
 <style>
-  /* Informal identity, distinct from the digest's navy: this page is
-     individual chatter, not institutional research.
-     Theme and language share the MAIN SITE's contract and storage keys
-     (ttt-theme / ttt-lang) — see x_pulse.html.j2 for the full note.
-     --accent2 marks the topic_break world (键政圈): teal/orange is a
-     colorblind-safe pair, so color alone can carry the split. */
+  /* ChinaX sits inside the site's chrome (title, nav, footer, background
+     and ink — see _x_chrome.css.j2) but keeps its own content accent: teal,
+     with orange for the topic_break world (键政圈), a colorblind-safe pair,
+     so color alone can carry the split. That and the amber EXPERIMENTAL tag
+     mark it as the site's experiment: individual chatter, not institutional
+     research. Theme and language share the main site's contract and storage
+     keys (ttt-theme / ttt-lang). */
   :root { color-scheme: dark;
-          --accent: #2dd4bf; --muted: #94a3b8; --rule: #334155;
-          --bg: #0f172a; --fg: #e2e8f0; --chip-bg: #1e293b;
+          --bg: #0d1117; --panel: #161b22; --line: #21262d; --line-2: #30363d;
+          --ink: #e6edf3; --soft: #b7bfc7; --muted: #9198a1;
+          --site: #4cc9f0; --star: #f0b72f;
+          --accent: #2dd4bf; --accent2: #fb923c; --accent2-soft: #7c2d12;
           --seg-rule: #134e4a;
-          --accent2: #fb923c; --accent2-soft: #7c2d12; }
+          --fg: var(--ink); --rule: var(--line-2); --chip-bg: var(--panel);
+          --cjk: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei",
+                 "Noto Sans CJK SC", "Noto Sans SC";
+          --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New",
+                  var(--cjk), monospace;
+          --sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+                  var(--cjk), sans-serif; }
   :root[data-theme="light"] {
     color-scheme: light;
-    --accent: #0f766e; --muted: #6b7280; --rule: #e5e7eb;
-    --bg: #ffffff; --fg: #111827; --chip-bg: #ffffff;
-    --seg-rule: #99f6e4;
-    --accent2: #c2410c; --accent2-soft: #fed7aa; }
+    --bg: #f6f8fa; --panel: #ffffff; --line: #d8dee4; --line-2: #afb8c1;
+    --ink: #1f2328; --soft: #424a53; --muted: #656d76;
+    --site: #077799; --star: #9a6700;
+    --accent: #0f766e; --accent2: #c2410c; --accent2-soft: #fed7aa;
+    --seg-rule: #99f6e4; --rule: var(--line); }
   :root:not([data-lang="zh"]) .t-zh { display: none; }
   :root[data-lang="zh"] .t-en { display: none; }
+  /* --- site chrome, shared by the ChinaX pages --------------------------
+     The title, nav, footer and back-to-top are the main site's, copied from
+     archive.html.j2 (every page carries its own copy of the nav, so a nav
+     change touches each template). The chrome links wear the site's blue
+     (--site); the ChinaX content below keeps its own teal (--accent). */
   * { box-sizing: border-box; }
-  body { margin: 0 auto; max-width: 760px; padding: 2rem 1.25rem 4rem;
-         font-family: -apple-system, "Segoe UI", "PingFang SC",
-         "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-         background: var(--bg); color: var(--fg); line-height: 1.6; }
-  header { border-bottom: 2px solid var(--accent); padding-bottom: .75rem;
-           margin-bottom: 1rem; }
-  h1 { font-size: 1.4rem; margin: 0 0 .25rem; color: var(--accent); }
-  .exp { display: inline-block; vertical-align: middle; margin-left: .5rem;
-         font-size: .68rem; font-weight: 600; letter-spacing: .05em;
-         color: #92400e; background: #fef3c7; border: 1px solid #fcd34d;
-         border-radius: 3px; padding: .05rem .4rem; text-transform: uppercase; }
-  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
-  .crumbs { display: flex; justify-content: space-between; align-items: baseline;
-            gap: 1rem; font-size: .9rem; margin: 0 0 .7rem; }
-  .crumbs a { color: var(--muted); text-decoration: none; }
-  .crumbs a:hover { color: var(--accent); }
-  .langtoggle, .themetoggle { font: inherit; color: var(--muted);
-                 background: none; border: 0; cursor: pointer; padding: 0; }
-  .themetoggle { margin-left: .9rem; }
-  .langtoggle .lt-sep { color: var(--rule); margin: 0 4px; }
+  html { scrollbar-gutter: stable; }
+  body { margin: 0; font-family: var(--sans); font-size: 15px; line-height: 1.6;
+         color: var(--ink); background: var(--bg); overflow-x: clip; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 24px 80px; }
+  /* the posts read best in a narrower column than the site's lists */
+  .xbody { max-width: 760px; }
+  .wrap > h1 { font-size: 27px; font-weight: 650; line-height: 1.3; margin: 0 0 2px; }
+  .wrap > h1 a { color: inherit; text-decoration: none; }
+  .wrap > h1 a:hover { color: var(--site); }
+  .issue { font: 500 15px var(--mono); color: var(--soft); }
+  /* the one loud mark: this section is an experiment */
+  .exp { font: 600 10px var(--mono); letter-spacing: .12em; text-transform: uppercase;
+         color: var(--star); border: 1px solid color-mix(in srgb, var(--star) 50%, transparent);
+         border-radius: 3px; padding: 1px 6px; margin-left: 10px; vertical-align: 2px; }
+  .topnav { position: sticky; top: 0; z-index: 30; display: flex;
+            align-items: center; gap: 22px; margin: 10px 0 8px;
+            height: 44px; font: 13.5px var(--mono); letter-spacing: .05em;
+            background: var(--bg);
+            view-transition-name: ttt-nav;
+            transition: background-color .25s ease, border-color .25s ease,
+                        font-size .2s ease; }
+  .topnav a { color: var(--site); text-decoration: none; padding-bottom: 2px;
+              border-bottom: 1px solid transparent; }
+  .topnav a:hover { border-bottom-color: var(--site); }
+  .topnav .here { color: var(--ink); border-bottom: 1px solid var(--line-2);
+                  padding-bottom: 2px; }
+  .topnav .brand { display: none; font: 700 11.5px var(--mono);
+                   letter-spacing: .22em; color: var(--site);
+                   text-transform: uppercase; margin-right: auto;
+                   white-space: nowrap; padding-bottom: 0; border-bottom: none; }
+  .topnav.stuck { font-size: 14px;
+                  background: color-mix(in srgb, var(--bg) 90%, transparent);
+                  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+                  border-bottom: 1px solid var(--line);
+                  margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+                  padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+  .topnav.stuck .brand { display: inline; animation: brandin .28s ease; }
+  @media (max-width: 560px) { .topnav.stuck .brand { display: none; } }
+  @keyframes brandin { from { opacity: 0; transform: translateY(5px); } }
+  .langtoggle, .themetoggle { font: inherit; letter-spacing: inherit;
+                 color: var(--muted); background: none; border: 0;
+                 cursor: pointer; padding: 2px 0; }
+  .langtoggle { margin-left: auto; }
+  .langtoggle .lt-sep { color: var(--line-2); margin: 0 4px; }
   :root:not([data-lang="zh"]) .langtoggle .lt-en,
-  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--fg); }
+  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--ink); }
   :root:not([data-lang="zh"]) .langtoggle:hover .lt-zh,
-  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--accent); }
-  .themetoggle:hover { color: var(--accent); }
+  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--site); }
+  .themetoggle:hover { color: var(--site); }
   .themetoggle::before { content: "◐ "; }
   .themetoggle::after { content: "light"; }
   :root[data-theme="light"] .themetoggle::after { content: "dark"; }
   :root[data-lang="zh"] .themetoggle::after { content: "浅色"; }
   :root[data-lang="zh"][data-theme="light"] .themetoggle::after { content: "深色"; }
+  @media (max-width: 700px) { .themetoggle::after { display: none; } }
+  .navlinks { display: contents; }
+  @media (max-width: 960px) {
+    .topnav { white-space: nowrap; }
+    .navlinks { display: flex; align-items: center; gap: inherit; min-width: 0;
+                padding: 4px 16px 4px 0; overflow-x: auto;
+                overscroll-behavior-x: contain; scrollbar-width: none;
+                -webkit-mask-image: linear-gradient(to left, transparent, #000 16px);
+                mask-image: linear-gradient(to left, transparent, #000 16px); }
+    .navlinks::-webkit-scrollbar { display: none; }
+  }
+  @media (max-width: 560px) { .topnav { gap: 16px; } .wrap { padding: 28px 16px 64px; } }
+  .xnote { color: var(--muted); font-size: 12.5px; margin: 3rem 0 0; }
+  footer.site { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 14px;
+                font: 11px var(--mono); color: var(--muted); display: flex; gap: 16px;
+                flex-wrap: wrap; }
+  footer.site a { color: var(--site); text-decoration: none; }
+  footer.site a:hover { text-decoration: underline; }
+  .totop { position: fixed; right: 18px; bottom: 18px; z-index: 25;
+           width: 36px; height: 36px; font: 15px var(--mono);
+           color: var(--muted); background: var(--panel);
+           border: 1px solid var(--line-2); border-radius: 6px; cursor: pointer;
+           opacity: 0; visibility: hidden; transform: translateY(6px);
+           transition: opacity .18s ease, transform .18s ease, visibility .18s,
+                       color .15s ease, border-color .15s ease; }
+  .totop.show { opacity: 1; visibility: visible; transform: none; }
+  .totop:hover { color: var(--site); border-color: var(--site); }
+  @view-transition { navigation: auto; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  .xhead { border-bottom: 2px solid var(--accent); padding: 14px 0 .75rem;
+           margin-bottom: 1.5rem; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .sub a { color: var(--accent); text-decoration: none; }
+  .sub a:hover { text-decoration: underline; }
   .chips { margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; }
   .chip { font-size: .78rem; border: 1px solid var(--rule); border-radius: 999px;
           padding: .1rem .6rem; cursor: pointer; background: var(--chip-bg);
@@ -87,7 +162,7 @@
   h2 { font-size: .95rem; margin: 1.8rem 0 .2rem; color: var(--accent);
        border-bottom: 1px solid var(--rule); padding-bottom: .2rem; }
   ul.posts { list-style: none; margin: 0; padding: 0; }
-  ul.posts li { border-top: 1px solid #f3f4f6; padding: .5rem 0; }
+  ul.posts li { border-top: 1px solid var(--line); padding: .5rem 0; }
   ul.posts li:first-child { border-top: 0; }
   .meta { font-size: .78rem; color: var(--muted); }
   .who { color: var(--accent); font-weight: 600; text-decoration: none; }
@@ -107,8 +182,6 @@
          border-radius: 3px; padding: 0 .3rem; margin-left: .3rem; }
   .seg + .seg { border-left: 2px solid var(--seg-rule); margin-top: .35rem;
                 padding-left: .6rem; }
-  footer { margin-top: 3rem; border-top: 1px solid var(--rule);
-           padding-top: .75rem; color: var(--muted); font-size: .78rem; }
 </style>
 <script>
   /* pre-paint theme + language: verbatim from the digest template — same
@@ -155,18 +228,31 @@
 <body>
 
 
-<header>
-  <nav class="crumbs">
-    <span><a href="index.html">← Think Tank Tracker</a> ·
-      <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></span>
-    <span><button type="button" class="langtoggle" id="langToggle"
-      aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button><button
-      type="button" class="themetoggle" id="themeToggle" aria-label="switch color theme"></button></span>
-  </nav>
-  <h1><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2026-12<span class="exp">experimental</span></h1>
+<main class="wrap">
+
+<h1><a href="index.html">Think Tank Tracker</a></h1>
+<div class="issue"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2026-12<span class="exp">experimental</span></div>
+<div id="navSentinel"></div>
+<nav class="topnav" id="topnav">
+  <a class="brand" href="index.html">Think Tank Tracker</a>
+  <div class="navlinks">
+    <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+    <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+    <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+    <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+    <a class="here" href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
+    <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  </div>
+  <button type="button" class="langtoggle" id="langToggle"
+          aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button>
+  <button type="button" class="themetoggle" id="themeToggle"
+          aria-label="switch color theme"></button>
+</nav>
+<div class="xbody">
+<header class="xhead">
   <p class="sub"><span class="t-en">First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.</span><span class="t-zh">X 上 China watcher 们的第一手发言——英文圈的经济、产业与政治,加上中文键政圈;即时、未经编辑。</span></p>
   <p class="sub"><span class="t-en">457 posts · 62 threads</span><span class="t-zh">457 条帖子 · 62 组推文串</span> ·
-    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2026-12-11 (Beijing time)</span><span class="t-zh">更新于 2026-12-11(北京时间)</span></p>
+    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2026-12-11 (Beijing time)</span><span class="t-zh">更新于 2026-12-11(北京时间)</span> · <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></p>
   <div class="chips" id="chips">
     <span class="chip on" data-handle=""><span class="t-en">All</span><span class="t-zh">全部</span><span class="n">457</span></span>
     
@@ -5648,9 +5734,59 @@ https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/<a href="h
 </section>
 
 
-<footer>
-  <span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span>
+<p class="xnote"><span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span></p>
+</div>
+
+<footer class="site">
+  <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+  <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+  <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+  <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+  <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  <a href="feed.xml"><span class="t-en">feed</span><span class="t-zh">订阅</span></a>
 </footer>
+<button type="button" class="totop" id="toTop" aria-label="back to top / 返回顶部">↑</button>
+<script>
+  (function () {
+    // condense the title nav into a pinned bar once it reaches the top
+    var nav = document.getElementById("topnav");
+    var sentinel = document.getElementById("navSentinel");
+    if (nav && sentinel && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        nav.classList.toggle("stuck", !entries[0].isIntersecting);
+      }).observe(sentinel);
+    }
+    // narrow screens: keep the current item in view in the scrolling strip,
+    // on load and after a language switch changes the label widths
+    var links = nav && nav.querySelector(".navlinks");
+    var here = links && links.querySelector(".here");
+    function showHere() {
+      if (here && links.scrollWidth > links.clientWidth)
+        links.scrollLeft = here.offsetLeft - links.offsetLeft
+          - (links.clientWidth - here.offsetWidth) / 2;
+    }
+    showHere();
+    var langBtn = document.getElementById("langToggle");
+    if (langBtn) langBtn.addEventListener("click", function () {
+      requestAnimationFrame(showHere);
+    });
+    // back to top: rides in once the reader is a screen down
+    var top = document.getElementById("toTop");
+    if (top) {
+      var tick = false;
+      var sync = function () { top.classList.toggle("show", scrollY > 600); tick = false; };
+      addEventListener("scroll", function () {
+        if (!tick) { tick = true; requestAnimationFrame(sync); }
+      }, { passive: true });
+      sync();
+      top.addEventListener("click", function () {
+        scrollTo({ top: 0, behavior:
+          matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      });
+    }
+  })();
+</script>
+</main>
 
 <script>
   (function () {
