@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://thinktanktracker.github.io/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://thinktanktracker.github.io/archive.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://thinktanktracker.github.io/all-items.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://thinktanktracker.github.io/dashboard.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://thinktanktracker.github.io/about.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://thinktanktracker.github.io/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://thinktanktracker.github.io/archive.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://thinktanktracker.github.io/all-items.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://thinktanktracker.github.io/dashboard.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://thinktanktracker.github.io/about.html</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://thinktanktracker.github.io/digest-2026-07-17.html</loc><lastmod>2026-07-17</lastmod></url>
   <url><loc>https://thinktanktracker.github.io/digest-2026-07-18.html</loc><lastmod>2026-07-18</lastmod></url>
   <url><loc>https://thinktanktracker.github.io/digest-2026-07-19.html</loc><lastmod>2026-07-19</lastmod></url>
@@ -149,4 +149,5 @@
   <url><loc>https://thinktanktracker.github.io/digest-2026-12-09.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://thinktanktracker.github.io/digest-2026-12-10.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://thinktanktracker.github.io/digest-2026-12-11.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://thinktanktracker.github.io/digest-2026-12-12.html</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>
