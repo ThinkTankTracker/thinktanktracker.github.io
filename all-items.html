@@ -164,7 +164,7 @@
   h2 { font: 11px var(--mono); letter-spacing: .2em; text-transform: uppercase;
        color: var(--muted); margin: 26px 0 8px; display: flex;
        align-items: center; gap: 10px; }
-  .content > section:first-child h2 { margin-top: 0; }
+  .content > section:first-of-type h2 { margin-top: 0; }
   h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
   /* rows hang-indent into a 16px gutter: the leading ▸ lives there, so
      title wraps and the opened summary stay aligned on the text edge */
@@ -219,7 +219,32 @@
   @media (pointer: coarse) { .exp { opacity: .5; } }
   #empty { display: none; font: 13px var(--mono); color: var(--muted);
            padding: 40px 0; text-align: center; }
-  #empty.show { display: block; }
+  /* active filters, shared by the digest and all-items: how many items the
+     current choice leaves, each condition as a removable chip, clear all */
+  .fbar { display: none; align-items: center; flex-wrap: wrap; gap: 8px;
+          font: 12px var(--mono); color: var(--muted);
+          margin: 0 0 20px; padding-bottom: 12px;
+          border-bottom: 1px solid var(--line); }
+  .fbar.show { display: flex; }
+  .fcount { color: var(--ink); font-weight: 600; margin-right: 4px; }
+  .fchips { display: contents; }
+  .fchip { font: inherit; color: var(--accent); cursor: pointer;
+           background: color-mix(in srgb, var(--accent) 10%, transparent);
+           border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line-2));
+           border-radius: 4px; padding: 2px 8px; }
+  .fchip::after { content: " ×"; color: var(--muted); }
+  .fchip:hover { border-color: var(--accent); }
+  .fchip:hover::after { color: var(--accent); }
+  .fclear { font: inherit; color: var(--accent); background: none; border: 0;
+            cursor: pointer; padding: 2px 0; }
+  .fbar .fclear { margin-left: auto; }
+  .fclear:hover { text-decoration: underline; }
+  /* a facet value that would leave nothing under the other filters */
+  .facet-row.zero:not(.on) { opacity: .45; }
+  #empty.show { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  #empty .acts { display: flex; align-items: baseline; gap: 22px; }
+  #empty .acts > * { font: inherit; }
+  .content:focus { outline: none; }
   footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 14px;
            font: 11px var(--mono); color: var(--muted); display: flex; gap: 16px;
            flex-wrap: wrap; }
@@ -330,7 +355,7 @@
     <button type="button" class="themetoggle" id="themeToggle"
             aria-label="switch color theme"></button>
   </nav>
-  <div class="date"><span class="t-en">7124 tracked · </span><span class="t-zh">已收录 7124 条 · </span><time class="updated" datetime="2026-12-14T12:14:18Z"><span class="t-en">updated 2026-12-14</span><span class="t-zh">更新于 2026-12-14</span></time>
+  <div class="date"><span class="t-en">7124 tracked · </span><span class="t-zh">已收录 7124 条 · </span><time class="updated" datetime="2026-12-14T22:45:39Z"><span class="t-en">updated 2026-12-14</span><span class="t-zh">更新于 2026-12-14</span></time>
 <script>
 (function () {
   var el = document.querySelector("time.updated");
@@ -635,7 +660,12 @@
       </div>
     </aside>
 
-    <div class="content">
+    <div class="content" tabindex="-1">
+<div class="fbar" id="fbar">
+  <span class="fcount" role="status"></span>
+  <span class="fchips"></span>
+  <button type="button" class="fclear" data-clear="all"><span class="t-en">clear all</span><span class="t-zh">全部清除</span></button>
+</div>
       
       
       
@@ -3865,7 +3895,10 @@
       
       <div id="moreMonths"></div>
 
-      <div id="empty"><span class="t-en">no items match the current filters</span><span class="t-zh">没有符合当前筛选的条目</span></div>
+      <div id="empty">
+        <span><span class="t-en">no items match the current filters</span><span class="t-zh">没有符合当前筛选的条目</span></span>
+        <button type="button" class="fclear" data-clear="all"><span class="t-en">clear filters</span><span class="t-zh">清除筛选</span></button>
+      </div>
 
       <footer>
         <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
@@ -3883,8 +3916,132 @@
 <script>
 (function () {
   var state = { source: "", topic: "", type: "", q: "" };
+  var PARAMS = { source: "source", topic: "tag", type: "type", q: "q" };
   var content = document.querySelector(".content");
   var qInput = document.getElementById("q");
+
+  /* ---- filter state, shared by the digest and all-items -----------------
+     The page defines `state` (key -> value, "" = off), PARAMS (key -> URL
+     parameter), applyFilters() and smoothApply(). This part keeps the state
+     in the address, draws the bar of active filters and the live facet
+     numbers, and handles every "clear". */
+  function filtering() {
+    return Object.keys(PARAMS).some(function (k) { return !!state[k]; });
+  }
+
+  // dual-language text for JS-written labels (inputs are our own constants)
+  function trHTML(en, zh) {
+    return '<span class="t-en">' + en + '</span><span class="t-zh">' + zh + "</span>";
+  }
+
+  function readURL() {
+    var p = new URLSearchParams(location.search);
+    Object.keys(PARAMS).forEach(function (k) {
+      var v = (p.get(PARAMS[k]) || "").trim();
+      // ids, tags and types are plain slugs; anything else is not ours
+      state[k] = (k === "q" || /^[a-z0-9_-]+$/.test(v)) ? v : "";
+    });
+    var box = document.getElementById("q");
+    if (box && "q" in PARAMS) box.value = state.q;
+  }
+
+  // a click is a step the back button undoes; typing only rewrites the address
+  function writeURL(push) {
+    var url = new URL(location);
+    Object.keys(PARAMS).forEach(function (k) {
+      if (state[k]) url.searchParams.set(PARAMS[k], state[k]);
+      else url.searchParams.delete(PARAMS[k]);
+    });
+    url.hash = "";     // a section anchor no longer describes what is shown
+    if (url.href !== location.href)
+      history[push ? "pushState" : "replaceState"](null, "", url);
+  }
+
+  // the reader changed a filter by clicking
+  function commit() {
+    writeURL(true);
+    smoothApply(true);
+  }
+
+  // after a click has been applied. Filtering from deep in the page brings the
+  // results' top back into view; a removed chip hands focus to what remains.
+  var refocus = false;
+  function showResults() {
+    var bar = document.getElementById("fbar");
+    var top = bar.getBoundingClientRect().top;
+    if (filtering() && top < 52) scrollTo(0, scrollY + top - 64);
+    if (refocus) (bar.querySelector(".fchip") || content).focus({ preventScroll: true });
+    refocus = false;
+  }
+
+  function chipLabel(key) {
+    var el = document.createElement("span"), v = state[key];
+    if (key === "source") {
+      var name = document.querySelector('[data-fsource="' + v + '"] .name');
+      el.textContent = name ? name.textContent : v;
+    } else if (key === "topic") {
+      el.textContent = "#" + v;
+    } else if (key === "type") {
+      var badge = document.querySelector('[data-ftype="' + v + '"]');
+      if (badge) el.innerHTML = badge.innerHTML; else el.textContent = v;
+    } else {
+      el.textContent = "“" + v + "”";
+    }
+    return el;
+  }
+
+  // n = null while the rows are still loading
+  function renderBar(n) {
+    var bar = document.getElementById("fbar");
+    bar.classList.toggle("show", filtering());
+    bar.querySelector(".fcount").innerHTML = n === null ? "…"
+      : trHTML(n + (n === 1 ? " item" : " items"), n + " 条");
+    var chips = bar.querySelector(".fchips");
+    chips.textContent = "";
+    Object.keys(PARAMS).forEach(function (k) {
+      if (!state[k]) return;
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "fchip";
+      b.setAttribute("data-clear", k);
+      b.title = "remove filter / 移除筛选";
+      b.appendChild(chipLabel(k));
+      chips.appendChild(b);
+    });
+  }
+
+  // facet numbers answer "how many would this leave": each list is counted
+  // under the other active filters; null = back to the page's totals
+  function syncFacet(attr, counts) {
+    document.querySelectorAll("[" + attr + "]").forEach(function (r) {
+      var n = r.querySelector(".n"), fill = r.querySelector(".fill");
+      if (r._total == null) { r._total = +n.textContent; r._width = parseFloat(fill.style.width); }
+      var v = counts ? (counts[r.getAttribute(attr)] || 0) : r._total;
+      n.textContent = v;
+      fill.style.width = (r._width * v / r._total) + "%";
+      r.classList.toggle("zero", v === 0);
+    });
+  }
+
+  // one listener for the bar's chips, "clear all" and the facet headers
+  document.addEventListener("click", function (e) {
+    var c = e.target.closest && e.target.closest("[data-clear]");
+    if (!c) return;
+    var key = c.getAttribute("data-clear");
+    Object.keys(PARAMS).forEach(function (k) {
+      if (key === "all" || key === k) state[k] = "";
+    });
+    var box = document.getElementById("q");
+    if (box && "q" in PARAMS) box.value = state.q;
+    refocus = true;
+    commit();
+  });
+
+  // back / forward: restore that step's filters (a section jump changes none)
+  addEventListener("popstate", function () {
+    var before = JSON.stringify(state);
+    readURL();
+    if (JSON.stringify(state) !== before) smoothApply(false);
+  });
 
   // Older months arrive on demand: the newest ships inline, the rest are
   // per-month files (all-items/YYYY-MM.html). Nearing the end of the list
@@ -3911,25 +4068,24 @@
   function pendingMonths() {
     return Array.prototype.slice.call(document.querySelectorAll("section[data-src]"));
   }
-  function filtering() {
-    return !!(state.source || state.topic || state.type || state.q);
-  }
-  // run fn once the rows it needs are in: all of them while filtering
+  // run fn once the rows it needs are in: all of them while filtering. Every
+  // month settles first, so no late month can drop unfiltered rows in after.
   function whenReady(fn) {
     if (!filtering() || !pendingMonths().length) { fn(); return; }
-    Promise.all(pendingMonths().map(loadMonth))
-      .catch(function (err) { console.warn(err); })
-      .then(fn);
+    renderBar(null);
+    Promise.all(pendingMonths().map(function (sec) {
+      return loadMonth(sec).catch(function (err) { console.warn(err); });
+    })).then(fn);
   }
 
-  function smoothApply() {
-    if (!content) { whenReady(applyFilters); return; }
+  function smoothApply(toResults) {
     content.classList.add("swapping");
     var dip = new Promise(function (done) { setTimeout(done, 90); });
     whenReady(function () {
       dip.then(function () {
         applyFilters();
         content.classList.remove("swapping");
+        if (toResults) showResults();
       });
     });
   }
@@ -3947,22 +4103,33 @@
   }
 
   function applyFilters() {
-    var visible = 0;
+    var on = filtering(), visible = 0, bySource = {}, byTag = {};
     // tokens AND-match the haystack
     var tokens = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     // an active search reveals summaries on the matching rows (CSS keys off
     // .searching) — same frame as the row filtering, under the same dip
-    if (content) content.classList.toggle("searching", tokens.length > 0);
+    content.classList.toggle("searching", tokens.length > 0);
     document.querySelectorAll("[data-source]").forEach(function (el) {
+      var src = el.getAttribute("data-source");
       var tags = (el.getAttribute("data-tags") || "").split(",");
       var hay = tokens.length ? hayFor(el) : "";
-      var ok = (!state.source || el.getAttribute("data-source") === state.source)
-            && (!state.topic || tags.indexOf(state.topic) !== -1)
-            && (!state.type || el.getAttribute("data-type") === state.type)
-            && tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+      var okSource = !state.source || src === state.source;
+      var okTopic = !state.topic || tags.indexOf(state.topic) !== -1;
+      var okRest = (!state.type || el.getAttribute("data-type") === state.type)
+                && tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+      if (okRest && okTopic) bySource[src] = (bySource[src] || 0) + 1;
+      if (okRest && okSource) tags.forEach(function (t) { byTag[t] = (byTag[t] || 0) + 1; });
+      var ok = okSource && okTopic && okRest;
       el.classList.toggle("hidden", !ok);
       if (ok) visible++;
     });
+    // unfiltered, older months may not be loaded yet: the page's own totals
+    syncFacet("data-fsource", on ? bySource : null);
+    syncFacet("data-ftopic", on ? byTag : null);
+    renderBar(visible);
+    if (on && pendingMonths().length)
+      document.querySelector("#fbar .fcount").innerHTML +=
+        trHTML(" · some months didn't load", " · 部分月份未能加载");
     document.querySelectorAll("[data-sec]").forEach(function (sec) {
       var any = sec.querySelector("[data-source]:not(.hidden)");
       sec.classList.toggle("hidden", !any);
@@ -3988,34 +4155,18 @@
     document.getElementById("facet-search").classList.toggle("active", !!state.q);
   }
 
-  // one entry point for query changes: state + shareable ?q= + (debounced) apply
+  // typing: state + shareable ?q= + debounced apply
   var qTimer = null;
-  function setQuery(value, immediate) {
-    state.q = value.trim();
-    var url = new URL(location);
-    if (state.q) url.searchParams.set("q", state.q);
-    else url.searchParams.delete("q");
-    history.replaceState(null, "", url);
+  if (qInput) qInput.addEventListener("input", function () {
+    state.q = qInput.value.trim();
+    writeURL(false);
     clearTimeout(qTimer);
-    if (immediate) {
-      if (content) content.classList.add("swapping");
-      whenReady(function () {
-        applyFilters();
-        if (content) content.classList.remove("swapping");
-      });
-    }
-    else qTimer = setTimeout(smoothApply, 140);
-  }
-  if (qInput) {
-    qInput.addEventListener("input", function () { setQuery(qInput.value); });
-    var q0 = new URLSearchParams(location.search).get("q") || "";
-    if (q0) { qInput.value = q0; setQuery(q0, true); }
-  }
+    qTimer = setTimeout(smoothApply, 140);
+  });
 
-  // dual-language text for JS-written labels (inputs are our own constants)
-  function trHTML(en, zh) {
-    return '<span class="t-en">' + en + '</span><span class="t-zh">' + zh + "</span>";
-  }
+  // a shared link, a reload or the digest's search box opens already filtered
+  readURL();
+  if (filtering()) smoothApply();
 
   function syncTopicMore() {
     var more = document.getElementById("topicMore");
@@ -4029,29 +4180,16 @@
     r.addEventListener("click", function () {
       var v = r.getAttribute("data-fsource");
       state.source = (state.source === v) ? "" : v;
-      smoothApply();
+      commit();
     });
   });
   document.querySelectorAll("[data-ftopic]").forEach(function (r) {
     r.addEventListener("click", function () {
       var v = r.getAttribute("data-ftopic");
       state.topic = (state.topic === v) ? "" : v;
-      smoothApply();
+      commit();
     });
   });
-  document.querySelectorAll("[data-clear]").forEach(function (c) {
-    c.addEventListener("click", function () {
-      var key = c.getAttribute("data-clear");
-      if (key === "q") {
-        if (qInput) qInput.value = "";
-        setQuery("", true);
-        return;
-      }
-      state[key] = "";
-      smoothApply();
-    });
-  });
-
   var more = document.getElementById("topicMore");
   if (more) {
     more.addEventListener("click", function () {
@@ -4132,14 +4270,14 @@
     if (badge) {
       var ty = badge.getAttribute("data-ftype");
       state.type = (state.type === ty) ? "" : ty;
-      smoothApply();
+      commit();
       return;
     }
     var tag = e.target.closest("[data-tag]");
     if (tag) {
       var tp = tag.getAttribute("data-tag");
       state.topic = (state.topic === tp) ? "" : tp;
-      smoothApply();
+      commit();
       return;
     }
     var onBtn = !!e.target.closest(".exp");

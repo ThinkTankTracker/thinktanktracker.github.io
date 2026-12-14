@@ -271,7 +271,7 @@
                margin: 42px 0 14px; padding-left: 10px;
                border-left: 3px solid var(--accent);
                display: flex; align-items: center; gap: 10px; }
-  .content > section:first-child .section-h,
+  .content > section:first-of-type .section-h,
   .content > section.hidden ~ section:not(.hidden) .section-h { margin-top: 0; }
   /* …but only the FIRST visible section sits flush: a visible section with a
      visible section anywhere before it keeps its gap (equal specificity, the
@@ -335,7 +335,35 @@
                          white-space: nowrap; }
   #empty { display: none; font: 13px var(--mono); color: var(--muted);
            padding: 40px 0; text-align: center; }
-  #empty.show { display: block; }
+  /* active filters, shared by the digest and all-items: how many items the
+     current choice leaves, each condition as a removable chip, clear all */
+  .fbar { display: none; align-items: center; flex-wrap: wrap; gap: 8px;
+          font: 12px var(--mono); color: var(--muted);
+          margin: 0 0 20px; padding-bottom: 12px;
+          border-bottom: 1px solid var(--line); }
+  .fbar.show { display: flex; }
+  .fcount { color: var(--ink); font-weight: 600; margin-right: 4px; }
+  .fchips { display: contents; }
+  .fchip { font: inherit; color: var(--accent); cursor: pointer;
+           background: color-mix(in srgb, var(--accent) 10%, transparent);
+           border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line-2));
+           border-radius: 4px; padding: 2px 8px; }
+  .fchip::after { content: " ×"; color: var(--muted); }
+  .fchip:hover { border-color: var(--accent); }
+  .fchip:hover::after { color: var(--accent); }
+  .fclear { font: inherit; color: var(--accent); background: none; border: 0;
+            cursor: pointer; padding: 2px 0; }
+  .fbar .fclear { margin-left: auto; }
+  .fclear:hover { text-decoration: underline; }
+  /* a facet value that would leave nothing under the other filters */
+  .facet-row.zero:not(.on) { opacity: .45; }
+  #empty.show { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  #empty .acts { display: flex; align-items: baseline; gap: 22px; }
+  #empty .acts > * { font: inherit; }
+  .jump-row.zero { opacity: .45; pointer-events: none; }
+  /* only the fold matches: it takes the place of the cards */
+  .foldonly details, .foldonly details .section-h { margin-top: 0; }
+  .content:focus { outline: none; }
   footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 14px;
            font: 11px var(--mono); color: var(--muted); display: flex; gap: 16px;
            flex-wrap: wrap; }
@@ -825,7 +853,12 @@
       </div>
     </aside>
 
-    <div class="content">
+    <div class="content" tabindex="-1">
+<div class="fbar" id="fbar">
+  <span class="fcount" role="status"></span>
+  <span class="fchips"></span>
+  <button type="button" class="fclear" data-clear="all"><span class="t-en">clear all</span><span class="t-zh">全部清除</span></button>
+</div>
       
 
       
@@ -2837,7 +2870,13 @@
       </section>
       
 
-      <div id="empty"><span class="t-en">no items match the current filters</span><span class="t-zh">没有符合当前筛选的条目</span></div>
+      <div id="empty">
+        <span><span class="t-en">no matching items in this issue</span><span class="t-zh">本期没有匹配条目</span></span>
+        <span class="acts">
+          <button type="button" class="fclear" data-clear="all"><span class="t-en">clear filters</span><span class="t-zh">清除筛选</span></button>
+          <a href="all-items.html" data-carry><span class="t-en">look in all items →</span><span class="t-zh">在全部条目中查找 →</span></a>
+        </span>
+      </div>
 
       
       <details data-sec="tail" id="tail">
@@ -3983,7 +4022,7 @@
       </details>
       
       
-      <a class="earlier" href="all-items.html"><span class="t-en">earlier items → all items</span><span class="t-zh">更早的条目 → 全部条目</span></a>
+      <a class="earlier" href="all-items.html" data-carry><span class="t-en">earlier items → all items</span><span class="t-zh">更早的条目 → 全部条目</span></a>
 
       <footer>
         <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
@@ -4025,30 +4064,163 @@
 <script>
 (function () {
   var state = { source: "", topic: "" };
+  var PARAMS = { source: "source", topic: "tag" };
   var content = document.querySelector(".content");
 
+  /* ---- filter state, shared by the digest and all-items -----------------
+     The page defines `state` (key -> value, "" = off), PARAMS (key -> URL
+     parameter), applyFilters() and smoothApply(). This part keeps the state
+     in the address, draws the bar of active filters and the live facet
+     numbers, and handles every "clear". */
+  function filtering() {
+    return Object.keys(PARAMS).some(function (k) { return !!state[k]; });
+  }
+
+  // dual-language text for JS-written labels (inputs are our own constants)
+  function trHTML(en, zh) {
+    return '<span class="t-en">' + en + '</span><span class="t-zh">' + zh + "</span>";
+  }
+
+  function readURL() {
+    var p = new URLSearchParams(location.search);
+    Object.keys(PARAMS).forEach(function (k) {
+      var v = (p.get(PARAMS[k]) || "").trim();
+      // ids, tags and types are plain slugs; anything else is not ours
+      state[k] = (k === "q" || /^[a-z0-9_-]+$/.test(v)) ? v : "";
+    });
+    var box = document.getElementById("q");
+    if (box && "q" in PARAMS) box.value = state.q;
+  }
+
+  // a click is a step the back button undoes; typing only rewrites the address
+  function writeURL(push) {
+    var url = new URL(location);
+    Object.keys(PARAMS).forEach(function (k) {
+      if (state[k]) url.searchParams.set(PARAMS[k], state[k]);
+      else url.searchParams.delete(PARAMS[k]);
+    });
+    url.hash = "";     // a section anchor no longer describes what is shown
+    if (url.href !== location.href)
+      history[push ? "pushState" : "replaceState"](null, "", url);
+  }
+
+  // the reader changed a filter by clicking
+  function commit() {
+    writeURL(true);
+    smoothApply(true);
+  }
+
+  // after a click has been applied. Filtering from deep in the page brings the
+  // results' top back into view; a removed chip hands focus to what remains.
+  var refocus = false;
+  function showResults() {
+    var bar = document.getElementById("fbar");
+    var top = bar.getBoundingClientRect().top;
+    if (filtering() && top < 52) scrollTo(0, scrollY + top - 64);
+    if (refocus) (bar.querySelector(".fchip") || content).focus({ preventScroll: true });
+    refocus = false;
+  }
+
+  function chipLabel(key) {
+    var el = document.createElement("span"), v = state[key];
+    if (key === "source") {
+      var name = document.querySelector('[data-fsource="' + v + '"] .name');
+      el.textContent = name ? name.textContent : v;
+    } else if (key === "topic") {
+      el.textContent = "#" + v;
+    } else if (key === "type") {
+      var badge = document.querySelector('[data-ftype="' + v + '"]');
+      if (badge) el.innerHTML = badge.innerHTML; else el.textContent = v;
+    } else {
+      el.textContent = "“" + v + "”";
+    }
+    return el;
+  }
+
+  // n = null while the rows are still loading
+  function renderBar(n) {
+    var bar = document.getElementById("fbar");
+    bar.classList.toggle("show", filtering());
+    bar.querySelector(".fcount").innerHTML = n === null ? "…"
+      : trHTML(n + (n === 1 ? " item" : " items"), n + " 条");
+    var chips = bar.querySelector(".fchips");
+    chips.textContent = "";
+    Object.keys(PARAMS).forEach(function (k) {
+      if (!state[k]) return;
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "fchip";
+      b.setAttribute("data-clear", k);
+      b.title = "remove filter / 移除筛选";
+      b.appendChild(chipLabel(k));
+      chips.appendChild(b);
+    });
+  }
+
+  // facet numbers answer "how many would this leave": each list is counted
+  // under the other active filters; null = back to the page's totals
+  function syncFacet(attr, counts) {
+    document.querySelectorAll("[" + attr + "]").forEach(function (r) {
+      var n = r.querySelector(".n"), fill = r.querySelector(".fill");
+      if (r._total == null) { r._total = +n.textContent; r._width = parseFloat(fill.style.width); }
+      var v = counts ? (counts[r.getAttribute(attr)] || 0) : r._total;
+      n.textContent = v;
+      fill.style.width = (r._width * v / r._total) + "%";
+      r.classList.toggle("zero", v === 0);
+    });
+  }
+
+  // one listener for the bar's chips, "clear all" and the facet headers
+  document.addEventListener("click", function (e) {
+    var c = e.target.closest && e.target.closest("[data-clear]");
+    if (!c) return;
+    var key = c.getAttribute("data-clear");
+    Object.keys(PARAMS).forEach(function (k) {
+      if (key === "all" || key === k) state[k] = "";
+    });
+    var box = document.getElementById("q");
+    if (box && "q" in PARAMS) box.value = state.q;
+    refocus = true;
+    commit();
+  });
+
+  // back / forward: restore that step's filters (a section jump changes none)
+  addEventListener("popstate", function () {
+    var before = JSON.stringify(state);
+    readURL();
+    if (JSON.stringify(state) !== before) smoothApply(false);
+  });
+
   // brief opacity dip so a filter change reads as a deliberate swap
-  function smoothApply() {
-    if (!content) { applyFilters(); return; }
+  function smoothApply(toResults) {
     content.classList.add("swapping");
     setTimeout(function () {
       applyFilters();
       content.classList.remove("swapping");
+      if (toResults) showResults();
     }, 90);
   }
 
+  var tailWasOpen = null;   // the fold's own state, put back on clear
   function applyFilters() {
-    var visible = 0, tailVisible = 0;
-    var filtering = !!(state.source || state.topic);
+    var on = filtering(), visible = 0, tailVisible = 0, bySource = {}, byTag = {};
     document.querySelectorAll("[data-source]").forEach(function (el) {
+      var src = el.getAttribute("data-source");
       var tags = (el.getAttribute("data-tags") || "").split(",");
-      var ok = (!state.source || el.getAttribute("data-source") === state.source)
-            && (!state.topic || tags.indexOf(state.topic) !== -1);
+      var okSource = !state.source || src === state.source;
+      var okTopic = !state.topic || tags.indexOf(state.topic) !== -1;
+      if (okTopic) bySource[src] = (bySource[src] || 0) + 1;
+      if (okSource) tags.forEach(function (t) { byTag[t] = (byTag[t] || 0) + 1; });
+      var ok = okSource && okTopic;
       el.classList.toggle("hidden", !ok);
       if (ok) {
         if (el.tagName === "LI") tailVisible++; else visible++;
       }
     });
+    syncFacet("data-fsource", bySource);
+    syncFacet("data-ftopic", byTag);
+    // every article sits on the page once (a card or a fold row), so the two
+    // add up to the number of matching articles
+    renderBar(visible + tailVisible);
     document.querySelectorAll("[data-sec]").forEach(function (sec) {
       var any = sec.querySelector("[data-source]:not(.hidden)");
       sec.classList.toggle("hidden", !any);
@@ -4056,21 +4228,41 @@
       var cnt = sec.querySelector(".section-h .cnt");
       if (cnt) {
         if (!cnt.dataset.total) cnt.dataset.total = cnt.textContent;
-        cnt.textContent = filtering
+        cnt.textContent = on
           ? sec.querySelectorAll(".item:not(.hidden)").length
           : cnt.dataset.total;
       }
     });
-    var tailn = document.getElementById("tailn");
-    if (tailn) tailn.textContent = tailVisible;
+    // matches must not wait behind a closed fold: it opens while a filter is
+    // on and goes back to how the reader had it afterwards
+    var tail = document.getElementById("tail");
+    if (tail) {
+      document.getElementById("tailn").textContent = tailVisible;
+      if (on) {
+        if (tailWasOpen === null) tailWasOpen = tail.open;
+        tail.open = true;
+      } else if (tailWasOpen !== null) {
+        tail.open = tailWasOpen;
+        tailWasOpen = null;
+      }
+    }
+    content.classList.toggle("foldonly", on && visible === 0);
     // the per-section "+N more" counts are render-time values — under an
     // active filter they would lie (and can point at an emptied tail), so
     // they rest until the filter clears
     document.querySelectorAll(".tailmore").forEach(function (t) {
-      t.classList.toggle("hidden", filtering);
+      t.classList.toggle("hidden", on);
     });
-    document.getElementById("empty").classList.toggle(
-      "show", visible === 0 && tailVisible === 0);
+    // links into the full library carry the filters along
+    var q = new URLSearchParams();
+    if (state.source) q.set("source", state.source);
+    if (state.topic) q.set("tag", state.topic);
+    document.querySelectorAll("[data-carry]").forEach(function (l) {
+      l.href = "all-items.html" + (on ? "?" + q : "");
+    });
+    var none = visible + tailVisible === 0;
+    document.getElementById("empty").classList.toggle("show", none);
+    document.querySelector(".earlier").classList.toggle("hidden", none);
     document.querySelectorAll("[data-fsource]").forEach(function (r) {
       r.classList.toggle("on", r.getAttribute("data-fsource") === state.source);
     });
@@ -4079,14 +4271,17 @@
     });
     document.getElementById("facet-source").classList.toggle("active", !!state.source);
     document.getElementById("facet-topic").classList.toggle("active", !!state.topic);
-    // jump rows mirror their section's visibility and its live count
+    // jump rows carry their section's live count; one left empty dims in
+    // place, so the facets below never shift under the pointer
     document.querySelectorAll(".jump-row").forEach(function (j) {
       var sec = document.querySelector('[data-sec="' + j.getAttribute("data-jump") + '"]');
-      j.classList.toggle("hidden", !sec || sec.classList.contains("hidden"));
+      var gone = !sec || sec.classList.contains("hidden");
+      j.classList.toggle("zero", gone);
+      if (gone) j.setAttribute("tabindex", "-1"); else j.removeAttribute("tabindex");
       var n = j.querySelector(".n");
       if (n && sec) {
         if (!n.dataset.total) n.dataset.total = n.textContent;
-        n.textContent = filtering
+        n.textContent = on
           ? sec.querySelectorAll(".item:not(.hidden)").length
           : n.dataset.total;
       }
@@ -4099,11 +4294,6 @@
         syncTopicMore();
       }
     }
-  }
-
-  // dual-language text for JS-written labels (inputs are our own constants)
-  function trHTML(en, zh) {
-    return '<span class="t-en">' + en + '</span><span class="t-zh">' + zh + "</span>";
   }
 
   function syncTopicMore() {
@@ -4119,28 +4309,26 @@
     r.addEventListener("click", function () {
       var v = r.getAttribute("data-fsource");
       state.source = (state.source === v) ? "" : v;
-      smoothApply();
+      commit();
     });
   });
   document.querySelectorAll("[data-ftopic]").forEach(function (r) {
     r.addEventListener("click", function () {
       var v = r.getAttribute("data-ftopic");
       state.topic = (state.topic === v) ? "" : v;
-      smoothApply();
-    });
-  });
-  document.querySelectorAll("[data-clear]").forEach(function (c) {
-    c.addEventListener("click", function () {
-      state[c.getAttribute("data-clear")] = "";
-      smoothApply();
+      commit();
     });
   });
   document.querySelectorAll(".tag").forEach(function (t) {
     t.addEventListener("click", function () {
       state.topic = t.getAttribute("data-tag");
-      smoothApply();
+      commit();
     });
   });
+
+  // a shared or reloaded link opens already filtered
+  readURL();
+  if (filtering()) applyFilters();
 
   var more = document.getElementById("topicMore");
   if (more) {
