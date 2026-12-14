@@ -6,7 +6,428 @@
   <link href="https://thinktanktracker.github.io/" />
   <link rel="self" type="application/atom+xml" href="https://thinktanktracker.github.io/feed.xml" />
   <icon>https://thinktanktracker.github.io/apple-touch-icon.png</icon>
-  <updated>2026-12-13T12:15:56Z</updated>
+  <updated>2026-12-14T12:13:50Z</updated>
+  <entry>
+    <title>In ABC v. FCC, the Court Takes the President at His Word — AEI</title>
+    <link href="https://www.aei.org/domestic-policy/in-abc-v-fcc-the-court-takes-the-president-at-his-word" />
+    <id>tag:thinktanktracker.github.io,2026:b315cf93cb788e0e</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>Daniel Lyons</name>
+    </author>
+    <category term="us-politics" />
+    <summary>A federal judge blocked the FCC from continuing early renewal proceedings for ABC’s eight broadcast licenses while the network’s lawsuit is pending. The court found that ABC was likely to prevail on its claim that the FCC retaliated for constitutionally protected editorial decisions, following President Trump’s threats to revoke the licenses.</summary>
+  </entry>
+  <entry>
+    <title>The Trump Administration’s Failure to Address Excess Capacity—and How to Fix It — AEI</title>
+    <link href="https://www.aei.org/research-products/report/the-trump-administrations-failure-to-address-excess-capacity-and-how-to-fix-it" />
+    <id>tag:thinktanktracker.github.io,2026:80acaf3a8affb782</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>Derek Scissors</name>
+    </author>
+    <category term="china" />
+    <category term="trade" />
+    <category term="industrial-policy" />
+    <summary>Proposed Section 301 tariffs do not closely track global excess capacity and would do little to address Chinese oversupply or transshipment through third countries. The report recommends a narrower investigation and quotas on oversupplied Chinese goods, arguing that quantity limits would better address the distortions than the proposed tariffs.</summary>
+  </entry>
+  <entry>
+    <title>Drones and AI: Reconfiguring Warfare and Sovereignty in Europe — Carnegie Endowment</title>
+    <link href="https://carnegieendowment.org/europe/research/2026/12/drones-and-ai-reconfiguring-warfare-and-sovereignty-in-europe" />
+    <id>tag:thinktanktracker.github.io,2026:461f4cb9de713662</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>Csernatoni</name>
+    </author>
+    <author>
+      <name>Raluca</name>
+    </author>
+    <author>
+      <name>Lavallée</name>
+    </author>
+    <author>
+      <name>Chantal</name>
+    </author>
+    <author>
+      <name>Gagné</name>
+    </author>
+    <author>
+      <name>Danny</name>
+    </author>
+    <author>
+      <name>Hogue</name>
+    </author>
+    <author>
+      <name>Simon</name>
+    </author>
+    <category term="europe" />
+    <category term="security" />
+    <category term="technology" />
+    <summary>Integrating AI into military drone programs is changing how governments and private firms share authority over defense technology in Europe. Drone incursions have exposed gaps in legal mandates and civil–military coordination, raising questions about how the EU can govern these systems while protecting civilians.</summary>
+  </entry>
+  <entry>
+    <title>Algeria, the reluctant middle power — Atlantic Council</title>
+    <link href="https://www.atlanticcouncil.org/blogs/menasource/algeria-the-reluctant-middle-power" />
+    <id>tag:thinktanktracker.github.io,2026:bce16d95060415be</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>Hannah Rae Armstrong</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <category term="energy-climate" />
+    <summary>Algeria’s deployment to Niger, its first outside its borders since the 1970s, marks a departure from its longstanding reluctance to intervene. The shift could strengthen energy ties between Africa and Europe and support regional development, but deeper involvement in the Sahel carries the risk of an expanding mission.</summary>
+  </entry>
+  <entry>
+    <title>Trump’s Hollow Sphere of Influence — Foreign Affairs</title>
+    <link href="https://www.foreignaffairs.com/americas/trumps-hollow-sphere-influence" />
+    <id>tag:thinktanktracker.github.io,2026:41fcdd6f5f448503</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>Christopher Sabatini</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="emerging-markets" />
+    <summary>Brazilian President Luiz Inácio Lula da Silva defeated Flávio Bolsonaro, frustrating expectations that Latin America’s largest economy would join governments aligned with Donald Trump. The result illustrates the limits of Washington’s ability to turn sympathetic governments across the region into a cohesive bloc.</summary>
+  </entry>
+  <entry>
+    <title>The Real Purpose of Russia Sanctions — Foreign Affairs</title>
+    <link href="https://www.foreignaffairs.com/russia/real-purpose-russia-sanctions" />
+    <id>tag:thinktanktracker.github.io,2026:d8eb16eaeba6b680</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>Alexander Kolyandr</name>
+    </author>
+    <author>
+      <name>Alexandra Prokopenko</name>
+    </author>
+    <category term="sanctions" />
+    <category term="geopolitics" />
+    <category term="europe" />
+    <summary>European governments are adding sanctions on Russia while Washington has eased some pressure in hopes of encouraging a settlement. Sanctions are unlikely by themselves to stop the war in Ukraine, but their longer-term value lies in eroding the Kremlin’s power.</summary>
+  </entry>
+  <entry>
+    <title>Trump’s Mineral Deals Face the Heat — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/14/trump-rare-earth-mineral-oversight-scrutiny-economic-headwinds" />
+    <id>tag:thinktanktracker.github.io,2026:33481348084a598d</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>Christina Lu</name>
+    </author>
+    <category term="china" />
+    <category term="industrial-policy" />
+    <category term="trade" />
+    <category term="us-politics" />
+    <summary>U.S. critical mineral deals are facing closer congressional scrutiny over possible conflicts of interest, alongside reports of strained government financing and rising construction costs. Those problems complicate the push to reduce dependence on mineral supply chains dominated by China, even though the goal has bipartisan support.</summary>
+  </entry>
+  <entry>
+    <title>Why Didn’t Democrats Try to Impeach President Ronald Reagan in 1987? — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/14/ronald-reagan-congress-impeachment-iran-contra" />
+    <id>tag:thinktanktracker.github.io,2026:5c20b93f53e99c88</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>Julian E. Zelizer</name>
+    </author>
+    <category term="us-politics" />
+    <summary>The Iran-Contra scandal threatened Ronald Reagan’s presidency, yet Democrats did not seek to impeach him in 1987. That episode provides historical context for the choice congressional Democrats face over whether to pursue impeachment of Donald Trump.</summary>
+  </entry>
+  <entry>
+    <title>China claims it can build 100,000 attack drones a year — Lowy Institute</title>
+    <link href="https://www.lowyinstitute.org/the-interpreter/china-claims-it-can-build-100-000-attack-drones-a-year" />
+    <id>tag:thinktanktracker.github.io,2026:31cbd3c687affafa</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>David Vallance</name>
+    </author>
+    <category term="china" />
+    <category term="security" />
+    <category term="technology" />
+    <summary>China says it can produce 100,000 attack drones annually. Displays at the Zhuhai Airshow suggest that China is drawing lessons from the war in Ukraine while preparing for different conditions in the Indo-Pacific.</summary>
+  </entry>
+  <entry>
+    <title>A referendum on peace could deepen Ukraine’s divisions, not heal them — Lowy Institute</title>
+    <link href="https://www.lowyinstitute.org/the-interpreter/a-referendum-on-peace-could-deepen-ukraine-s-divisions-not-heal-them" />
+    <id>tag:thinktanktracker.github.io,2026:45e55eda29ba5800</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-14T12:00:00Z</published>
+    <author>
+      <name>Catherine Wilson</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="europe" />
+    <summary>Volodymyr Zelenskyy has said that any peace agreement with Russia involving territorial changes would require approval in a referendum. A wartime vote would be difficult to organize and might deepen divisions instead of giving the terms of peace a broadly accepted democratic mandate.</summary>
+  </entry>
+  <entry>
+    <title>COP32 must be Africa’s agenda, not just its address — Lowy Institute</title>
+    <link href="https://www.lowyinstitute.org/the-interpreter/cop32-must-be-africa-s-agenda-not-just-its-address" />
+    <id>tag:thinktanktracker.github.io,2026:01013c985e462402</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-13T12:00:00Z</published>
+    <author>
+      <name>Davies Tsikayi</name>
+    </author>
+    <category term="energy-climate" />
+    <category term="development" />
+    <category term="finance" />
+    <summary>Hosting COP32 in Addis Ababa gives African governments, utilities, financiers, and cities a chance to agree on priorities before the negotiations. Success would mean directing climate finance toward practical needs such as electricity grids and industrial facilities, with benefits for employment.</summary>
+  </entry>
+  <entry>
+    <title>Beijing shouldn’t bet on American restraint holding — Lowy Institute</title>
+    <link href="https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding" />
+    <id>tag:thinktanktracker.github.io,2026:5bbaf420e8e06daf</id>
+    <updated>2026-12-14T12:13:49Z</updated>
+    <published>2026-12-13T12:00:00Z</published>
+    <author>
+      <name>Henry Yep</name>
+    </author>
+    <category term="china" />
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>Beijing may read U.S. electoral pressures and Washington’s short-term interest in stability as reasons to expect continued American restraint. The Falklands War illustrates why such expectations are unreliable: a challenge to strategic interests can quickly change a government’s priorities and domestic incentives.</summary>
+  </entry>
+  <entry>
+    <title>Russia Can’t Escape China – But in the Arctic, Beijing May Need Moscow — Bruegel</title>
+    <link href="https://www.bruegel.org/opinion-piece/russia-cant-escape-china-arctic-beijing-may-need-moscow" />
+    <id>tag:thinktanktracker.github.io,2026:83497e8c10939ac6</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-12T12:00:00Z</published>
+    <author>
+      <name>Alicia García-Herrero</name>
+    </author>
+    <author>
+      <name>Vadim Grishin</name>
+    </author>
+    <category term="china" />
+    <category term="geopolitics" />
+    <category term="energy-climate" />
+    <category term="sanctions" />
+    <summary>Western sanctions slowed Russia’s Arctic LNG 2 project, but Chinese buyers provided an alternative market. Moscow hopes its control of ports and icebreaking along the Northern Sea Route will give it leverage with Beijing, even as Arctic development deepens its dependence on Chinese buyers, capital, and technology.</summary>
+  </entry>
+  <entry>
+    <title>Nigeria’s 2027 election will test AI’s impact on democracy — Chatham House</title>
+    <link href="https://www.chathamhouse.org/2026/12/nigerias-2027-election-will-test-ais-impact-democracy" />
+    <id>tag:thinktanktracker.github.io,2026:a73ebba419b9adf2</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-11T12:00:00Z</published>
+    <author>
+      <name>thilton.drupal</name>
+    </author>
+    <category term="technology" />
+    <category term="geopolitics" />
+    <summary>Nigeria’s 2027 elections will test whether AI and upgrades to voter accreditation can restore confidence after disputes over the 2023 vote. Digital tools may address some administrative problems, but they also introduce risks at a time of low institutional trust and growing cybersecurity threats.</summary>
+  </entry>
+  <entry>
+    <title>Europe's last comparative advantage is in China's crosshairs — Bruegel</title>
+    <link href="https://www.bruegel.org/opinion-piece/europes-last-comparative-advantage-chinas-crosshairs" />
+    <id>tag:thinktanktracker.github.io,2026:65a58c729d2d95bc</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>Alicia García-Herrero</name>
+    </author>
+    <category term="china" />
+    <category term="europe" />
+    <category term="industrial-policy" />
+    <category term="technology" />
+    <summary>Europe’s commercial aviation lead is under pressure as electrification shifts value toward batteries, electric motors, and power electronics, where China has large-scale suppliers. García Herrero calls for European investment in aviation-grade components and for preserving certification standards as Chinese aircraft makers seek market access.</summary>
+  </entry>
+  <entry>
+    <title>From the Editor — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/editor" />
+    <id>tag:thinktanktracker.github.io,2026:39cfe25fe7a6caf2</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="europe" />
+    <summary>The winter issue of The World Today identifies developments and people to watch in 2027. Its editor also previews coverage of Europe’s response to alleged Russian hybrid operations and the implications of declining European birth rates.</summary>
+  </entry>
+  <entry>
+    <title>Who gains from the ‘Donroe Doctrine’? China — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/who-gains-donroe-doctrine-china" />
+    <id>tag:thinktanktracker.github.io,2026:290e686f35879c56</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="china" />
+    <category term="trade" />
+    <category term="geopolitics" />
+    <summary>U.S. tariff hikes and pressure on neighbors and regional powers are straining Washington’s relationships in the Western Hemisphere. Those policies risk pushing governments toward China and other competitors that the United States seeks to keep from gaining influence there.</summary>
+  </entry>
+  <entry>
+    <title>Radosław Sikorski: Russia may ‘take a decade’ to end its war on Ukraine — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/radoslaw-sikorski-russia-may-take-decade-end-its-war-ukraine" />
+    <id>tag:thinktanktracker.github.io,2026:c8d43af687befa25</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="europe" />
+    <category term="security" />
+    <category term="geopolitics" />
+    <summary>Polish Foreign Minister Radosław Sikorski warns that Russia’s war on Ukraine may continue for years and argues that diplomacy works best when backed by power. He discusses Moscow’s assessment of its position and differences between the United States and Europe over the response.</summary>
+  </entry>
+  <entry>
+    <title>What if Europe’s seabed data cables were cut? — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/what-if-europes-seabed-data-cables-were-cut" />
+    <id>tag:thinktanktracker.github.io,2026:e6f54ab14611ba7a</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="europe" />
+    <category term="security" />
+    <category term="technology" />
+    <summary>A fictional disruption of Europe’s subsea data cables illustrates how outages could affect essential services, finance, and military coordination. The scenario highlights the value of redundant connections and clearer responsibilities for protecting infrastructure on which governments and businesses rely.</summary>
+  </entry>
+  <entry>
+    <title>From horseback to helicopters: the Mongolian fire rangers combining tradition with tech — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/horseback-helicopters-mongolian-fire-rangers-combining" />
+    <id>tag:thinktanktracker.github.io,2026:d0b4c68ad6fa8bb6</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="energy-climate" />
+    <category term="technology" />
+    <summary>Fire rangers on Mongolia’s steppe draw on longstanding local knowledge while combining horseback patrols with newer tools. Hotter, drier, and windier conditions are making fires more frequent and severe, increasing the importance of those patrols and local expertise.</summary>
+  </entry>
+  <entry>
+    <title>Europe can turn its ‘baby bust’ into economic opportunity – but it must act fast — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/europe-can-turn-its-baby-bust-economic-opportunity-it-must-act" />
+    <id>tag:thinktanktracker.github.io,2026:d7f02cc281eb7718</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="europe" />
+    <category term="labor" />
+    <summary>Europe’s population is projected to fall by more than 50 million by 2100, making demographic change a long-term challenge for its competitiveness. Economic decline is avoidable if policymakers act early to adapt to an older and smaller population.</summary>
+  </entry>
+  <entry>
+    <title>China’s 63 ways to throttle the global economy — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/chinas-63-ways-throttle-global-economy" />
+    <id>tag:thinktanktracker.github.io,2026:b19892421061a1be</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="china" />
+    <category term="trade" />
+    <category term="industrial-policy" />
+    <category term="geopolitics" />
+    <summary>A Chinese think tank identified 63 potential supply-chain chokepoints, spanning industries from solar panels to pharmaceuticals. China’s use of rare-earth export controls against the United States illustrates how dominant suppliers can turn commercial dependence into political leverage.</summary>
+  </entry>
+  <entry>
+    <title>Celebrating a century of the Chatham House Rule — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/celebrating-century-chatham-house-rule" />
+    <id>tag:thinktanktracker.github.io,2026:2b0614f1e6f9382f</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="other" />
+    <summary>The Chatham House Rule allows participants to share information from a meeting without revealing who took part or whom they represent. As the rule approaches its centenary, it continues to give participants a way to speak candidly while allowing their ideas to inform wider discussions.</summary>
+  </entry>
+  <entry>
+    <title>‘Stop talking about rejoining the EU and focus on growth’ — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/stop-talking-about-rejoining-eu-and-focus-growth" />
+    <id>tag:thinktanktracker.github.io,2026:3ecb18ae674b41c8</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="europe" />
+    <category term="energy-climate" />
+    <category term="geopolitics" />
+    <summary>Theresa May advises Prime Minister Andy Burnham to focus on growth instead of reopening the debate over whether Britain should rejoin the EU. She warns that retreating from climate commitments could prove costlier over time and explains how the Chatham House Rule helped her in government.</summary>
+  </entry>
+  <entry>
+    <title>Why India can’t afford to ignore its neighbours — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/why-india-cant-afford-ignore-its-neighbours" />
+    <id>tag:thinktanktracker.github.io,2026:ac8bc0cb40c5fefa</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="trade" />
+    <category term="emerging-markets" />
+    <category term="geopolitics" />
+    <summary>South Asia is growing quickly, yet it remains weakly integrated, with only 5 to 7 percent of its total trade occurring within the region. Greater regional engagement by India could benefit its neighbors as well as India itself by making it easier to tackle shared economic vulnerabilities.</summary>
+  </entry>
+  <entry>
+    <title>As election looms, Nigerians are losing faith in democracy — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/election-looms-nigerians-are-losing-faith-democracy" />
+    <id>tag:thinktanktracker.github.io,2026:1e3739a0c79b1f77</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="emerging-markets" />
+    <summary>Insecurity, the high cost of living, and disputes over fuel subsidies dominate Nigeria’s presidential campaign. President Bola Tinubu is seeking a second term as younger voters grow increasingly dissatisfied with politics as usual.</summary>
+  </entry>
+  <entry>
+    <title>Asia’s security fears mount while the world looks elsewhere — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/asias-security-fears-mount-while-world-looks-elsewhere" />
+    <id>tag:thinktanktracker.github.io,2026:73ed37e72864b5e2</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>Asia’s security architecture is under mounting strain as China’s influence grows and Washington’s attention is pulled elsewhere. The wars in Ukraine and the Middle East, particularly the conflict involving Iran, are already disrupting Asian economies and changing governments’ strategic calculations.</summary>
+  </entry>
+  <entry>
+    <title>People to watch in 2027 — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/people-watch-2027" />
+    <id>tag:thinktanktracker.github.io,2026:8cc1398e483bc657</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="us-politics" />
+    <summary>Ten figures to watch in 2027 span U.S. party politics, Poland’s far right, and the Houthi movement. In the United States, Alexandria Ocasio-Cortez is expected to influence the Democrats’ agenda as the party approaches a competitive presidential primary.</summary>
+  </entry>
+  <entry>
+    <title>The world in 2027 — Chatham House</title>
+    <link href="https://www.chathamhouse.org/publications/the-world-today/2026-12/world-2027" />
+    <id>tag:thinktanktracker.github.io,2026:9110ed886d92d0eb</id>
+    <updated>2026-12-14T12:13:50Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <author>
+      <name>iallan.drupal</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="us-politics" />
+    <summary>The outlook surveys the political flashpoints that could shape 2027. In Washington, Democratic majorities in Congress are expected to use their powers over spending, appointments, and investigations to challenge President Trump’s foreign policy.</summary>
+  </entry>
   <entry>
     <title>Strip Presidents of Their Tariff Power — Cato Institute</title>
     <link href="https://www.cato.org/commentary/strip-presidents-their-tariff-power" />
@@ -5099,237 +5520,5 @@
     </author>
     <category term="finance" />
     <summary>The median U.S. home-purchase mortgage rate fell to 7 percent in week 48 of 2026. Preliminary annual home-price appreciation slowed to 1.1 percent in October, while inventory reached 5.3 months of supply, suggesting a move toward a buyers’ market.</summary>
-  </entry>
-  <entry>
-    <title>The AI Backlash Will Hurt the People Politicians Want to Help — AEI</title>
-    <link href="https://www.aei.org/domestic-policy/the-ai-backlash-will-hurt-the-people-politicians-want-to-help" />
-    <id>tag:thinktanktracker.github.io,2026:3e36f428bbc7dd25</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Mark Jamison</name>
-    </author>
-    <author>
-      <name>Lily Haak</name>
-    </author>
-    <category term="china" />
-    <category term="technology" />
-    <category term="energy-climate" />
-    <category term="us-politics" />
-    <summary>Candidates in both U.S. parties have backed restrictions on data centers amid concerns about electricity costs and environmental impacts. Making data centers harder to build could also raise the cost of developing and delivering AI services, with households that rely on affordable services among those likely to bear the cost.</summary>
-  </entry>
-  <entry>
-    <title>The FCC Loses First Battle For Retaliating Against ABC's Speech, But Broader Changes Are Needed — Cato Institute</title>
-    <link href="https://www.cato.org/blog/fcc-loses-first-battle-retaliating-against-abcs-speech-broader-changes-are-needed" />
-    <id>tag:thinktanktracker.github.io,2026:f47225ab285d8ea2</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Christopher Gardner</name>
-    </author>
-    <author>
-      <name>David Inserra</name>
-    </author>
-    <category term="us-politics" />
-    <summary>The Federal Communications Commission suffered an initial setback in its action against ABC. Broadcasters should have the same First Amendment protections as cable networks, social media platforms, and newspapers, a change that would go beyond resolving the individual dispute.</summary>
-  </entry>
-  <entry>
-    <title>RNC v. Mi Familia Vota: Documentary Proof of Citizenship, Noncitizen Removals, and the States’ Authority to Enforce Voter Qualifications — Heritage Foundation</title>
-    <link href="https://www.heritage.org/election-integrity/report/rnc-v-mi-familia-vota-documentary-proof-citizenship-noncitizen-removals" />
-    <id>tag:thinktanktracker.github.io,2026:89242ab25de4a84d</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Don Palmer</name>
-    </author>
-    <category term="us-politics" />
-    <summary>The Supreme Court case asks whether federal voter-registration law or a consent decree prevents Arizona from requiring documentary proof of citizenship on its own registration form. It also asks whether the federal 90-day restriction on voter-roll removals applies to noncitizen registrants, raising questions about state authority at registration and after enrollment.</summary>
-  </entry>
-  <entry>
-    <title>As Putin tries to freeze Ukraine, Russians also face winter woes — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes" />
-    <id>tag:thinktanktracker.github.io,2026:a79a94839a23d934</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Maksym Beznosiuk</name>
-    </author>
-    <author>
-      <name>William James Dixon</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <category term="energy-climate" />
-    <summary>Russian attacks on heating, electricity, and water infrastructure threaten another difficult winter for Ukrainian civilians. Ukraine’s growing ability to strike inside Russia means that Russian civilians may also feel the effects of a war from which the Kremlin has largely sought to shield them.</summary>
-  </entry>
-  <entry>
-    <title>Eisenkot is on the verge of becoming Israel’s next prime minister. Now what? — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/content-series/fastthinking/eisenkot-is-on-the-verge-of-becoming-israels-next-prime-minister-now-what" />
-    <id>tag:thinktanktracker.github.io,2026:9fdc20b3668a09f5</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Atlantic Council</name>
-    </author>
-    <category term="geopolitics" />
-    <summary>Gadi Eisenkot announced a coalition agreement ahead of an expected confidence vote in Israel’s parliament. The coalition could broaden political representation, but reliance on support from Arab lawmakers and differences among its partners could complicate the vote and weaken the government if it takes office.</summary>
-  </entry>
-  <entry>
-    <title>The Myth of the New Nuclear Age — Foreign Affairs</title>
-    <link href="https://www.foreignaffairs.com/united-states/myth-new-nuclear-age" />
-    <id>tag:thinktanktracker.github.io,2026:e3758ab5abb7fea1</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Mark S. Bell</name>
-    </author>
-    <category term="security" />
-    <category term="geopolitics" />
-    <category term="technology" />
-    <summary>Renewed great-power nuclear rivalry, emerging technologies, and weakening arms-control institutions have prompted warnings of a new nuclear age. The technologies may be new, but the risks of arms racing and escalation they raise have historical precedents.</summary>
-  </entry>
-  <entry>
-    <title>The Paranoid Style in Chinese Politics — Foreign Affairs</title>
-    <link href="https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics" />
-    <id>tag:thinktanktracker.github.io,2026:4d99ab13eecf9a79</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Joseph Torigian</name>
-    </author>
-    <category term="china" />
-    <category term="geopolitics" />
-    <summary>The removal of Shanghai party secretary Chen Jining made him the fourth member of the current Politburo to face severe punishment under Xi Jinping. Chen’s record as an accomplished reformer and administrator makes his downfall a case for examining how Xi evaluates even seemingly suitable senior officials.</summary>
-  </entry>
-  <entry>
-    <title>To Filibuster Reform or Not to Filibuster Reform — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/07/filibuster-reform-congress-history" />
-    <id>tag:thinktanktracker.github.io,2026:79f9c89d53846ccf</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Julian E. Zelizer</name>
-    </author>
-    <category term="us-politics" />
-    <summary>Democrats are divided over changing the Senate filibuster after retaking control, partly because some value the restraint it placed on Republicans when they held the majority. The practice emerged in the nineteenth century and has been revised repeatedly, so the current rules are one stage in a long institutional history.</summary>
-  </entry>
-  <entry>
-    <title>Reko Diq: why Pakistan’s security guarantees aren’t enough — Lowy Institute</title>
-    <link href="https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough" />
-    <id>tag:thinktanktracker.github.io,2026:54b280859401c1df</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Hussain Nadim</name>
-    </author>
-    <category term="security" />
-    <category term="development" />
-    <category term="emerging-markets" />
-    <summary>A deadly attack halted work at Pakistan’s Reko Diq copper and gold project despite extensive security arrangements. The attack highlights how official guarantees can fall short for investors when deterioration in governance and security puts the long-term operation of major projects at risk.</summary>
-  </entry>
-  <entry>
-    <title>China’s small spacecraft offer a bigger opening for science diplomacy — Lowy Institute</title>
-    <link href="https://www.lowyinstitute.org/the-interpreter/china-s-small-spacecraft-offer-a-bigger-opening-for-science-diplomacy" />
-    <id>tag:thinktanktracker.github.io,2026:0f523150d0eeaee1</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Richard de Grijs</name>
-    </author>
-    <category term="china" />
-    <category term="technology" />
-    <category term="geopolitics" />
-    <summary>China’s proposed network of small spacecraft would give foreign research institutions access to standard instruments and launch opportunities, opening deep-space research to countries with fewer resources. The collaboration’s value depends on whether partners can help set scientific priorities and shape how the work is conducted.</summary>
-  </entry>
-  <entry>
-    <title>The Eisenkot Doctrine — Foreign Affairs</title>
-    <link href="https://www.foreignaffairs.com/israel/eisenkot-doctrine" />
-    <id>tag:thinktanktracker.github.io,2026:09cb15b8793bd571</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-06T12:00:00Z</published>
-    <author>
-      <name>David Makovsky</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <summary>Gadi Eisenkot served as military chief under Benjamin Netanyahu and shares his view that a two-state solution is currently out of reach. Those similarities can obscure differences between the two leaders that matter for Israel’s national security strategy under a possible Eisenkot government.</summary>
-  </entry>
-  <entry>
-    <title>As billions flow to deterrence, conflict prevention waits its turn — Lowy Institute</title>
-    <link href="https://www.lowyinstitute.org/the-interpreter/as-billions-flow-to-deterrence-conflict-prevention-waits-its-turn" />
-    <id>tag:thinktanktracker.github.io,2026:245140a4de5eb219</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-06T12:00:00Z</published>
-    <author>
-      <name>Simon Finley</name>
-    </author>
-    <category term="security" />
-    <category term="development" />
-    <summary>As Australia commits billions in additional defense investment, a parliamentary inquiry into the conflict-prevention role of development assistance recommends mostly continuing existing activities. Its other proposals would strengthen government coordination and early warning, but the review falls short of building the capacity needed to prevent conflict.</summary>
-  </entry>
-  <entry>
-    <title>Bougainville independence: PNG parliament says no, Marape says not yet — Lowy Institute</title>
-    <link href="https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet" />
-    <id>tag:thinktanktracker.github.io,2026:5296c95960bd7279</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-06T12:00:00Z</published>
-    <author>
-      <name>Kevin Pullen</name>
-    </author>
-    <category term="geopolitics" />
-    <summary>Papua New Guinea’s parliament rejected the outcome of Bougainville’s 2019 independence referendum, although more than 20 percent of lawmakers supported statehood. Both governments have stayed within the peace agreement’s constitutional framework and committed to dialogue despite their disagreement.</summary>
-  </entry>
-  <entry>
-    <title>After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling? — CFR</title>
-    <link href="https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling" />
-    <id>tag:thinktanktracker.github.io,2026:67d9a41a6c28cc44</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-05T12:00:00Z</published>
-    <author>
-      <name>Chris McGuire</name>
-    </author>
-    <category term="china" />
-    <category term="technology" />
-    <category term="trade" />
-    <category term="security" />
-    <summary>U.S. lawmakers pressed Nvidia CEO Jensen Huang to say how many advanced AI chips may have been diverted to China. His testimony left that figure unresolved, making it harder to assess the impact on U.S. national security and evaluate how effectively export controls are protecting the country’s lead in AI.</summary>
-  </entry>
-  <entry>
-    <title>UN Water Conference: Three key priorities to deliver results, not just promises — Chatham House</title>
-    <link href="https://www.chathamhouse.org/2026/12/un-water-conference-three-key-priorities-deliver-results-not-just-promises" />
-    <id>tag:thinktanktracker.github.io,2026:3800e565592f9ff3</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-04T12:00:00Z</published>
-    <author>
-      <name>LToremark</name>
-    </author>
-    <category term="energy-climate" />
-    <category term="development" />
-    <category term="geopolitics" />
-    <summary>The UN Water Conference in Abu Dhabi can build on earlier voluntary pledges by creating stronger review, reporting, and accountability mechanisms. Broader participation and more investment in water governance institutions, alongside infrastructure, would help turn commitments into lasting cooperation.</summary>
-  </entry>
-  <entry>
-    <title>College Finances Are Shaky. This Problem Makes Things Worse. — Cato Institute</title>
-    <link href="https://www.cato.org/commentary/college-finances-are-shaky-problem-makes-things-worse" />
-    <id>tag:thinktanktracker.github.io,2026:e1642582c0847889</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-03T12:00:00Z</published>
-    <author>
-      <name>Irina D. Manta</name>
-    </author>
-    <category term="other" />
-    <summary>International student enrollment is declining while college finances are already under strain. The decline compounds financial pressures on institutions of higher education.</summary>
-  </entry>
-  <entry>
-    <title>Medicaid-Paid Contraceptives in the Postpartum Year: A National Analysis of Medicaid Claims Data — Urban Institute</title>
-    <link href="https://www.urban.org/research/publication/medicaid-paid-contraceptives-postpartum-year-national-analysis-medicaid-claims" />
-    <id>tag:thinktanktracker.github.io,2026:169bb12df8bed500</id>
-    <updated>2026-12-07T12:22:08Z</updated>
-    <published>2026-12-01T12:00:00Z</published>
-    <author>
-      <name>Urban Institute</name>
-    </author>
-    <category term="other" />
-    <summary>A national study uses Medicaid claims data to examine contraceptives paid for by the program. The study focuses on the year after childbirth.</summary>
   </entry>
 </feed>
