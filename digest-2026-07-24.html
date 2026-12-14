@@ -312,6 +312,9 @@
                      padding: 1px 6px; color: var(--muted);
                      letter-spacing: .04em; }
   .summary { font-size: 13.5px; color: var(--soft); max-width: 620px; }
+  /* why this one leads the issue: the ranker's one line, above the summary */
+  .why { font-size: 14px; font-weight: 500; color: var(--star); max-width: 620px;
+         margin: 0 0 6px; }
   .summary.pending { color: var(--muted); font-style: italic; }
   .tags { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
   .tag { font: 10.5px var(--mono); color: var(--muted); border: 1px solid var(--line);
@@ -560,12 +563,12 @@
         <a class="jump-row" href="#sec-1" data-jump="1"
            title="China Economy &amp; Politics" data-title-zh="中国经济与政治">
           <span class="name"><span class="t-en">China</span><span class="t-zh">中国</span></span>
-          <span class="n">53</span></a>
+          <span class="n">52</span></a>
         
         <a class="jump-row" href="#sec-2" data-jump="2"
            title="Trade, Tariffs &amp; Industrial Policy" data-title-zh="贸易、关税与产业政策">
           <span class="name"><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
-          <span class="n">37</span></a>
+          <span class="n">38</span></a>
         
         <a class="jump-row" href="#sec-3" data-jump="3"
            title="Tech &amp; Digital Policy" data-title-zh="科技与数字政策">
@@ -866,28 +869,6 @@
         <h2 class="section-h"><span class="accent">★</span> <span class="t-en">top reads</span><span class="t-zh">精选必读</span></h2>
         
       <article class="item hi"
-               data-source="foreignaffairs" data-tags="china,trade,geopolitics">
-        
-        <h3><a href="https://www.foreignaffairs.com/united-states/america-still-has-upper-hand-over-china" target="_blank" rel="noopener"><span class="t-en">America Still Has the Upper Hand Over China</span><span class="t-zh" lang="zh-Hans">美国对华仍占上风</span></a></h3>
-        <div class="title-orig t-zh">America Still Has the Upper Hand Over China</div>
-        
-        <div class="meta">
-          <span class="src">Foreign Affairs</span>
-          <span class="sep">/</span><span>2026-07-24</span>
-          <span class="sep">/</span><span>Ben A. Vagle, Stephen G. Brooks</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
-          
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
-        </div>
-        
-        <p class="summary t-en">Despite recent apparent setbacks in US-China negotiations, the authors argue the US retains structural economic advantages in its competition with China. Success requires coordinated action with allied economies to leverage these enduring strengths.</p><p class="summary t-zh" lang="zh-Hans">美中谈判近期虽显受挫，但美国在对华竞争中仍保有结构性经济优势。发挥这些持久优势，需要美国与盟国经济体协调行动。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
-        
-      </article>
-      
-      <article class="item hi"
                data-source="conference_board_china" data-tags="china">
         
         <h3><a href="https://www.conference-board.org/publications/China-Consumption-Quarterly-Roundup-Q2-2026" target="_blank" rel="noopener"><span class="t-en">China Consumption Quarterly Roundup: Q2 2026</span><span class="t-zh" lang="zh-Hans">中国消费季度回顾：2026年第二季度</span></a></h3>
@@ -902,6 +883,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Quarterly tracking of near-term consumption trends in China to inform corporate business planning and strategy.</p><p class="summary t-zh" lang="zh-Hans">该系列报告按季度跟踪中国近期消费趋势，为企业业务规划和战略制定提供参考依据。</p>
         
         
@@ -910,43 +892,137 @@
       </article>
       
       <article class="item hi"
-               data-source="cfr" data-tags="trade,geopolitics">
+               data-source="foreignaffairs" data-tags="china,trade,geopolitics">
         
-        <h3><a href="https://www.cfr.org/reports/conflict-driven-chokepoint-disruptions" target="_blank" rel="noopener"><span class="t-en">Conflict-Driven Chokepoint Disruptions</span><span class="t-zh" lang="zh-Hans">冲突下的全球咽喉要道中断风险</span></a></h3>
-        <div class="title-orig t-zh">Conflict-Driven Chokepoint Disruptions</div>
+        <h3><a href="https://www.foreignaffairs.com/united-states/america-still-has-upper-hand-over-china" target="_blank" rel="noopener"><span class="t-en">America Still Has the Upper Hand Over China</span><span class="t-zh" lang="zh-Hans">美国对华仍占上风</span></a></h3>
+        <div class="title-orig t-zh">America Still Has the Upper Hand Over China</div>
         
         <div class="meta">
-          <span class="src">CFR</span>
-          <span class="sep">/</span><span>2026-07-23</span>
-          <span class="sep">/</span><span>Jason Ladnier</span>
-          <span class="sep">/</span><span><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
+          <span class="src">Foreign Affairs</span>
+          <span class="sep">/</span><span>2026-07-24</span>
+          <span class="sep">/</span><span>Ben A. Vagle, Stephen G. Brooks</span>
+          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
           
-          
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
-        <p class="summary t-en">Iran&#39;s closure of the Strait of Hormuz and other conflict-driven disruptions to maritime chokepoints create acute supply-chain risks for global trade. With cheap drones and anti-ship missiles proliferating, similar closures will become increasingly feasible for state and nonstate actors. US policymakers should emphasize preparation and physical security capabilities—economic tools alone cannot resolve chokepoint crises.</p><p class="summary t-zh" lang="zh-Hans">伊朗封锁霍尔木兹海峡等由冲突引发的海上咽喉要道中断，正给全球贸易带来严重的供应链风险。随着廉价无人机和反舰导弹扩散，国家和非国家行为体今后实施类似封锁将愈发容易。美国决策者应重视预案准备和实体安全能力建设，仅靠经济手段无法化解咽喉要道危机。</p>
+        
+        <p class="summary t-en">Despite recent apparent setbacks in US-China negotiations, the authors argue the US retains structural economic advantages in its competition with China. Success requires coordinated action with allied economies to leverage these enduring strengths.</p><p class="summary t-zh" lang="zh-Hans">美中谈判近期虽显受挫，但美国在对华竞争中仍保有结构性经济优势。发挥这些持久优势，需要美国与盟国经济体协调行动。</p>
         
         
-        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
+        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
         
       </article>
       
       <article class="item hi"
-               data-source="foreignaffairs" data-tags="china,geopolitics">
+               data-source="piie" data-tags="trade,fiscal,monetary">
         
-        <h3><a href="https://www.foreignaffairs.com/china/chinas-moment-weakness" target="_blank" rel="noopener"><span class="t-en">China’s Moment of Weakness</span><span class="t-zh" lang="zh-Hans">中国的虚弱时刻</span></a></h3>
-        <div class="title-orig t-zh">China’s Moment of Weakness</div>
+        <h3><a href="https://www.piie.com/publications/working-papers/2026/how-buy-trade-surplus" target="_blank" rel="noopener"><span class="t-en">How to buy a trade surplus</span><span class="t-zh" lang="zh-Hans">贸易顺差是如何“买”来的</span></a></h3>
+        <div class="title-orig t-zh">How to buy a trade surplus</div>
         
         <div class="meta">
-          <span class="src">Foreign Affairs</span>
+          <span class="src">PIIE</span>
           <span class="sep">/</span><span>2026-07-23</span>
-          <span class="sep">/</span><span>Logan Wright</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
-          
-          
+          <span class="sep">/</span><span>Joseph E. Gagnon, Nishtha Agrawal</span>
+          <span class="sep">/</span><span><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
+          <span class="typebadge"><span class="t-en">Working paper</span><span class="t-zh">工作论文</span></span>
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
-        <p class="summary t-en">China&#39;s economy has shifted from the growth miracle of the 2010s to structural economic decay, fundamentally altering the strategic challenge the US faces. Economic conditions inside China itself—not just military capabilities or technology policy—now present an urgent opportunity for US policymakers to reorient their approach to the China challenge.</p><p class="summary t-zh" lang="zh-Hans">中国经济已从2010年代的增长奇迹转向结构性衰退，从根本上改变了美国面临的战略挑战。如今，中国国内的经济状况——而不仅是军事实力或技术政策——为美国决策者调整对华战略提供了紧迫的契机。</p>
+        
+        <p class="summary t-en">Fiscal deficits and foreign-exchange interventions are the primary drivers of trade imbalances, with a $1 increase in fiscal balance raising the current account by roughly $0.30 and currency purchases raising it by $0.50 or more. Tariffs, by contrast, have minimal impact on trade balances, challenging a core assumption of recent trade policy.</p><p class="summary t-zh" lang="zh-Hans">财政赤字与外汇干预是贸易失衡的主要驱动因素：财政余额每增加1美元，经常账户约相应增加0.30美元；外汇购买每增加1美元，经常账户增加幅度可达0.50美元以上。相比之下，关税对贸易平衡的影响微乎其微，这对近期贸易政策的核心假设提出了质疑。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span><span class="tag" data-tag="monetary" role="button" tabindex="0">#monetary</span></div>
+        
+      </article>
+      
+      <article class="item hi"
+               data-source="lowy" data-tags="trade,us-politics">
+        
+        <h3><a href="https://www.lowyinstitute.org/the-interpreter/here-we-go-again-the-latest-in-the-trump-tariff-saga" target="_blank" rel="noopener"><span class="t-en">Here we go again – the latest in the Trump tariff saga</span><span class="t-zh" lang="zh-Hans">故事重演：特朗普关税风波的最新一幕</span></a></h3>
+        <div class="title-orig t-zh">Here we go again – the latest in the Trump tariff saga</div>
+        
+        <div class="meta">
+          <span class="src">Lowy Institute</span>
+          <span class="sep">/</span><span>2026-07-23</span>
+          <span class="sep">/</span><span>Jenny Gordon</span>
+          <span class="sep">/</span><span><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
+          
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
+        </div>
+        
+        
+        <p class="summary t-en">Trump tariff regime is structural feature of U.S. policy; Australia faces persistent tariff pressure and should pursue rules-based diplomacy rather than retaliatory measures.</p><p class="summary t-zh" lang="zh-Hans">特朗普的关税政策已成为美国政策的结构性特征。澳大利亚将持续面临关税压力，应奉行基于规则的外交，而非采取报复性措施。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
+        
+      </article>
+      
+      <article class="item hi"
+               data-source="foreignpolicy" data-tags="china,geopolitics">
+        
+        <h3><a href="https://foreignpolicy.com/2026/07/23/beijing-china-united-states-pew-public-opinion-soft-power" target="_blank" rel="noopener"><span class="t-en">Beijing Is Celebrating a Race It Never Ran</span><span class="t-zh" lang="zh-Hans">北京在庆祝一场自己从未参加的竞赛</span></a></h3>
+        <div class="title-orig t-zh">Beijing Is Celebrating a Race It Never Ran</div>
+        
+        <div class="meta">
+          <span class="src">Foreign Policy</span>
+          <span class="sep">/</span><span>2026-07-23</span>
+          <span class="sep">/</span><span>Bobby Ghosh</span>
+          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
+        </div>
+        
+        
+        <p class="summary t-en">Pew survey showing more countries prefer China over U.S. reflects global American decline rather than Chinese soft power gains; neither power&#39;s appeal is genuinely rising.</p><p class="summary t-zh" lang="zh-Hans">皮尤调查显示更多国家表示更倾向中国而非美国，但这反映的是美国全球形象的衰退，而非中国软实力的上升。事实上，两国的国际吸引力都未真正提高。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
+        
+      </article>
+      
+      <article class="item hi"
+               data-source="lowy" data-tags="china,geopolitics">
+        
+        <h3><a href="https://www.lowyinstitute.org/the-interpreter/pacific-nations-reassure-beijing-canberra-s-treaties-aren-t-exclusive" target="_blank" rel="noopener"><span class="t-en">Pacific nations reassure Beijing, Canberra’s treaties aren’t exclusive</span><span class="t-zh" lang="zh-Hans">太平洋岛国安抚北京：堪培拉的条约并非排他性</span></a></h3>
+        <div class="title-orig t-zh">Pacific nations reassure Beijing, Canberra’s treaties aren’t exclusive</div>
+        
+        <div class="meta">
+          <span class="src">Lowy Institute</span>
+          <span class="sep">/</span><span>2026-07-23</span>
+          <span class="sep">/</span><span>Connor Graham</span>
+          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
+        </div>
+        
+        
+        <p class="summary t-en">Papua New Guinea continues security hedging with China despite new treaty with Australia, demonstrating limited effectiveness of Western security pacts in countering Beijing&#39;s regional influence.</p><p class="summary t-zh" lang="zh-Hans">尽管与澳大利亚签署了新条约，巴布亚新几内亚仍继续在安全上对中国保持对冲。这表明西方安全协议在制衡北京地区影响力方面效果有限。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
+        
+      </article>
+      
+      <article class="item hi"
+               data-source="foreignpolicy" data-tags="china,geopolitics">
+        
+        <h3><a href="https://foreignpolicy.com/2026/07/23/china-corruption-ma-xingrui" target="_blank" rel="noopener"><span class="t-en">Xi’s Demands for Loyalty Are Breeding Corruption</span><span class="t-zh" lang="zh-Hans">习近平的“忠诚”要求正滋生腐败</span></a></h3>
+        <div class="title-orig t-zh">Xi’s Demands for Loyalty Are Breeding Corruption</div>
+        
+        <div class="meta">
+          <span class="src">Foreign Policy</span>
+          <span class="sep">/</span><span>2026-07-23</span>
+          <span class="sep">/</span><span>Deng Yuwen</span>
+          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
+        </div>
+        
+        
+        <p class="summary t-en">Ma Xingrui&#39;s rapid fall from Politburo demonstrates how Xi Jinping&#39;s loyalty-based personnel system creates corruption incentives and undermines institutional screening mechanisms.</p><p class="summary t-zh" lang="zh-Hans">马兴瑞从政治局迅速落马，凸显出习近平以忠诚为核心的用人体系存在的弊端。这一体系催生腐败诱因，并削弱了制度性的甄别机制。</p>
         
         
         <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
@@ -968,6 +1044,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">The Trump administration&#39;s Section 301 tariffs against Brazil for alleged forced-labor tolerance are a strategic tactic to wage trade war, not a genuine labor-standards enforcement mechanism. The dispute targets Brazil&#39;s large trade relationship with China and represents one of several attempts to justify tariffs after prior legal challenges invalidated previous schemes.</p><p class="summary t-zh" lang="zh-Hans">特朗普政府以巴西容忍强迫劳动为由，依据301条款对其加征关税，实为发动贸易战的策略手段，而非真正意义上的劳工标准执法机制。此举意在针对巴西与中国的庞大贸易关系，是此前多项关税方案被判违法后，政府又一次为加征关税寻找借口的尝试。</p>
         
         
@@ -975,25 +1052,33 @@
         
       </article>
       
-      <article class="item hi"
-               data-source="piie" data-tags="trade,fiscal,monetary">
+      </section>
+      
+
+      
+      <section data-sec="1" id="sec-1">
+        <h2 class="section-h"><span class="t-en">China Economy &amp; Politics</span><span class="t-zh">中国经济与政治</span> <span class="cnt">52</span></h2>
         
-        <h3><a href="https://www.piie.com/publications/working-papers/2026/how-buy-trade-surplus" target="_blank" rel="noopener"><span class="t-en">How to buy a trade surplus</span><span class="t-zh" lang="zh-Hans">贸易顺差是如何“买”来的</span></a></h3>
-        <div class="title-orig t-zh">How to buy a trade surplus</div>
+      <article class="item hi"
+               data-source="foreignaffairs" data-tags="china,geopolitics">
+        
+        <h3><a href="https://www.foreignaffairs.com/china/chinas-moment-weakness" target="_blank" rel="noopener"><span class="t-en">China’s Moment of Weakness</span><span class="t-zh" lang="zh-Hans">中国的虚弱时刻</span></a></h3>
+        <div class="title-orig t-zh">China’s Moment of Weakness</div>
         
         <div class="meta">
-          <span class="src">PIIE</span>
+          <span class="src">Foreign Affairs</span>
           <span class="sep">/</span><span>2026-07-23</span>
-          <span class="sep">/</span><span>Joseph E. Gagnon, Nishtha Agrawal</span>
-          <span class="sep">/</span><span><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
-          <span class="typebadge"><span class="t-en">Working paper</span><span class="t-zh">工作论文</span></span>
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
+          <span class="sep">/</span><span>Logan Wright</span>
+          
+          
+          
         </div>
         
-        <p class="summary t-en">Fiscal deficits and foreign-exchange interventions are the primary drivers of trade imbalances, with a $1 increase in fiscal balance raising the current account by roughly $0.30 and currency purchases raising it by $0.50 or more. Tariffs, by contrast, have minimal impact on trade balances, challenging a core assumption of recent trade policy.</p><p class="summary t-zh" lang="zh-Hans">财政赤字与外汇干预是贸易失衡的主要驱动因素：财政余额每增加1美元，经常账户约相应增加0.30美元；外汇购买每增加1美元，经常账户增加幅度可达0.50美元以上。相比之下，关税对贸易平衡的影响微乎其微，这对近期贸易政策的核心假设提出了质疑。</p>
+        
+        <p class="summary t-en">China&#39;s economy has shifted from the growth miracle of the 2010s to structural economic decay, fundamentally altering the strategic challenge the US faces. Economic conditions inside China itself—not just military capabilities or technology policy—now present an urgent opportunity for US policymakers to reorient their approach to the China challenge.</p><p class="summary t-zh" lang="zh-Hans">中国经济已从2010年代的增长奇迹转向结构性衰退，从根本上改变了美国面临的战略挑战。如今，中国国内的经济状况——而不仅是军事实力或技术政策——为美国决策者调整对华战略提供了紧迫的契机。</p>
         
         
-        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span><span class="tag" data-tag="monetary" role="button" tabindex="0">#monetary</span></div>
+        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
         
       </article>
       
@@ -1007,10 +1092,11 @@
           <span class="src">AEI</span>
           <span class="sep">/</span><span>2026-07-23</span>
           <span class="sep">/</span><span>Desmond Lachman</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">China&#39;s economic growth has slowed to around 4.25 percent, the slowest since the 2020 pandemic, and structural problems—overreliance on investment, export-led growth, and weak domestic consumption—suggest the current model is unsustainable. Slowing Chinese demand combined with surging Chinese exports threatens global economic recovery, particularly for Europe.</p><p class="summary t-zh" lang="zh-Hans">中国经济增速已放缓至约4.25%，为2020年疫情以来最低水平；过度依赖投资和出口拉动增长、内需疲软等结构性问题表明，现行增长模式难以为继。中国内需放缓叠加出口激增，正威胁全球经济复苏，欧洲首当其冲。</p>
         
@@ -1019,35 +1105,6 @@
         
       </article>
       
-      <article class="item hi"
-               data-source="cato" data-tags="trade,sanctions">
-        
-        <h3><a href="https://www.cato.org/commentary/here-comes-another-round-sham-tariffs" target="_blank" rel="noopener"><span class="t-en">Here Comes Another Round of Sham Tariffs</span><span class="t-zh" lang="zh-Hans">又一轮“幌子关税”来袭</span></a></h3>
-        <div class="title-orig t-zh">Here Comes Another Round of Sham Tariffs</div>
-        
-        <div class="meta">
-          <span class="src">Cato Institute</span>
-          <span class="sep">/</span><span>2026-07-23</span>
-          <span class="sep">/</span><span>Scott Lincicome</span>
-          <span class="sep">/</span><span><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
-          
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
-        </div>
-        
-        <p class="summary t-en">The Trump administration&#39;s Section 301 tariffs invoking forced labor concerns are a pretextual use of trade law to impose tariffs on virtually all countries, following the pattern of failed previous tariff schemes under different legal rationales.</p><p class="summary t-zh" lang="zh-Hans">特朗普政府以强迫劳动为由动用301条款，实为借贸易法之名对几乎所有国家加征关税的托词。这延续了此前以不同法律理由推出、却屡屡受挫的关税方案的套路。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="sanctions" role="button" tabindex="0">#sanctions</span></div>
-        
-      </article>
-      
-      </section>
-      
-
-      
-      <section data-sec="1" id="sec-1">
-        <h2 class="section-h"><span class="t-en">China Economy &amp; Politics</span><span class="t-zh">中国经济与政治</span> <span class="cnt">53</span></h2>
-        
       <article class="item hi"
                data-source="cfr" data-tags="china,energy-climate,trade,geopolitics">
         
@@ -1062,6 +1119,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Despite the Strait of Hormuz closure and opportunity to boost clean-energy exports, China reduced fossil-fuel imports substantially, moderating oil-price increases and prioritizing economic stability over cleantech market share gains. China&#39;s broader export portfolio—not just cleantech—drove this decision, revealing constraints on Beijing&#39;s ability to maximize advantage from commodity-supply disruptions.</p><p class="summary t-zh" lang="zh-Hans">尽管霍尔木兹海峡一度封锁，为清洁能源出口提供了扩张契机，中国却大幅削减化石燃料进口，缓解了油价上涨压力，将经济稳定置于清洁技术市场份额扩张之上。这一决策由中国整体出口结构而非单纯清洁技术因素驱动，也暴露出北京在大宗商品供应中断中攫取最大利益的能力存在局限。</p>
         
@@ -1085,6 +1143,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">U.S. should deter China from Taiwan invasion by applying pressure on Beijing&#39;s Eurasian logistics corridors (Middle Corridor, overland energy routes) through regulatory barriers and regional instability, raising costs far from the Taiwan Strait.</p><p class="summary t-zh" lang="zh-Hans">美国应对北京的欧亚陆上通道（如中间走廊、陆上能源运输线）施加监管壁垒，并利用地区不稳定因素向其施压。这种在远离台海之处提高中国行动成本的做法，可望达成威慑北京武力攻台的效果。</p>
         
         
@@ -1106,6 +1165,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">China restricting overseas access to advanced AI models after years of openness. U.S. should respond by building and deploying open-weight models at scale on dependable release schedule, not with reciprocal bans.</p><p class="summary t-zh" lang="zh-Hans">中国在开放多年后开始限制海外访问其先进AI模型。美国应以规模化发布开放权重模型并保持稳定的发布节奏作为回应，而非采取对等封锁措施。</p>
         
@@ -1129,76 +1189,11 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Moonshot AI and Alibaba released competitive large language models claiming performance parity with OpenAI and Anthropic; Beijing is narrowing the AI gap with Washington.</p><p class="summary t-zh" lang="zh-Hans">月之暗面与阿里巴巴相继发布具有竞争力的大语言模型，宣称性能已与OpenAI和Anthropic旗鼓相当。北京正在缩小与华盛顿在AI领域的差距。</p>
         
         
         <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="technology" role="button" tabindex="0">#technology</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="foreignpolicy" data-tags="china,geopolitics">
-        
-        <h3><a href="https://foreignpolicy.com/2026/07/23/china-corruption-ma-xingrui" target="_blank" rel="noopener"><span class="t-en">Xi’s Demands for Loyalty Are Breeding Corruption</span><span class="t-zh" lang="zh-Hans">习近平的“忠诚”要求正滋生腐败</span></a></h3>
-        <div class="title-orig t-zh">Xi’s Demands for Loyalty Are Breeding Corruption</div>
-        
-        <div class="meta">
-          <span class="src">Foreign Policy</span>
-          <span class="sep">/</span><span>2026-07-23</span>
-          <span class="sep">/</span><span>Deng Yuwen</span>
-          
-          
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
-        </div>
-        
-        <p class="summary t-en">Ma Xingrui&#39;s rapid fall from Politburo demonstrates how Xi Jinping&#39;s loyalty-based personnel system creates corruption incentives and undermines institutional screening mechanisms.</p><p class="summary t-zh" lang="zh-Hans">马兴瑞从政治局迅速落马，凸显出习近平以忠诚为核心的用人体系存在的弊端。这一体系催生腐败诱因，并削弱了制度性的甄别机制。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="foreignpolicy" data-tags="china,geopolitics">
-        
-        <h3><a href="https://foreignpolicy.com/2026/07/23/beijing-china-united-states-pew-public-opinion-soft-power" target="_blank" rel="noopener"><span class="t-en">Beijing Is Celebrating a Race It Never Ran</span><span class="t-zh" lang="zh-Hans">北京在庆祝一场自己从未参加的竞赛</span></a></h3>
-        <div class="title-orig t-zh">Beijing Is Celebrating a Race It Never Ran</div>
-        
-        <div class="meta">
-          <span class="src">Foreign Policy</span>
-          <span class="sep">/</span><span>2026-07-23</span>
-          <span class="sep">/</span><span>Bobby Ghosh</span>
-          
-          
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
-        </div>
-        
-        <p class="summary t-en">Pew survey showing more countries prefer China over U.S. reflects global American decline rather than Chinese soft power gains; neither power&#39;s appeal is genuinely rising.</p><p class="summary t-zh" lang="zh-Hans">皮尤调查显示更多国家表示更倾向中国而非美国，但这反映的是美国全球形象的衰退，而非中国软实力的上升。事实上，两国的国际吸引力都未真正提高。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="lowy" data-tags="china,geopolitics">
-        
-        <h3><a href="https://www.lowyinstitute.org/the-interpreter/pacific-nations-reassure-beijing-canberra-s-treaties-aren-t-exclusive" target="_blank" rel="noopener"><span class="t-en">Pacific nations reassure Beijing, Canberra’s treaties aren’t exclusive</span><span class="t-zh" lang="zh-Hans">太平洋岛国安抚北京：堪培拉的条约并非排他性</span></a></h3>
-        <div class="title-orig t-zh">Pacific nations reassure Beijing, Canberra’s treaties aren’t exclusive</div>
-        
-        <div class="meta">
-          <span class="src">Lowy Institute</span>
-          <span class="sep">/</span><span>2026-07-23</span>
-          <span class="sep">/</span><span>Connor Graham</span>
-          
-          
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
-        </div>
-        
-        <p class="summary t-en">Papua New Guinea continues security hedging with China despite new treaty with Australia, demonstrating limited effectiveness of Western security pacts in countering Beijing&#39;s regional influence.</p><p class="summary t-zh" lang="zh-Hans">尽管与澳大利亚签署了新条约，巴布亚新几内亚仍继续在安全上对中国保持对冲。这表明西方安全协议在制衡北京地区影响力方面效果有限。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
         
       </article>
       
@@ -1216,6 +1211,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">EU retains 110 critical trade dependencies with China versus U.S. at 56, but window is closing as Beijing pursues self-sufficiency; immediate negotiations essential to leverage advantage.</p><p class="summary t-zh" lang="zh-Hans">欧盟对华关键贸易依赖项达110项，高于美国的56项，但随着北京推进自给自足，这一优势窗口正在关闭。欧盟须立即展开谈判，以充分利用这一筹码。</p>
         
@@ -1239,6 +1235,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">China&#39;s fiscal and monetary tools exhausted after decades of unproductive investment and debt accumulation; economy dependent on $1.2T annual export surplus driven by weak domestic demand.</p><p class="summary t-zh" lang="zh-Hans">经过数十年低效投资和债务积累，中国的财政与货币政策工具已近枯竭。在内需疲软的背景下，其经济高度依赖每年1.2万亿美元的出口顺差。</p>
         
         
@@ -1261,6 +1258,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Chinese automakers captured 30% market share and 90% of EV sales in Thailand within five years through cost-competitive offerings and tariff advantages; signals intensifying competition across ASEAN.</p><p class="summary t-zh" lang="zh-Hans">中国汽车制造商凭借价格优势和关税优惠，五年内在泰国拿下30%的市场份额和90%的电动车销量。这一态势预示着东盟地区竞争将进一步加剧。</p>
         
         
@@ -1268,14 +1266,83 @@
         
       </article>
       
+      <article class="item hi"
+               data-source="asiasociety" data-tags="china,security,geopolitics">
         
-        <a class="tailmore" href="#tail"><span class="t-en">+ 43 more in also published</span><span class="t-zh">+ 43 条见「更多发布」</span></a>
+        <h3><a href="https://asiasociety.org/policy-institute/factors-matter-formula-understanding-chinas-use-force-calculus-over-taiwan" target="_blank" rel="noopener"><span class="t-en">The Factors That Matter: A Formula for Understanding China’s Use of Force Calculus Over Taiwan</span><span class="t-zh" lang="zh-Hans">关键变量：解读中国对台动武考量的公式</span></a></h3>
+        <div class="title-orig t-zh">The Factors That Matter: A Formula for Understanding China’s Use of Force Calculus Over Taiwan</div>
+        
+        <div class="meta">
+          <span class="src">Asia Society Policy Institute</span>
+          <span class="sep">/</span><span>2026-07-23</span>
+          
+          
+          
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
+        </div>
+        
+        
+        <p class="summary t-en">Beijing&#39;s Taiwan force decision depends on convergence of military readiness, political urgency, and perceived outside intervention risk rather than any single trigger event.</p><p class="summary t-zh" lang="zh-Hans">北京是否对台动武，取决于军事准备、政治紧迫性与外部干预风险认知等多重因素的叠加。这一决策并非由某一单一触发事件促成。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="security" role="button" tabindex="0">#security</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
+        
+      </article>
+      
+        
+        <a class="tailmore" href="#tail"><span class="t-en">+ 42 more in also published</span><span class="t-zh">+ 42 条见「更多发布」</span></a>
         
       </section>
       
       <section data-sec="2" id="sec-2">
-        <h2 class="section-h"><span class="t-en">Trade, Tariffs &amp; Industrial Policy</span><span class="t-zh">贸易、关税与产业政策</span> <span class="cnt">37</span></h2>
+        <h2 class="section-h"><span class="t-en">Trade, Tariffs &amp; Industrial Policy</span><span class="t-zh">贸易、关税与产业政策</span> <span class="cnt">38</span></h2>
         
+      <article class="item hi"
+               data-source="cfr" data-tags="trade,geopolitics">
+        
+        <h3><a href="https://www.cfr.org/reports/conflict-driven-chokepoint-disruptions" target="_blank" rel="noopener"><span class="t-en">Conflict-Driven Chokepoint Disruptions</span><span class="t-zh" lang="zh-Hans">冲突下的全球咽喉要道中断风险</span></a></h3>
+        <div class="title-orig t-zh">Conflict-Driven Chokepoint Disruptions</div>
+        
+        <div class="meta">
+          <span class="src">CFR</span>
+          <span class="sep">/</span><span>2026-07-23</span>
+          <span class="sep">/</span><span>Jason Ladnier</span>
+          
+          
+          
+        </div>
+        
+        
+        <p class="summary t-en">Iran&#39;s closure of the Strait of Hormuz and other conflict-driven disruptions to maritime chokepoints create acute supply-chain risks for global trade. With cheap drones and anti-ship missiles proliferating, similar closures will become increasingly feasible for state and nonstate actors. US policymakers should emphasize preparation and physical security capabilities—economic tools alone cannot resolve chokepoint crises.</p><p class="summary t-zh" lang="zh-Hans">伊朗封锁霍尔木兹海峡等由冲突引发的海上咽喉要道中断，正给全球贸易带来严重的供应链风险。随着廉价无人机和反舰导弹扩散，国家和非国家行为体今后实施类似封锁将愈发容易。美国决策者应重视预案准备和实体安全能力建设，仅靠经济手段无法化解咽喉要道危机。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
+        
+      </article>
+      
+      <article class="item hi"
+               data-source="cato" data-tags="trade,sanctions">
+        
+        <h3><a href="https://www.cato.org/commentary/here-comes-another-round-sham-tariffs" target="_blank" rel="noopener"><span class="t-en">Here Comes Another Round of Sham Tariffs</span><span class="t-zh" lang="zh-Hans">又一轮“幌子关税”来袭</span></a></h3>
+        <div class="title-orig t-zh">Here Comes Another Round of Sham Tariffs</div>
+        
+        <div class="meta">
+          <span class="src">Cato Institute</span>
+          <span class="sep">/</span><span>2026-07-23</span>
+          <span class="sep">/</span><span>Scott Lincicome</span>
+          
+          
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
+        </div>
+        
+        
+        <p class="summary t-en">The Trump administration&#39;s Section 301 tariffs invoking forced labor concerns are a pretextual use of trade law to impose tariffs on virtually all countries, following the pattern of failed previous tariff schemes under different legal rationales.</p><p class="summary t-zh" lang="zh-Hans">特朗普政府以强迫劳动为由动用301条款，实为借贸易法之名对几乎所有国家加征关税的托词。这延续了此前以不同法律理由推出、却屡屡受挫的关税方案的套路。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="sanctions" role="button" tabindex="0">#sanctions</span></div>
+        
+      </article>
+      
       <article class="item hi"
                data-source="atlanticcouncil" data-tags="trade,technology,industrial-policy">
         
@@ -1291,32 +1358,11 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Mexican data processing machine exports surged 179% to become top U.S. export category despite 25% Trump tariffs. USMCA renegotiation threatens sector unless stricter rules of origin avoid blocking Asian component inputs.</p><p class="summary t-zh" lang="zh-Hans">尽管特朗普政府加征25%关税，墨西哥数据处理设备出口仍激增179%，成为对美出口的首位品类。《美墨加协定》（USMCA）重新谈判若不能以更严格的原产地规则避开对亚洲零部件的阻断，该产业将受冲击。</p>
         
         
         <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="technology" role="button" tabindex="0">#technology</span><span class="tag" data-tag="industrial-policy" role="button" tabindex="0">#industrial-policy</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="lowy" data-tags="trade,us-politics">
-        
-        <h3><a href="https://www.lowyinstitute.org/the-interpreter/here-we-go-again-the-latest-in-the-trump-tariff-saga" target="_blank" rel="noopener"><span class="t-en">Here we go again – the latest in the Trump tariff saga</span><span class="t-zh" lang="zh-Hans">故事重演：特朗普关税风波的最新一幕</span></a></h3>
-        <div class="title-orig t-zh">Here we go again – the latest in the Trump tariff saga</div>
-        
-        <div class="meta">
-          <span class="src">Lowy Institute</span>
-          <span class="sep">/</span><span>2026-07-23</span>
-          <span class="sep">/</span><span>Jenny Gordon</span>
-          
-          
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
-        </div>
-        
-        <p class="summary t-en">Trump tariff regime is structural feature of U.S. policy; Australia faces persistent tariff pressure and should pursue rules-based diplomacy rather than retaliatory measures.</p><p class="summary t-zh" lang="zh-Hans">特朗普的关税政策已成为美国政策的结构性特征。澳大利亚将持续面临关税压力，应奉行基于规则的外交，而非采取报复性措施。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
         
       </article>
       
@@ -1334,6 +1380,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Analyzes Trump&#39;s 50% tariffs on Canada and other nations, projecting consumer price increases and trade disruption impacts across key sectors.</p><p class="summary t-zh" lang="zh-Hans">特朗普对加拿大及其他国家加征50%关税，预计将推高美国消费者价格，并在多个关键行业造成贸易冲击。报告对相关影响进行了分析。</p>
         
@@ -1357,6 +1404,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Trump administration plans additional tariff rounds targeting Canada, Mexico, and Brazil, escalating protectionist trade measures and reigniting WTO legal challenges.</p><p class="summary t-zh" lang="zh-Hans">特朗普政府计划对加拿大、墨西哥和巴西发起新一轮关税，贸易保护主义措施持续升级。此举预计将再度引发世贸组织层面的法律争端。</p>
         
         
@@ -1378,6 +1426,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">After the Supreme Court blocked the administration&#39;s initial sweeping tariffs, Trump systematically reconstructs comparable duties through Section 232 (national security) and Section 301 (unfair trade) investigations with uncertain effectiveness toward stated economic goals.</p><p class="summary t-zh" lang="zh-Hans">美国最高法院叫停了政府最初的大规模关税措施。此后特朗普转而系统性地借助232条款（国家安全）和301条款（不公平贸易）调查重建力度相当的关税，但能否达成其既定经济目标仍不明朗。</p>
         
@@ -1401,6 +1450,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Analyzes how tariffs reduce aggregate economic output and manufacturing competitiveness despite providing short-term industry protection, with implications for US macroeconomic performance and trade.</p><p class="summary t-zh" lang="zh-Hans">关税虽能为相关产业提供短期保护，却会拉低整体经济产出并削弱制造业竞争力。这一影响将波及美国宏观经济表现与对外贸易格局。</p>
         
         
@@ -1422,6 +1472,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Analyzes how US policymakers repeatedly rely on imports to respond to economic shocks despite onshoring rhetoric, examining the structural dependence on foreign supply.</p><p class="summary t-zh" lang="zh-Hans">美国决策者虽高喊制造业回流，却屡屡依靠进口应对经济冲击，揭示出美国对外国供应的结构性依赖。</p>
         
@@ -1445,6 +1496,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Analysis finds Trump administration&#39;s Section 122 short-term tariffs failed to deliver promised policy wins for American businesses, workers, or communities despite their stated goals.</p><p class="summary t-zh" lang="zh-Hans">特朗普政府依据第122条实施的短期关税未能兑现其既定目标，美国企业、工人和社区均未从中受益。</p>
         
         
@@ -1467,6 +1519,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The government has issued refunds for most IEEPA tariffs paid by importers, though analysis suggests tens of billions in unlawfully seized funds may remain retained by the administration. This represents partial resolution of longstanding importer grievances over tariff authority.</p><p class="summary t-zh" lang="zh-Hans">政府已就进口商缴纳的大部分IEEPA关税发放退款，但分析显示，仍有数百亿美元被非法征收的资金可能留在政府手中。这只是对进口商长期以来关税权限争议的部分化解。</p>
         
         
@@ -1474,30 +1527,8 @@
         
       </article>
       
-      <article class="item hi"
-               data-source="csis" data-tags="trade">
         
-        <h3><a href="https://www.csis.org/analysis/next-phase-usmca" target="_blank" rel="noopener"><span class="t-en">The Next Phase of USMCA</span><span class="t-zh" lang="zh-Hans">美墨加协定的下一阶段</span></a></h3>
-        <div class="title-orig t-zh">The Next Phase of USMCA</div>
-        
-        <div class="meta">
-          <span class="src">CSIS</span>
-          <span class="sep">/</span><span>2026-07-08</span>
-          <span class="sep">/</span><span>William Alan Reinsch</span>
-          
-          
-          
-        </div>
-        
-        <p class="summary t-en">USMCA&#39;s 10-year review has been triggered, creating sustained investment uncertainty as parties clash on dairy, lumber, labor, and energy. The Trump administration&#39;s leverage-focused negotiating approach prioritizes pressure over clarity.</p><p class="summary t-zh" lang="zh-Hans">美墨加协定十年审查机制已启动，三方在乳制品、木材、劳工和能源等议题上分歧不断，令投资不确定性持续存在。特朗普政府以施压为主的谈判方式，将筹码优先于明确性。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span></div>
-        
-      </article>
-      
-        
-        <a class="tailmore" href="#tail"><span class="t-en">+ 27 more in also published</span><span class="t-zh">+ 27 条见「更多发布」</span></a>
+        <a class="tailmore" href="#tail"><span class="t-en">+ 28 more in also published</span><span class="t-zh">+ 28 条见「更多发布」</span></a>
         
       </section>
       
@@ -1518,6 +1549,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Industrial AI deployment in energy reaching scale with integrated workflow transformation (drilling, refineries, grid dispatch). U.S. has 24-month window to set architectural standards that will establish dependencies for the next decade.</p><p class="summary t-zh" lang="zh-Hans">能源领域的工业AI应用正在规模化推广，钻探、炼油和电网调度等工作流程正被整合重塑。美国有一个24个月的窗口期来制定架构标准，这将决定未来十年的技术依赖格局。</p>
         
@@ -1541,6 +1573,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Trump&#39;s One Big Beautiful Bill Act eliminated wind and solar tax credits but preserved incentives for geothermal, advanced nuclear, and grid-scale storage technologies that may drive global clean energy costs down more effectively than the credits it removed.</p><p class="summary t-zh" lang="zh-Hans">特朗普《大而美法案》取消了风能和太阳能税收抵免，但保留了对地热能、先进核能及电网级储能技术的激励措施。这些技术在推动全球清洁能源成本下降方面，可能比被取消的税收抵免更为有效。</p>
         
         
@@ -1562,6 +1595,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The U.S. government imposed a de facto ban on Anthropic&#39;s most powerful AI models citing national security concerns, raising questions about whether regulatory incoherence is undermining U.S. competitiveness in a critical technology domain.</p><p class="summary t-zh" lang="zh-Hans">美国政府以国家安全为由，对Anthropic最强大的AI模型实施了事实上的禁令。此举引发外界质疑，监管不协调是否正在削弱美国在这一关键技术领域的竞争力。</p>
         
@@ -1585,6 +1619,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The U.S. administration&#39;s restrictions on advanced AI models risk undermining U.S. cybersecurity capabilities and international trust in the U.S. AI stack; coherent government-industry coordination is essential to maintain competitive advantage against adversaries.</p><p class="summary t-zh" lang="zh-Hans">美国政府对先进AI模型的限制，可能削弱美国自身的网络安全能力，并损害国际社会对美国AI技术体系的信任。要在对手面前保持竞争优势，政府与产业界之间协调一致至关重要。</p>
         
         
@@ -1606,6 +1641,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Anthropic warned that its advanced AI models could create unprecedentedly powerful cyberweapons and called for an AI arms control regime; the company has partnered with the NSA on offensive operations while facing export control restrictions from the Trump administration.</p><p class="summary t-zh" lang="zh-Hans">Anthropic警告称，其先进AI模型可能被用于制造前所未有的强大网络武器，呼吁建立AI军控机制。该公司已与美国国家安全局在进攻性行动上展开合作，同时又面临特朗普政府的出口管制限制。</p>
         
@@ -1629,6 +1665,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Market-based spectrum reforms and greater reliance on commercial networks—adopted by other countries—could modernize US spectrum policy by reducing duplication and building efficiency across government and military systems.</p><p class="summary t-zh" lang="zh-Hans">市场化频谱改革与更多依赖商业网络的做法已被其他国家采用。这种模式有望推动美国频谱政策实现现代化，减少政府与军方系统间的重复建设，提升整体效率。</p>
         
         
@@ -1650,6 +1687,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Despite rapid advances in AI capabilities, economic productivity remains flat, reflecting a gap between technological capability and practical business deployment. Google&#39;s survey of 15 million interactions with Gemini shows AI adoption is broad but remains at early-adoption and exploratory stages rather than productivity-enhancing application.</p><p class="summary t-zh" lang="zh-Hans">尽管AI能力突飞猛进，经济生产率却依然停滞不前，凸显出技术能力与企业实际应用之间的落差。谷歌对旗下Gemini模型1500万次交互记录的调查显示，AI应用虽已相当普及，但大多仍停留在早期尝试与探索阶段，尚未真正转化为提升生产率的应用。</p>
         
@@ -1673,6 +1711,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">U.S. considering FINRA-style regulator for frontier AI with SEC oversight. Frontier AI companies would submit models for pre-release review testing for dangerous capabilities.</p><p class="summary t-zh" lang="zh-Hans">美国正考虑设立一个模式类似美国金融业监管局（FINRA）、由证券交易委员会（SEC）监督的前沿AI监管机构。前沿AI企业须在模型发布前提交审查，测试其是否具备危险能力。</p>
         
         
@@ -1695,6 +1734,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Kenya proposes data marketplace for anonymized government datasets to capture data value. Privacy and security concerns valid, but reflects broader trend of countries asserting national control over data as strategic asset.</p><p class="summary t-zh" lang="zh-Hans">肯尼亚提议建立数据交易市场，出售经匿名化处理的政府数据集以获取数据价值。隐私与安全方面的担忧不无道理，但这也折射出各国日益将数据视为战略资产、加强国家管控的大趋势。</p>
         
         
@@ -1716,6 +1756,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">RAND analysis of emerging energy and water technologies for operational agility in contested environments. Evaluates portable power, storage, and purification advances for reducing logistics risk.</p><p class="summary t-zh" lang="zh-Hans">兰德公司分析了在争议环境中用于提升作战敏捷性的新兴能源与水处理技术。报告评估了便携式电源、储能及净化技术的进展如何降低后勤风险。</p>
         
@@ -1747,6 +1788,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Analyzes the Trump v. Cook Supreme Court decision and its implications for Federal Reserve independence and monetary policy governance.</p><p class="summary t-zh" lang="zh-Hans">最高法院就“特朗普诉库克案”作出裁决，触及美联储独立性这一核心议题。此案将深刻影响货币政策治理机制的运作方式。</p>
         
         
@@ -1768,6 +1810,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Wealth taxes are ineffective and unnecessary; the US should instead fix existing tax system complexity and inequities rather than adding new levies.</p><p class="summary t-zh" lang="zh-Hans">财富税既无效也无必要。美国应着力解决现行税制的复杂性与不公平问题，而不是增设新税种。</p>
         
@@ -1791,6 +1834,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Global economic growth faces headwinds from higher energy prices and geopolitical disruption; corporate tax reform can support productivity and investment needed to sustain growth amid debt burdens and aging populations in advanced economies.</p><p class="summary t-zh" lang="zh-Hans">全球经济增长正面临能源价格上涨和地缘政治动荡的双重逆风。在发达经济体普遍承受债务负担、人口老龄化压力的背景下，企业税制改革有助于支撑维持增长所需的生产率提升与投资。</p>
         
         
@@ -1812,6 +1856,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Methodological framework and tools for mapping the distribution of federal spending to recipients, communities, and beneficiaries across the U.S. economy.</p><p class="summary t-zh" lang="zh-Hans">该研究提供了一套方法框架与配套工具，用于绘制联邦支出的分布情况。它追踪资金如何流向美国经济中的各类受助者、社区与受益人。</p>
         
@@ -1835,6 +1880,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Advocates for stronger Inspector General oversight of the CFPB as a structural reform mechanism to bolster accountability and constrain regulatory overreach. Positions IG scrutiny as a complement to other proposed CFPB reforms.</p><p class="summary t-zh" lang="zh-Hans">加强监察长对CFPB的监督，可作为强化问责、遏制监管越权的结构性改革举措，并成为其他CFPB改革方案的补充。</p>
         
         
@@ -1856,6 +1902,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Reports Treasury prevented $99 million in erroneous payments to deceased recipients through the Do Not Pay system, demonstrating potential for billions in annual savings. Highlights benefits of improved interagency data sharing on government efficiency.</p><p class="summary t-zh" lang="zh-Hans">美国财政部通过“禁止支付”（Do Not Pay）系统，拦截了9900万美元本应错误发放给已故受益人的资金，显示出该系统每年可节省数十亿美元的潜力。跨部门数据共享的改善被认为有助于提升政府效率。</p>
         
@@ -1879,6 +1926,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Calls for comprehensive reform of the Highway Trust Fund, proposing new revenue mechanisms and governance structures to address infrastructure funding shortfalls.</p><p class="summary t-zh" lang="zh-Hans">公路信托基金亟需全面改革，建立新的筹资机制和治理结构，以解决基础设施资金缺口问题。</p>
         
         
@@ -1900,6 +1948,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Well-being survey data documents material hardship among seniors in 2025, with significant disparities by income and health status; economic insecurity widespread even among working-age older adults.</p><p class="summary t-zh" lang="zh-Hans">幸福感调查数据显示，2025年许多老年人陷入物质困境，且因收入和健康状况不同而存在显著差异。即便是仍处于工作年龄的老年人，经济不安全感也普遍存在。</p>
         
@@ -1923,6 +1972,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">June&#39;s inflation relief came from the Iran ceasefire and reopened Strait of Hormuz, not sound policy—energy prices fell 5.7% as tanker traffic resumed, but fighting reignited and supply buffers are depleted. Without keeping the Strait open, July inflation will worsen as global supply chains absorb months of disruption in petrochemicals, fertilizers, and semiconductors.</p><p class="summary t-zh" lang="zh-Hans">六月的通胀缓解并非源于政策得当，而是伊朗停火与霍尔木兹海峡重新通航带来的“和平红利”：随着油轮通行恢复，能源价格下跌5.7%。但战事已重燃，供应缓冲已经耗尽；若海峡无法保持畅通，七月通胀将因石化、化肥和半导体供应链数月的中断而进一步恶化。</p>
         
         
@@ -1944,6 +1994,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Presents evidence that uncertainty about student loan policy extensions drove borrowers to reduce payments, demonstrating how policy unpredictability itself harms household financial behavior independent of ultimate policy outcomes.</p><p class="summary t-zh" lang="zh-Hans">数据显示，学生贷款政策延期的不确定性，促使借款人减少还款。这表明政策本身的不可预测性会损害家庭财务行为，且这种影响独立于最终政策结果之外。</p>
         
@@ -1975,6 +2026,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Oman&#39;s economic transformation under its Vision 2040 framework has positioned it for regional leadership, making Iranian schemes to impose tolls on Hormuz shipping economically irrational; instead, Oman should join Gulf partners and the US in creating alternative infrastructure.</p><p class="summary t-zh" lang="zh-Hans">阿曼在“2040愿景”框架下推进经济转型，已具备成为地区领导者的条件，这使得伊朗对霍尔木兹海峡航运征收通行费的图谋在经济上并不合理。阿曼应转而与海湾伙伴及美国合作，共同建设替代性基础设施。</p>
         
         
@@ -1996,6 +2048,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Senator Murphy calls for accountability regarding Trump administration cryptocurrency schemes and ICE operations, citing concerns about unaccountable recklessness and need for commonsense policy.</p><p class="summary t-zh" lang="zh-Hans">民主党参议员墨菲呼吁就特朗普政府的加密货币计划及美国移民及海关执法局（ICE）行动追究责任。他批评相关行动肆意妄为却无人问责，呼吁回归合乎常理的政策。</p>
         
@@ -2019,6 +2072,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Internal divisions within AfD between pragmatists and radicals may limit the party&#39;s capacity to lead European and global populist movements despite electoral success.</p><p class="summary t-zh" lang="zh-Hans">尽管选举成绩亮眼，德国选择党（AfD）内部实用派与激进派之间仍存在分歧。这可能限制该党引领欧洲乃至全球民粹主义运动的能力。</p>
         
         
@@ -2040,6 +2094,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">NATO pledges $40+ billion for counterdrone defense by 2027 but Europe lacks industrial capacity for combat-proven platforms. Turkey&#39;s drone production capacity may be key to closing capability gaps.</p><p class="summary t-zh" lang="zh-Hans">北约承诺到2027年投入逾400亿美元用于反无人机防御，但欧洲缺乏生产实战验证平台的产业能力。土耳其的无人机产能或成为填补这一能力缺口的关键。</p>
         
@@ -2063,6 +2118,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Japan expanding airport and transport infrastructure investment in Kazakhstan and Uzbekistan to strengthen geopolitical positioning and counterbalance Russian influence in Central Asia.</p><p class="summary t-zh" lang="zh-Hans">日本正扩大对哈萨克斯坦和乌兹别克斯坦机场及交通基础设施的投资。此举意在增强本国地缘政治地位，制衡俄罗斯在中亚的影响力。</p>
         
         
@@ -2084,6 +2140,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Analyzes Poland&#39;s dramatic 70% decline in births over the past seven decades, examining how demographic choices have fundamentally altered the nation&#39;s future economic and geopolitical possibilities. Frames fertility collapse as self-imposed erosion of state capacity.</p><p class="summary t-zh" lang="zh-Hans">过去七十年间，波兰出生人口锐减70%，这一人口结构性变化正从根本上重塑该国未来的经济与地缘政治可能性。生育率崩溃被视为一种自我造成的国家能力侵蚀。</p>
         
@@ -2107,6 +2164,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Argues the Trump administration can help institutionalize Venezuela&#39;s democratic transition through upcoming opposition-government negotiations scheduled for August. Emphasizes earthquake reconstruction urgency and need for broad-based political agreements to attract investment.</p><p class="summary t-zh" lang="zh-Hans">定于8月举行的委内瑞拉反对派与政府谈判，为特朗普政府推动委内瑞拉民主转型制度化提供了契机。地震灾后重建的紧迫性以及吸引投资所需的广泛政治协议，凸显了此次谈判的重要性。</p>
         
         
@@ -2128,6 +2186,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Global health organizations struggle to contain Democratic Republic of Congo Ebola outbreak, which is outpacing response efforts and setting records for speed of spread.</p><p class="summary t-zh" lang="zh-Hans">全球卫生机构正努力遏制刚果民主共和国的埃博拉疫情，但疫情蔓延速度已超过应对能力。此次疫情的传播速度创下历史纪录。</p>
         
@@ -2151,6 +2210,7 @@
           
         </div>
         
+        
         <p class="summary t-en">India&#39;s youth-led cockroach protests against education minister signal political discontent with the BJP government, though unlikely to trigger sustained mass mobilization.</p><p class="summary t-zh" lang="zh-Hans">印度青年发起“蟑螂运动”，抗议教育部长，反映出民众对印度人民党（BJP）政府的不满情绪。但此次抗议预计难以引发持续的大规模动员。</p>
         
         
@@ -2172,6 +2232,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Japan-India bilateral ties strengthened through cultural industries—anime, manga, gaming—with new prime ministerial recognition elevating soft power as strategic tool.</p><p class="summary t-zh" lang="zh-Hans">动漫、漫画和游戏等文化产业正成为深化日印双边关系的纽带。两国新任首相均认可软实力作为战略工具的价值。</p>
         
@@ -2203,6 +2264,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Houthi attacks on Red Sea shipping threaten critical trade corridors and destabilize global energy markets amid expanding Iran war, creating new geopolitical risks.</p><p class="summary t-zh" lang="zh-Hans">胡塞武装持续袭击红海航运，威胁全球关键贸易通道的安全。伴随伊朗战事升级，这波袭击正扰乱全球能源市场，带来新的地缘政治风险。</p>
         
         
@@ -2224,6 +2286,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Assesses economic impact of Houthi threats to Saudi oil exports and Red Sea shipping on global energy markets, identifying three key factors determining disruption severity to global petroleum flows.</p><p class="summary t-zh" lang="zh-Hans">胡塞武装对沙特石油出口和红海航运构成的威胁，正影响全球能源市场。石油流通中断的严重程度取决于三个关键因素。</p>
         
@@ -2247,6 +2310,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Global oil markets face heightened vulnerability to disruption due to depleted reserves and geopolitical pressures, making price spikes more likely than in past conflicts.</p><p class="summary t-zh" lang="zh-Hans">受库存下降和地缘政治压力影响，全球石油市场面临的中断风险日益上升。与以往冲突相比，此轮油价暴涨的可能性更高。</p>
         
         
@@ -2268,6 +2332,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Projects that a major El Niño would reduce global GDP by $686 billion to $3.1 trillion, presenting evidence-based economic impact estimates and calling for immediate multilateral action to support vulnerable countries.</p><p class="summary t-zh" lang="zh-Hans">预测强厄尔尼诺将令全球GDP损失6860亿至3.1万亿美元；基于实证给出经济影响区间，并呼吁立即开展多边行动支持脆弱经济体。</p>
         
@@ -2291,6 +2356,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The U.S.-Iran ceasefire collapsed after Iranian attacks on merchant shipping in the Strait of Hormuz; the Trump administration reimposed blockades and proposed a 20 percent toll on all cargo transiting the waterway, which carries one-fifth of the world&#39;s oil and gas.</p><p class="summary t-zh" lang="zh-Hans">伊朗袭击霍尔木兹海峡商船后，美伊停火协议宣告破裂。特朗普政府重新实施封锁，并提议对经过这一承载全球五分之一石油天然气运输量的水道征收20%的过境费。</p>
         
         
@@ -2312,6 +2378,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Restoring Gulf oil and gas flows through the Strait of Hormuz to pre-closure levels requires navigating complex technical, commercial, and geopolitical obstacles including trapped vessels, sea mines, infrastructure damage, and deep regional mistrust.</p><p class="summary t-zh" lang="zh-Hans">要使经霍尔木兹海峡的海湾油气流通恢复至封锁前水平，需克服一系列复杂的技术、商业和地缘政治障碍，包括受困船只、水雷、基础设施损毁以及地区间根深蒂固的互不信任。</p>
         
@@ -2335,6 +2402,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The U.S.-Iran ceasefire is collapsing amid fresh strikes; even if preserved, restoring the Strait of Hormuz to normal traffic faces formidable obstacles including proposed transit fees, sea mines, billions in infrastructure damage, and deep regional mistrust.</p><p class="summary t-zh" lang="zh-Hans">新一轮打击令美伊停火协议濒临瓦解。即便停火得以维系，霍尔木兹海峡恢复正常通行仍面临重重障碍，包括拟议的过境费、水雷、数十亿美元的基础设施损毁以及地区间根深蒂固的互不信任。</p>
         
         
@@ -2356,6 +2424,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">U.S. to help develop Saudi Arabia&#39;s nuclear program over 30 years including uranium enrichment facilities. Trump conditioned approval on Saudi signing Abraham Accords. Deal raises Israeli proliferation concerns.</p><p class="summary t-zh" lang="zh-Hans">美国将在未来30年内协助沙特阿拉伯发展核项目，包括建设铀浓缩设施。特朗普将批准该协议的前提条件设定为沙特签署《亚伯拉罕协议》。这一协议引发了以色列方面对核扩散的担忧。</p>
         
@@ -2379,6 +2448,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">U.S.-Saudi nuclear deal reflects shift to &#39;Plan C&#39; nonproliferation strategy: deep political and commercial integration with partners&#39; programs rather than restrictive safeguards alone.</p><p class="summary t-zh" lang="zh-Hans">美沙核协议反映出美国防扩散战略已转向“C计划”。该战略不再仅依赖严格的保障措施，而是与伙伴国的核项目进行深度政治与商业整合。</p>
         
         
@@ -2400,6 +2470,7 @@
           <span class="typebadge"><span class="t-en">Brief</span><span class="t-zh">简报</span></span>
           
         </div>
+        
         
         <p class="summary t-en">Assesses Japan&#39;s energy vulnerabilities exposed by the Strait of Hormuz closure, noting that ample stockpiles and LNG diversification provided near-term buffer but sustained disruption demands reassessment of long-term energy security strategy. Examines implications for energy-dependent economies.</p><p class="summary t-zh" lang="zh-Hans">霍尔木兹海峡关闭暴露了日本的能源脆弱性，充裕的储备和LNG进口多元化为其提供了短期缓冲，但若中断持续，日本需要重新评估长期能源安全战略。分析还探讨了这一冲击对其他依赖能源进口经济体的影响。</p>
         
@@ -2431,6 +2502,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Proposes financial concessions to Iran and recognition of Hormuz control as only viable exit from Trump&#39;s Iran war; alternative paths lead to strategic failure.</p><p class="summary t-zh" lang="zh-Hans">向伊朗做出财政让步、承认其对霍尔木兹海峡的控制权，是摆脱特朗普对伊战争的唯一可行出路。其余路径都将导致战略失败。</p>
         
         
@@ -2452,6 +2524,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Historical analysis of how American military dominance emerged after the Cold War and how current geopolitical challenges reshape the rules governing US power projection and great-power competition.</p><p class="summary t-zh" lang="zh-Hans">冷战结束后，美国军事主导地位逐步确立；当前的地缘政治挑战正在重塑美国力量投送与大国竞争所遵循的规则。</p>
         
@@ -2475,6 +2548,7 @@
           
         </div>
         
+        
         <p class="summary t-en">State actors conduct deniable hybrid warfare against US allies through infrastructure sabotage, industrial attacks, and drone harassment, designed to inflict strategic costs while avoiding formal military response. Effective US response requires coordination with allies and private business from the outset, since targets are often commercial infrastructure and defense contractors rather than US government assets.</p><p class="summary t-zh" lang="zh-Hans">一些国家行为体通过破坏基础设施、发动工业攻击及无人机骚扰等方式，对美国盟友实施可否认的混合战，意图造成战略损失，同时规避正式军事回应。由于打击目标多为商业基础设施与国防承包商，而非美国政府资产，美国要有效应对，须从一开始就与盟友及私营企业协调行动。</p>
         
         
@@ -2496,6 +2570,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Coups and irregular leadership changes force rapid US policy responses with incomplete information, challenging established Cold War-era playbooks as countries increasingly turn to China and Russia as alternative partners. Policymakers should prepare in advance with clear strategic objectives and emphasize interagency coordination to protect US interests in counterterrorism, regional balance, and diplomacy.</p><p class="summary t-zh" lang="zh-Hans">政变与非正常权力更迭迫使美国在信息不全的情况下迅速作出政策回应。随着相关国家日益转向中国和俄罗斯寻求替代伙伴，冷战时期形成的应对范式正受到挑战。决策者应提前制定明确的战略目标，强化跨部门协调，以维护美国在反恐、地区平衡与外交领域的利益。</p>
         
@@ -2519,6 +2594,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Most modern conflicts involve armed insurgencies, often lasting over a decade and increasingly coordinated with transnational extremist groups and regional powers—creating risks to US personnel, partner governments, and global supply chains. Effective response requires understanding US strategic interests, applying complex legal authorities, and maintaining public and local support.</p><p class="summary t-zh" lang="zh-Hans">当今大多数冲突都涉及武装叛乱活动，往往持续十年以上，且日益与跨国极端组织及地区大国相互勾连。这给美国人员、伙伴国政府和全球供应链带来风险。有效应对需要厘清美国的战略利益，运用复杂的法律授权，并维持公众与当地社会的支持。</p>
         
         
@@ -2540,6 +2616,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Under Trump&#39;s second term, even small states face direct threats—from seizures of the Panama Canal and Greenland to military intervention in Venezuela and blockades of Cuba. Smaller and mid-sized states must choose between coordinated alignment or isolation in a destabilized international order.</p><p class="summary t-zh" lang="zh-Hans">特朗普第二任期内，即便是小国也难逃直接威胁——从巴拿马运河、格陵兰岛被强行夺取，到军事干预委内瑞拉、封锁古巴，无一幸免。在日趋失序的国际秩序中，中小国家必须在协调结盟与孤立无援之间做出抉择。</p>
         
@@ -2563,6 +2640,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Analysis of public opinion&#39;s influence on foreign policy in France, India, and Nigeria. Examines disconnect between polling support (Ukraine sanctions, Palestinian statehood) and policy outcomes.</p><p class="summary t-zh" lang="zh-Hans">法国、印度与尼日利亚三国的案例显示，民意对外交政策的影响错综复杂。尽管民调显示乌克兰制裁、巴勒斯坦建国等议题获得较高支持，但政策结果却时常与之脱节。</p>
         
         
@@ -2584,6 +2662,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Post-Cold War American statecraft assumes overwhelming military and economic power automatically translates to favorable political outcomes. Force alone rarely delivers results; negotiation must become Washington&#39;s primary tool.</p><p class="summary t-zh" lang="zh-Hans">冷战后美国的治国方略一直假定，压倒性的军事与经济实力会自动转化为有利的政治结果。然而单凭武力鲜少奏效，谈判必须成为华盛顿的首要工具。</p>
         
@@ -2607,6 +2686,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Russia escalating ballistic missile attacks on Ukrainian civilian targets as ground advances stall. Patriot air defense system constraints leave Ukrainian cities vulnerable to ongoing bombardment.</p><p class="summary t-zh" lang="zh-Hans">俄罗斯地面攻势陷入停滞之际，正加大对乌克兰民用目标的弹道导弹打击力度。“爱国者”防空系统数量有限，使乌克兰城市持续暴露在轰炸威胁之下。</p>
         
         
@@ -2628,6 +2708,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Ukraine expanding strategic bombing campaign inside Russia targeting Wildberries warehouses and energy infrastructure to disrupt military logistics. Strikes destroy both sanctioned military components and civilian merchandise.</p><p class="summary t-zh" lang="zh-Hans">乌克兰正在扩大对俄罗斯境内的战略轰炸行动，打击Wildberries仓库和能源基础设施，以扰乱俄军后勤。这些打击既摧毁了受制裁的军事部件，也波及民用商品。</p>
         
@@ -2659,6 +2740,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Center for American Progress presents a strategic plan to reestablish Democratic credibility on LGBTQI+ issues and move toward greater inclusion.</p><p class="summary t-zh" lang="zh-Hans">美国进步中心提出一项战略计划，旨在重建民主党在LGBTQI+议题上的公信力。该计划致力于推动实现更大程度的包容。</p>
         
         
@@ -2680,6 +2762,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">A comprehensive plan to reverse backlash against LGBTQI+ rights, address policy challenges, and build an inclusive future.</p><p class="summary t-zh" lang="zh-Hans">该计划旨在全面扭转针对LGBTQI+权利的反弹浪潮，应对相关政策挑战。其目标是构建一个更具包容性的未来。</p>
         
@@ -2703,6 +2786,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">A Supreme Court brief argues for protecting Second Amendment rights to carry arms across state lines, citing the Court&#39;s prior affirmation that the Second Amendment protects public self-defense.</p><p class="summary t-zh" lang="zh-Hans">一份提交最高法院的法庭之友意见书主张，应保护公民持械跨州通行的宪法第二修正案权利。该意见书援引最高法院此前的判例，即第二修正案保护公众在公共场所自卫的权利。</p>
         
         
@@ -2724,6 +2808,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Market reforms can promote economic growth, but their benefits take time to materialize as capital and labor reallocate to higher-productivity uses.</p><p class="summary t-zh" lang="zh-Hans">市场化改革能够促进经济增长，但其成效需要时间才能显现。这是因为资本与劳动力需要逐步重新配置到生产率更高的用途上。</p>
         
@@ -2747,6 +2832,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Congress should demand constitutional compliance from the executive branch in managing foreign affairs and international deals, enforcing proper oversight rather than deferring to presidential prerogative.</p><p class="summary t-zh" lang="zh-Hans">国会应要求行政部门在处理外交事务与国际交易时遵守宪法规定。国会须切实履行监督职责，而不是一味顺从总统的自由裁量权。</p>
         
         
@@ -2768,6 +2854,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Legislation like the SAVE America Act may not prevent noncitizen voter registration errors; simple legislative solutions often prove ineffective against complex administrative challenges.</p><p class="summary t-zh" lang="zh-Hans">类似SAVE America法案这样的立法未必能够阻止非公民选民登记错误的发生。面对复杂的行政治理难题，简单化的立法方案往往收效有限。</p>
         
@@ -2791,6 +2878,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">CFR introduces new Crisis Response Playbooks providing U.S. policymakers protocols for managing insurgencies, coups, gray zone attacks, and supply chain disruptions.</p><p class="summary t-zh" lang="zh-Hans">美国外交关系委员会（CFR）推出新一期“危机应对手册”系列。该系列为美国决策者提供应对叛乱、政变、灰色地带攻击及供应链中断等危机的操作指南。</p>
         
         
@@ -2812,6 +2900,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Nolan&#39;s film adaptation uses classical mythology to critique reactionary politics and warn of cultural collapse from eroding civic norms and hostility to outsiders.</p><p class="summary t-zh" lang="zh-Hans">诺兰执导的这部改编电影借古典神话批判反动政治。影片警示公民规范的侵蚀与对外来者的敌意，可能导致文明走向崩溃。</p>
         
@@ -2835,6 +2924,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Critiques proposed social media age verification laws as ineffective at child protection while threatening anonymous speech. Argues solutions require parental and community engagement, not regulatory mandates.</p><p class="summary t-zh" lang="zh-Hans">拟议的社交媒体年龄验证法案在保护儿童方面收效甚微，却可能威胁网络匿名言论。真正的解决方案有赖于家长与社区的参与，而非监管强制。</p>
         
         
@@ -2856,6 +2946,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Argues full legalization, rather than decriminalization, is the evidence-based policy path forward, based on research demonstrating superior outcomes.</p><p class="summary t-zh" lang="zh-Hans">现有证据显示，相较于除罪化，全面合法化能带来更优的政策效果。这使全面合法化成为更具循证基础的政策路径。</p>
         
@@ -2882,11 +2973,6 @@
       <details data-sec="tail" id="tail">
         <summary><h2 class="section-h"><span class="t-en">also published</span><span class="t-zh">更多发布</span> (<span id="tailn">274</span>)</h2></summary>
         <ul class="tail">
-          
-          <li data-source="asiasociety" data-tags="china,security,geopolitics">
-            <a href="https://asiasociety.org/policy-institute/factors-matter-formula-understanding-chinas-use-force-calculus-over-taiwan" target="_blank" rel="noopener"><span class="t-en">The Factors That Matter: A Formula for Understanding China’s Use of Force Calculus Over Taiwan</span><span class="t-zh" lang="zh-Hans">关键变量：解读中国对台动武考量的公式</span></a>
-            <span class="meta-inline">Asia Society Policy Institute / 2026-07-23 <span class="newmark">new</span></span>
-          </li>
           
           <li data-source="piie" data-tags="trade,us-politics">
             <a href="https://www.piie.com/blogs/realtime-economics/2026/trumps-new-tariffs-over-forced-labor-are-unlikely-survive-court" target="_blank" rel="noopener"><span class="t-en">Trump&#39;s new tariffs over forced labor are unlikely to survive a court challenge</span><span class="t-zh" lang="zh-Hans">特朗普以“强迫劳动”为由加征的新关税恐难经受司法审查</span></a>
@@ -3985,6 +4071,11 @@
           
           <li data-source="csis" data-tags="china,industrial-policy,technology">
             <a href="https://www.csis.org/analysis/keeping-aluminum-allied-hands-stakes-alcoas-south-africa-bet" target="_blank" rel="noopener"><span class="t-en">Keeping Aluminum in Allied Hands: The Stakes of Alcoa’s South Africa Bet</span><span class="t-zh" lang="zh-Hans">让铝留在盟友手中：美铝押注南非的利害关系</span></a>
+            <span class="meta-inline">CSIS / 2026-07-08</span>
+          </li>
+          
+          <li data-source="csis" data-tags="trade">
+            <a href="https://www.csis.org/analysis/next-phase-usmca" target="_blank" rel="noopener"><span class="t-en">The Next Phase of USMCA</span><span class="t-zh" lang="zh-Hans">美墨加协定的下一阶段</span></a>
             <span class="meta-inline">CSIS / 2026-07-08</span>
           </li>
           

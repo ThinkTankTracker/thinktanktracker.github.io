@@ -312,6 +312,9 @@
                      padding: 1px 6px; color: var(--muted);
                      letter-spacing: .04em; }
   .summary { font-size: 13.5px; color: var(--soft); max-width: 620px; }
+  /* why this one leads the issue: the ranker's one line, above the summary */
+  .why { font-size: 14px; font-weight: 500; color: var(--star); max-width: 620px;
+         margin: 0 0 6px; }
   .summary.pending { color: var(--muted); font-style: italic; }
   .tags { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
   .tag { font: 10.5px var(--mono); color: var(--muted); border: 1px solid var(--line);
@@ -554,18 +557,18 @@
         
         <a class="jump-row" href="#sec-top" data-jump="top">
           <span class="name"><span class="star">★</span> <span class="t-en">Top Reads</span><span class="t-zh">精选</span></span>
-          <span class="n">8</span></a>
+          <span class="n">1</span></a>
         
         
         <a class="jump-row" href="#sec-1" data-jump="1"
            title="China Economy &amp; Politics" data-title-zh="中国经济与政治">
           <span class="name"><span class="t-en">China</span><span class="t-zh">中国</span></span>
-          <span class="n">55</span></a>
+          <span class="n">60</span></a>
         
         <a class="jump-row" href="#sec-2" data-jump="2"
            title="Trade, Tariffs &amp; Industrial Policy" data-title-zh="贸易、关税与产业政策">
           <span class="name"><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
-          <span class="n">23</span></a>
+          <span class="n">24</span></a>
         
         <a class="jump-row" href="#sec-3" data-jump="3"
            title="Tech &amp; Digital Policy" data-title-zh="科技与数字政策">
@@ -575,7 +578,7 @@
         <a class="jump-row" href="#sec-4" data-jump="4"
            title="US Macro &amp; Fiscal Policy" data-title-zh="美国宏观与财政">
           <span class="name"><span class="t-en">US Macro</span><span class="t-zh">美国宏观</span></span>
-          <span class="n">16</span></a>
+          <span class="n">17</span></a>
         
         <a class="jump-row" href="#sec-5" data-jump="5"
            title="Global Macro &amp; Europe" data-title-zh="全球宏观与欧洲">
@@ -884,6 +887,36 @@
         <h2 class="section-h"><span class="accent">★</span> <span class="t-en">top reads</span><span class="t-zh">精选必读</span></h2>
         
       <article class="item hi"
+               data-source="cato" data-tags="fiscal">
+        
+        <h3><a href="https://www.cato.org/public-comments/public-comment-re-social-security-reality" target="_blank" rel="noopener"><span class="t-en">Public Comment re: Social Security: The Reality</span><span class="t-zh" lang="zh-Hans">美国社会保障现状：提交国会的书面证词</span></a></h3>
+        <div class="title-orig t-zh">Public Comment re: Social Security: The Reality</div>
+        
+        <div class="meta">
+          <span class="src">Cato Institute</span>
+          <span class="sep">/</span><span>2026-11-18</span>
+          <span class="sep">/</span><span>Romina Boccia</span>
+          <span class="sep">/</span><span><span class="t-en">US Macro</span><span class="t-zh">美国宏观</span></span>
+          <span class="typebadge"><span class="t-en">Testimony</span><span class="t-zh">证词</span></span>
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
+        </div>
+        
+        
+        <p class="summary t-en">Social Security’s cash shortfalls and associated interest costs are projected to add about $300 billion to US debt held by the public in 2026 alone. When the Old-Age and Survivors Insurance Trust Fund is projected to exhaust its reserves in late 2032, incoming revenue would cover only 78 percent of scheduled benefits. Congress should act before then by slowing automatic benefit growth, gradually raising eligibility ages as life expectancy rises, and protecting beneficiaries with limited means.</p><p class="summary t-zh" lang="zh-Hans">预计仅在2026年，社会保障的现金缺口和由此产生的利息就将使美国公众持有的联邦债务增加约3000亿美元。预计老年与遗属保险信托基金将在2032年末耗尽储备，届时当期收入只能支付原定给付额的78%。国会应在此之前放缓给付水平的自动增长，随预期寿命延长逐步提高领取年龄，并保障经济困难的受益人。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span></div>
+        
+      </article>
+      
+      </section>
+      
+
+      
+      <section data-sec="1" id="sec-1">
+        <h2 class="section-h"><span class="t-en">China Economy &amp; Politics</span><span class="t-zh">中国经济与政治</span> <span class="cnt">60</span></h2>
+        
+      <article class="item hi"
                data-source="foreignpolicy" data-tags="china,trade,geopolitics,emerging-markets">
         
         <h3><a href="https://foreignpolicy.com/2026/11/27/latin-america-trump-china-right-wing-economics-orange-wave" target="_blank" rel="noopener"><span class="t-en">Latin America’s ‘Orange Wave’ Is Not Spurning China</span><span class="t-zh" lang="zh-Hans">拉美右翼为何仍离不开中国</span></a></h3>
@@ -893,10 +926,11 @@
           <span class="src">Foreign Policy</span>
           <span class="sep">/</span><span>2026-11-27</span>
           <span class="sep">/</span><span>Catherine Osborn</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          
           
           
         </div>
+        
         
         <p class="summary t-en">Mexico’s tariffs on Chinese imports and setbacks for Chinese-backed projects in Argentina and Panama illustrate how Washington’s allies are pushing back in selected areas. The broader economic costs of cutting ties with Beijing still make a regional break with China unlikely.</p><p class="summary t-zh" lang="zh-Hans">墨西哥对中国进口商品加征关税，加上中国参与的项目在阿根廷和巴拿马受挫，显示出华盛顿的盟友正在部分领域限制中国的影响力。但切断对华关系的整体经济成本仍然很高，拉美不太可能全面疏远中国。</p>
         
@@ -915,81 +949,16 @@
           <span class="src">Conference Board China Center</span>
           <span class="sep">/</span><span>2026-11-27</span>
           
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          
           
           
         </div>
+        
         
         <p class="summary t-en">The November edition of China Economy Watch analyzes China’s October 2026 official economic data. It covers current and forward-looking indicators to inform near-term business planning.</p><p class="summary t-zh" lang="zh-Hans">11月刊《中国经济观察》分析中国2026年10月发布的官方经济数据。报告涵盖反映当前经济状况和未来走势的指标，为企业近期经营规划提供参考。</p>
         
         
         <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="cato" data-tags="fiscal,us-politics">
-        
-        <h3><a href="https://www.cato.org/commentary/ron-johnsons-social-security-fix-would-make-bad-problem-worse" target="_blank" rel="noopener"><span class="t-en">Ron Johnson’s Social Security ‘Fix’ Would Make a Bad Problem Worse</span><span class="t-zh" lang="zh-Hans">罗恩·约翰逊的社保改革方案将加剧资金缺口问题</span></a></h3>
-        <div class="title-orig t-zh">Ron Johnson’s Social Security ‘Fix’ Would Make a Bad Problem Worse</div>
-        
-        <div class="meta">
-          <span class="src">Cato Institute</span>
-          <span class="sep">/</span><span>2026-11-27</span>
-          <span class="sep">/</span><span>Romina Boccia</span>
-          <span class="sep">/</span><span><span class="t-en">US Macro</span><span class="t-zh">美国宏观</span></span>
-          
-          
-        </div>
-        
-        <p class="summary t-en">Senator Ron Johnson’s Social Security bill would shift the cost of closing the program’s funding gap to younger Americans, including the interest accrued in the meantime. Spreading the cost of reform across generations would avoid concentrating the burden on younger households.</p><p class="summary t-zh" lang="zh-Hans">参议员罗恩·约翰逊的社保法案将把填补资金缺口的成本转嫁给年轻一代，连同期间累积的利息一并由他们承担。让各代人共同分担改革成本，可以避免负担集中落在年轻家庭身上。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="cfr" data-tags="sanctions,trade,geopolitics">
-        
-        <h3><a href="https://www.cfr.org/articles/a-guide-to-major-u-s-sanctions-imposed-during-trumps-second-term" target="_blank" rel="noopener"><span class="t-en">A Guide to Trump’s Second-Term Sanctions</span><span class="t-zh" lang="zh-Hans">特朗普第二任期的制裁政策一览</span></a></h3>
-        <div class="title-orig t-zh">A Guide to Trump’s Second-Term Sanctions</div>
-        
-        <div class="meta">
-          <span class="src">CFR</span>
-          <span class="sep">/</span><span>2026-11-27</span>
-          <span class="sep">/</span><span>Sky Cambron, Emilyn Larson</span>
-          <span class="sep">/</span><span><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
-          
-          
-        </div>
-        
-        <p class="summary t-en">In his second term, Trump has expanded sanctions on Cuba, Iran, Russia, and nonstate actors while also lifting or waiving some restrictions. Russia illustrates that flexibility: after securing new authority to penalize Russia and buyers of its oil and gas, Trump waived the new tariffs and sanctions within weeks.</p><p class="summary t-zh" lang="zh-Hans">特朗普在第二任期内扩大了对古巴、伊朗、俄罗斯及非国家行为体的制裁，同时也取消或豁免了部分限制。以俄罗斯为例，特朗普获得惩罚俄罗斯及其油气买家的新权限后，短短数周便豁免了相关新关税和制裁。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="sanctions" role="button" tabindex="0">#sanctions</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="bruegel" data-tags="europe,fiscal,finance,labor">
-        
-        <h3><a href="https://www.bruegel.org/working-paper/accelerating-europes-transition-funded-pension-systems" target="_blank" rel="noopener"><span class="t-en">Accelerating Europe’s transition to funded pension systems</span><span class="t-zh" lang="zh-Hans">加快欧洲向积累制养老金转型</span></a></h3>
-        <div class="title-orig t-zh">Accelerating Europe’s transition to funded pension systems</div>
-        
-        <div class="meta">
-          <span class="src">Bruegel</span>
-          <span class="sep">/</span><span>2026-11-26</span>
-          <span class="sep">/</span><span>Zsolt Darvas, Jacob Funk Kirkegaard, Alexandre Mendonça +1</span>
-          <span class="sep">/</span><span><span class="t-en">US Macro</span><span class="t-zh">美国宏观</span></span>
-          <span class="typebadge"><span class="t-en">Working paper</span><span class="t-zh">工作论文</span></span>
-          
-        </div>
-        
-        <p class="summary t-en">Ageing and shrinking workforces are putting pressure on European pay-as-you-go pensions, while incremental reforms can take decades to build funded accounts at scale. Drawing on Denmark, the Netherlands and Sweden, the proposal calls for governments with sufficient fiscal capacity to borrow 25 percent of GDP and deposit the proceeds into individual retirement accounts for working-age citizens.</p><p class="summary t-zh" lang="zh-Hans">人口老龄化和劳动力萎缩给欧洲现收现付制养老金带来压力，渐进式改革可能需要数十年才能建立有一定规模的积累制账户。研究借鉴丹麦、荷兰和瑞典的经验，建议有足够财政空间的政府发行相当于GDP 25%的债务，将所得资金存入劳动年龄公民的个人退休账户。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="europe" role="button" tabindex="0">#europe</span><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span><span class="tag" data-tag="finance" role="button" tabindex="0">#finance</span><span class="tag" data-tag="labor" role="button" tabindex="0">#labor</span></div>
         
       </article>
       
@@ -1003,10 +972,11 @@
           <span class="src">Atlantic Council</span>
           <span class="sep">/</span><span>2026-11-26</span>
           <span class="sep">/</span><span>Frederick Kempe</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          
           
           
         </div>
+        
         
         <p class="summary t-en">Donald Trump’s intervention involving Nvidia chief Jensen Huang and new tariffs targeting alleged excess capacity in 14 trading partners suggest that losing congressional majorities could increase his reliance on executive power. The new measures include China, the EU, Japan and India and appear designed to prove more durable than many of the tariffs previously struck down by the Supreme Court.</p><p class="summary t-zh" lang="zh-Hans">特朗普介入英伟达首席执行官黄仁勋一事，并以产能过剩为由对14个贸易伙伴加征关税，显示他在失去国会多数席位后可能更倚重行政权力。新关税涉及中国、欧盟、日本和印度，其设计似乎着眼于维持更长时间，此前最高法院已推翻多项关税措施。</p>
         
@@ -1025,10 +995,11 @@
           <span class="src">Foreign Policy</span>
           <span class="sep">/</span><span>2026-11-26</span>
           <span class="sep">/</span><span>Agathe Demarais</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          
           
           
         </div>
+        
         
         <p class="summary t-en">Despite promises of diversification and de-risking, the EU has grown more reliant on the United States in finance, technology and trade. EU firms used the euro for only 46 percent of their transactions outside the bloc in 2024, down 2 percentage points from 2016, illustrating the limits of efforts to strengthen Europe’s financial autonomy.</p><p class="summary t-zh" lang="zh-Hans">尽管欧盟承诺推进多元化和去风险，其金融、技术和贸易对美国的依赖仍在加深。2024年，欧盟企业在欧盟以外的交易中仅有46%使用欧元，较2016年下降2个百分点，反映出欧洲增强金融自主性的努力成效有限。</p>
         
@@ -1047,10 +1018,11 @@
           <span class="src">Lowy Institute</span>
           <span class="sep">/</span><span>2026-11-26</span>
           <span class="sep">/</span><span>Grace Wermenbol</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          
           
           
         </div>
+        
         
         <p class="summary t-en">Beijing stockpiled oil and projected neutrality ahead of the Iran war, helping insulate it from the fighting and its economic fallout. The U.S.–Russia–China declaration issued after the Shenzhen summit omitted the war, offering little sign that Beijing would take on a formal mediating role.</p><p class="summary t-zh" lang="zh-Hans">北京在伊朗战争前增加石油储备并表明中立立场，缓冲了战事及其经济后果带来的冲击。美俄中领导人在深圳会晤后发表的宣言未提及伊朗战争，北京会出任正式调停方的迹象有限。</p>
         
@@ -1059,13 +1031,6 @@
         
       </article>
       
-      </section>
-      
-
-      
-      <section data-sec="1" id="sec-1">
-        <h2 class="section-h"><span class="t-en">China Economy &amp; Politics</span><span class="t-zh">中国经济与政治</span> <span class="cnt">55</span></h2>
-        
       <article class="item hi"
                data-source="carnegie" data-tags="china,finance,monetary">
         
@@ -1080,6 +1045,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">China&#39;s debt problem is not chiefly the risk of a financial crisis but the economic losses from investment that generates less value than the resources it consumes. Beijing can prevent defaults through monetary and financial repression, and its ability to create currency does not make the debt costless, because the losses must still be absorbed by someone.</p><p class="summary t-zh" lang="zh-Hans">中国债务问题的核心不在于金融危机风险，而在于投资创造的价值低于其消耗的资源所造成的经济损失。北京可以通过货币和金融抑制避免违约，但能够发行货币并不意味着债务没有代价，这些损失终究要有人承担。</p>
         
@@ -1103,6 +1069,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The administration&#39;s new tariffs on more than a dozen partners, including China, Japan, India and the EU, target excess manufacturing capacity and largely replace the IEEPA tariffs struck down by the Supreme Court, up to levels already agreed with many partners. They look like a durable tariff web with many carve-outs and take effect in January after public input, but hit China harder, with imports potentially facing a 40 percent tariff.</p><p class="summary t-zh" lang="zh-Hans">新关税针对包括中国、日本、印度和欧盟在内的十几个贸易伙伴，以制造业产能过剩为由，基本上在已与多个伙伴商定的水平上取代被最高法院推翻的IEEPA关税。新措施更像一张带有大量豁免的、可延续到本届政府之后的关税网，将在公开征求意见后于明年1月生效，但对中国打击更重，进口商品可能面临40%的关税。</p>
         
         
@@ -1124,6 +1091,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Nine months into the Strait of Hormuz shock, China is largely absent from emerging Asian energy-security cooperation, while Japan is stepping up. Beijing has prioritized domestic needs, banning nearly all petroleum product export licenses weeks after the attack on Iran and restricting exports again in October, which hit importers such as Australia (jet fuel). Opaque stockpiling and quota changes further complicate neighbors&#39; planning.</p><p class="summary t-zh" lang="zh-Hans">霍尔木兹海峡冲击持续九个月后，中国基本缺席亚洲新兴的区域能源安全合作，日本则在加大投入。北京优先保障国内需求，在对伊朗袭击后不久禁止几乎所有成品油出口许可，10月再度限制出口，波及澳大利亚等进口国（如航空煤油）。库存与配额缺乏透明度，也让邻国难以规划。</p>
         
@@ -1147,6 +1115,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The Trump administration proposed a new batch of Section 301 tariffs on more than a dozen trading partners, including China, Japan, South Korea, and the European Union, framed around excess capacity. The newsletter also covers the Ukraine-Libya drone dispute and the end of the Abrego Garcia deportation case.</p><p class="summary t-zh" lang="zh-Hans">特朗普政府提议对包括中国、日本、韩国和欧盟在内的十多个贸易伙伴加征新一轮301条款关税，理由围绕产能过剩。这份简报同时涉及乌克兰与利比亚的无人机袭击争端，以及阿夫雷戈·加西亚驱逐案的终结。</p>
         
         
@@ -1169,6 +1138,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The bipartisan outrage over Trump&#39;s role in Jensen Huang&#39;s reinstatement has produced demands for stricter export controls on Nvidia chips to China, but the real question is whether US China policy has achieved its aims. Export controls are not working, and US-China cooperation remains the better path.</p><p class="summary t-zh" lang="zh-Hans">特朗普介入黄仁勋复职引发两党愤怒，并带来收紧对华英伟达芯片出口管制的呼声，但真正的问题是美国对华政策是否实现了目标。出口管制并未奏效，美中合作仍是更好的选择。</p>
         
         
@@ -1176,124 +1146,37 @@
         
       </article>
       
-      <article class="item hi"
-               data-source="merics" data-tags="china,industrial-policy,technology">
         
-        <h3><a href="https://merics.org/en/merics-briefs/new-energy-vehicles-pharmaceutical-industry-smes" target="_blank" rel="noopener"><span class="t-en">New energy vehicles + pharmaceutical industry + SMEs</span><span class="t-zh" lang="zh-Hans">新能源汽车、医药产业与中小企业：中国重点行业五年规划解读</span></a></h3>
-        <div class="title-orig t-zh">New energy vehicles + pharmaceutical industry + SMEs</div>
-        
-        <div class="meta">
-          <span class="src">MERICS</span>
-          <span class="sep">/</span><span>2026-11-25</span>
-          <span class="sep">/</span><span>Andreas Mischer, Sophia Pradels, Esther Goreichy</span>
-          
-          <span class="typebadge"><span class="t-en">Brief</span><span class="t-zh">简报</span></span>
-          
-        </div>
-        
-        <p class="summary t-en">A special issue on China&#39;s sectoral five-year plans covers five industries. The intelligent connected NEV plan targets 70 percent NEV share of new passenger vehicle sales and 40 percent of commercial vehicle sales by 2030, with large-scale highly autonomous driving; other plans push pharmaceutical innovation, support for SMEs as little giants to protect jobs, cutting upstream dependence in value chains, and next-generation batteries.</p><p class="summary t-zh" lang="zh-Hans">本期特刊梳理中国五个重点行业的五年规划。智能网联新能源汽车规划提出，到2030年新能源汽车占乘用车新车销量70%、商用车新车销量40%，并实现高度自动驾驶的规模化应用；其他规划涉及推动医药创新、扶持“小巨人”中小企业以稳就业、降低产业链上游依赖，以及抢占下一代电池技术。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="industrial-policy" role="button" tabindex="0">#industrial-policy</span><span class="tag" data-tag="technology" role="button" tabindex="0">#technology</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="foreignaffairs" data-tags="china,technology,security,trade">
-        
-        <h3><a href="https://www.foreignaffairs.com/china/real-nvidia-scandal-kilcrease-chilukuri" target="_blank" rel="noopener"><span class="t-en">The Real Nvidia Scandal</span><span class="t-zh" lang="zh-Hans">英伟达丑闻的真相：中国如何钻了国家安全的大漏洞</span></a></h3>
-        <div class="title-orig t-zh">The Real Nvidia Scandal</div>
-        
-        <div class="meta">
-          <span class="src">Foreign Affairs</span>
-          <span class="sep">/</span><span>2026-11-24</span>
-          <span class="sep">/</span><span>Emily Kilcrease, Vivek Chilukuri</span>
-          
-          
-          
-        </div>
-        
-        <p class="summary t-en">Nvidia&#39;s board reinstated Jensen Huang as CEO after a scandal over Chinese access to advanced chips, and the authors argue China exploited a major loophole in US export controls, notably remote access to chips. They urge Congress to close it by legislating rather than leaving chip policy to executive deals.</p><p class="summary t-zh" lang="zh-Hans">英伟达董事会在一场涉及中国获取先进芯片的丑闻后恢复黄仁勋的CEO职务。作者认为，中国利用了美国出口管制中的重大漏洞，尤其是对芯片的远程访问，并呼吁国会通过立法堵上这一漏洞，而不是把芯片政策交给行政部门的交易安排。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="technology" role="button" tabindex="0">#technology</span><span class="tag" data-tag="security" role="button" tabindex="0">#security</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="carnegie" data-tags="china,technology,development">
-        
-        <h3><a href="https://carnegieendowment.org/research/2026/11/china-and-the-united-states-are-running-different-ai-races-in-africa" target="_blank" rel="noopener"><span class="t-en">China and the United States Are Running Different AI Races in Africa</span><span class="t-zh" lang="zh-Hans">中美在非洲展开两种不同的AI竞争</span></a></h3>
-        <div class="title-orig t-zh">China and the United States Are Running Different AI Races in Africa</div>
-        
-        <div class="meta">
-          <span class="src">Carnegie Endowment</span>
-          <span class="sep">/</span><span>2026-11-24</span>
-          <span class="sep">/</span><span>Munga, Jane</span>
-          
-          
-          
-        </div>
-        
-        <p class="summary t-en">Washington measures AI leadership by how far it can push model capabilities, while Chinese developers have gained a foothold in the race for global adoption through open-weight models. For African developers, the ability to access, afford, and adapt a model can matter more than its place in frontier rankings.</p><p class="summary t-zh" lang="zh-Hans">华盛顿以模型能力衡量AI领先地位，中国开发者则凭借开放权重模型在全球推广竞争中占据一席之地。对非洲开发者而言，模型能否获取、用得起、改得动，可能比它在前沿模型榜单上的排名更重要。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="technology" role="button" tabindex="0">#technology</span><span class="tag" data-tag="development" role="button" tabindex="0">#development</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="atlanticcouncil" data-tags="china,technology,trade">
-        
-        <h3><a href="https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning" target="_blank" rel="noopener"><span class="t-en">Huang is back at Nvidia. But the fight over who controls chip exports is just beginning.</span><span class="t-zh" lang="zh-Hans">黄仁勋重掌英伟达，芯片出口管制主导权之争才刚开始</span></a></h3>
-        <div class="title-orig t-zh">Huang is back at Nvidia. But the fight over who controls chip exports is just beginning.</div>
-        
-        <div class="meta">
-          <span class="src">Atlantic Council</span>
-          <span class="sep">/</span><span>2026-11-24</span>
-          <span class="sep">/</span><span>Lize de Kruijf</span>
-          
-          
-          
-        </div>
-        
-        <p class="summary t-en">Jensen Huang’s reinstatement at Nvidia has left unresolved allegations that advanced chips were diverted to China. The episode has strengthened bipartisan calls in Congress for new restrictions and demands within the Trump administration for tougher enforcement, leaving open which branch will drive the next round of export controls.</p><p class="summary t-zh" lang="zh-Hans">黄仁勋重新执掌英伟达，但关于先进芯片涉嫌被转运至中国的疑问仍未解决。事件促使美国国会两党要求出台新限制，特朗普政府内部也有人主张加强执法，下一轮出口管制将由哪一方主导仍有待观察。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="technology" role="button" tabindex="0">#technology</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="atlanticcouncil" data-tags="china,sanctions,trade,security">
-        
-        <h3><a href="https://www.atlanticcouncil.org/dispatches/what-congress-can-do-about-chinas-support-for-russias-war" target="_blank" rel="noopener"><span class="t-en">What Congress can do about China’s support for Russia’s war</span><span class="t-zh" lang="zh-Hans">美国国会如何应对中国企业支持俄罗斯战争</span></a></h3>
-        <div class="title-orig t-zh">What Congress can do about China’s support for Russia’s war</div>
-        
-        <div class="meta">
-          <span class="src">Atlantic Council</span>
-          <span class="sep">/</span><span>2026-11-24</span>
-          <span class="sep">/</span><span>Allen Maggard</span>
-          
-          
-          
-        </div>
-        
-        <p class="summary t-en">A sanctioned Russian machine tool maker’s plan to build a plant in China illustrates how overseas production can sustain Russia’s defense industry. Congress should scrutinize the Chinese firms involved and use its oversight of sanctions and export controls to address cross-border production of dual-use goods.</p><p class="summary t-zh" lang="zh-Hans">一家受到制裁的俄罗斯机床企业计划在中国建厂，显示境外生产如何支撑俄罗斯国防工业。美国国会应审查参与其中的中国企业，并运用对制裁和出口管制的监督权，应对军民两用产品跨境生产带来的问题。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="sanctions" role="button" tabindex="0">#sanctions</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="security" role="button" tabindex="0">#security</span></div>
-        
-      </article>
-      
-        
-        <a class="tailmore" href="#tail"><span class="t-en">+ 45 more in also published</span><span class="t-zh">+ 45 条见「更多发布」</span></a>
+        <a class="tailmore" href="#tail"><span class="t-en">+ 50 more in also published</span><span class="t-zh">+ 50 条见「更多发布」</span></a>
         
       </section>
       
       <section data-sec="2" id="sec-2">
-        <h2 class="section-h"><span class="t-en">Trade, Tariffs &amp; Industrial Policy</span><span class="t-zh">贸易、关税与产业政策</span> <span class="cnt">23</span></h2>
+        <h2 class="section-h"><span class="t-en">Trade, Tariffs &amp; Industrial Policy</span><span class="t-zh">贸易、关税与产业政策</span> <span class="cnt">24</span></h2>
         
+      <article class="item hi"
+               data-source="cfr" data-tags="sanctions,trade,geopolitics">
+        
+        <h3><a href="https://www.cfr.org/articles/a-guide-to-major-u-s-sanctions-imposed-during-trumps-second-term" target="_blank" rel="noopener"><span class="t-en">A Guide to Trump’s Second-Term Sanctions</span><span class="t-zh" lang="zh-Hans">特朗普第二任期的制裁政策一览</span></a></h3>
+        <div class="title-orig t-zh">A Guide to Trump’s Second-Term Sanctions</div>
+        
+        <div class="meta">
+          <span class="src">CFR</span>
+          <span class="sep">/</span><span>2026-11-27</span>
+          <span class="sep">/</span><span>Sky Cambron, Emilyn Larson</span>
+          
+          
+          
+        </div>
+        
+        
+        <p class="summary t-en">In his second term, Trump has expanded sanctions on Cuba, Iran, Russia, and nonstate actors while also lifting or waiving some restrictions. Russia illustrates that flexibility: after securing new authority to penalize Russia and buyers of its oil and gas, Trump waived the new tariffs and sanctions within weeks.</p><p class="summary t-zh" lang="zh-Hans">特朗普在第二任期内扩大了对古巴、伊朗、俄罗斯及非国家行为体的制裁，同时也取消或豁免了部分限制。以俄罗斯为例，特朗普获得惩罚俄罗斯及其油气买家的新权限后，短短数周便豁免了相关新关税和制裁。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="sanctions" role="button" tabindex="0">#sanctions</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
+        
+      </article>
+      
       <article class="item hi"
                data-source="csis" data-tags="energy-climate,sanctions,geopolitics,finance">
         
@@ -1308,6 +1191,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">A consortium that includes the U.S. government secured exclusive rights to buy roughly $20 billion in Lukoil’s overseas assets, subject to Treasury approval. The deal could restart stalled energy projects, but the government is both a bidder and the regulator, and Lukoil’s eventual access to its compensation raises questions about the sanctions.</p><p class="summary t-zh" lang="zh-Hans">一个有美国政府参与的财团取得了卢克石油约200亿美元海外资产的独家收购权，交易仍须美国财政部批准。收购可能让停滞的能源项目恢复运转，但美国政府既参与竞购又负责审批，而卢克石油最终能否取得补偿也引发了对制裁效果的质疑。</p>
         
@@ -1331,6 +1215,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The second EU–UK summit completed negotiations on easing border checks for agricultural and food trade and linking emissions trading systems, and it reached an agreement on youth mobility. The 2027 agenda includes implementing those deals and negotiating on electricity trade, university tuition, and the UK’s eligibility under Made in EU requirements.</p><p class="summary t-zh" lang="zh-Hans">第二次欧英峰会完成了简化农产品和食品贸易边境检查、衔接碳排放交易体系的谈判，并就青年流动计划达成协议。2027年的议程包括落实这些协议，并就电力贸易、大学学费和英国能否纳入欧盟制造要求继续谈判。</p>
         
         
@@ -1352,6 +1237,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Crude shipments through the Strait of Hormuz returned to prewar levels in September, but diesel, jet fuel, and gasoline remained expensive. Refinery damage, constraints on product shipments, and higher freight and insurance costs limited the benefit of crude reserves releases, strengthening the case for local supply, diesel efficiency, and biofuels.</p><p class="summary t-zh" lang="zh-Hans">9月经霍尔木兹海峡运输的原油恢复到战前水平，柴油、航空燃油和汽油价格却仍然高企。炼油设施受损、成品油运输受限以及运费和保险费上涨，削弱了释放原油储备的效果，也凸显扩大本地供应、提高柴油使用效率和发展生物燃料的必要性。</p>
         
@@ -1375,6 +1261,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Each $1 increase in a country&#39;s fiscal balance raises its trade balance by about $0.30, and each $1 of official foreign asset purchases raises it by about $0.50, together $0.80 or more. Oil exporters run persistent surpluses only when governments save oil revenues abroad through sovereign wealth funds, as in Kuwait, Norway, and Saudi Arabia, not automatically.</p><p class="summary t-zh" lang="zh-Hans">一国财政余额每增加1美元，贸易余额约增加0.3美元；官方每购入1美元外国资产，贸易余额约增加0.5美元，两者叠加可达0.8美元以上。产油国只有在政府通过主权财富基金把石油收入投向海外时才会出现持续顺差，科威特、挪威和沙特即是如此，顺差并非自动产生。</p>
         
         
@@ -1396,6 +1283,7 @@
           <span class="typebadge"><span class="t-en">Brief</span><span class="t-zh">简报</span></span>
           
         </div>
+        
         
         <p class="summary t-en">Evidence on market concentration offers little basis for changing antitrust standards on national security grounds. A proposed two-test framework would require strong evidence before security concerns affect structural remedies in critical technology markets, where targeted policy tools may be better suited to the problem.</p><p class="summary t-zh" lang="zh-Hans">有关市场集中度的证据不足以支持以国家安全为由改变反垄断标准。这份简报提出两项检验，要求以充分证据为依据，才可在关键技术市场的结构性补救措施中纳入国家安全考量；有针对性的政策工具往往更适合处理这类问题。</p>
         
@@ -1419,6 +1307,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Disruption to energy supply chains from the Strait of Hormuz closure pushed up fuel and fertilizer costs, constraining agriculture in Southeast Asia while governments also contended with US tariffs. Indonesia recorded the region’s steepest drop in diplomatic influence, down 5.5 points as experts grew more pessimistic about its foreign policy.</p><p class="summary t-zh" lang="zh-Hans">霍尔木兹海峡关闭扰乱了能源供应链，推高燃料和化肥价格，制约东南亚农业生产，各国政府还面临美国关税压力。专家对印尼外交政策的看法转趋悲观，该国外交影响力下降5.5分，为东南亚最大降幅。</p>
         
         
@@ -1440,6 +1329,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Southeast Asian trade deals with Washington could cap the duties that replace the tariffs struck down by the US Supreme Court in February 2026. Because current tariffs sit below the agreed rates, Cambodia, Indonesia and Malaysia have little immediate incentive to ratify, while Thailand and Vietnam are still negotiating final agreements that could limit their exposure to higher duties.</p><p class="summary t-zh" lang="zh-Hans">东南亚国家与美国达成的贸易协议，可能为取代2026年2月被美国最高法院推翻的关税的新税率设定上限。由于当前关税低于协议税率，柬埔寨、印度尼西亚和马来西亚批准协议的眼前动力不足；泰国和越南仍在谈判最终协议，有望降低其面对更高关税的风险。</p>
         
@@ -1463,6 +1353,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The Trump administration’s intervention to return Jensen Huang to the helm of Nvidia raises questions about political influence over corporate decisions. Congress, state authorities, shareholders, and future administrations can each help scrutinize the intervention and hold decision-makers accountable.</p><p class="summary t-zh" lang="zh-Hans">特朗普政府出面推动黄仁勋重掌英伟达，引发了外界对政治力量干预企业决策的质疑。国会、州政府、股东以及未来的联邦政府都可以参与监督，追究相关决策者的责任。</p>
         
         
@@ -1485,6 +1376,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Without a footprint in compute and secure, diversified access to AI models, a growing share of Europe&#39;s AI productivity gains will become rents collected by external actors. Europe should scale AI deployment across industries, diversify model use including open-source, invest in EU compute, data centres and sovereign cloud, and use the size of the EU market to cut dependency costs.</p><p class="summary t-zh" lang="zh-Hans">欧洲若在算力上没有立足点、也缺乏安全且多元的模型获取渠道，AI带来的生产率收益将越来越多地变成外部主体收取的租金。欧洲应在各行业规模化部署AI，多元化使用包括开源在内的各类模型，投资欧盟境内算力、数据中心和主权云，并借助欧盟市场规模降低对外依赖的成本。</p>
         
         
@@ -1492,30 +1384,8 @@
         
       </article>
       
-      <article class="item"
-               data-source="lowy" data-tags="industrial-policy,trade,energy-climate">
         
-        <h3><a href="https://www.lowyinstitute.org/the-interpreter/australia-s-next-critical-mineral-step-is-metallisation" target="_blank" rel="noopener"><span class="t-en">Australia’s next critical mineral step is metallisation</span><span class="t-zh" lang="zh-Hans">澳大利亚关键矿产的下一步是金属化</span></a></h3>
-        <div class="title-orig t-zh">Australia’s next critical mineral step is metallisation</div>
-        
-        <div class="meta">
-          <span class="src">Lowy Institute</span>
-          <span class="sep">/</span><span>2026-11-24</span>
-          <span class="sep">/</span><span>Sameera Pillai</span>
-          
-          
-          
-        </div>
-        
-        <p class="summary t-en">Australia&#39;s critical minerals strategy risks missing the most valuable link if it invests only in rare-earths refining. The country should move beyond its dig-and-ship model into midstream processing and especially metallisation, which turns refined oxides into metal, to capture more of the value chain after the Quad&#39;s new supply agreements.</p><p class="summary t-zh" lang="zh-Hans">澳大利亚若只投资稀土精炼，就可能错过价值链中最值钱的一环。该国应摆脱“挖了就运走”的模式，发展中游加工，尤其是把精炼氧化物变为金属的金属化环节，以便在四方机制新达成的供应协议之后获取更多价值链收益。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="industrial-policy" role="button" tabindex="0">#industrial-policy</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="energy-climate" role="button" tabindex="0">#energy-climate</span></div>
-        
-      </article>
-      
-        
-        <a class="tailmore" href="#tail"><span class="t-en">+ 13 more in also published</span><span class="t-zh">+ 13 条见「更多发布」</span></a>
+        <a class="tailmore" href="#tail"><span class="t-en">+ 14 more in also published</span><span class="t-zh">+ 14 条见「更多发布」</span></a>
         
       </section>
       
@@ -1536,6 +1406,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Marc Andreessen&#39;s remarks on AI&#39;s economic effects illustrate how uncertain AI outcomes are, and the Fed cannot reliably forecast them. The Fed should therefore commit to an objective, rules-based approach to monetary policy rather than discretionary judgment about AI-driven productivity.</p><p class="summary t-zh" lang="zh-Hans">马克·安德森（Marc Andreessen）关于人工智能经济影响的言论表明，AI的结果高度不确定，美联储无法可靠预测。因此，美联储应承诺采用客观的、基于规则的货币政策，而不是对AI带动的生产率变化做出自由裁量判断。</p>
         
@@ -1559,6 +1430,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Singapore and Japan’s new strategic partnership puts aged care, health technology and regulation on the bilateral agenda as both become super-aged societies. Elder-care robotics and digital health offer concrete areas for the two countries to learn from each other.</p><p class="summary t-zh" lang="zh-Hans">新加坡和日本均已步入超老龄社会，两国在新建立的战略伙伴关系下，把养老服务、医疗技术和健康监管纳入合作议程。养老机器人和数字医疗是双方可以相互借鉴的具体领域。</p>
         
         
@@ -1580,6 +1452,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The digital revolution has weakened trust in shared facts and public institutions, making democratic disagreement harder to resolve. Rebuilding trust among citizens locally offers a starting point for reversing that decline.</p><p class="summary t-zh" lang="zh-Hans">数字革命削弱了公众对共同事实和公共机构的信任，使民主社会更难弥合分歧。要扭转这一趋势，可以先从社区层面重建公民之间的信任。</p>
         
@@ -1603,6 +1476,7 @@
           
         </div>
         
+        
         <p class="summary t-en">A recent threat intelligence report points to AI lowering the barriers for new actors to conduct interference and influence operations. The tactics are evolving faster than mechanisms designed to counter them.</p><p class="summary t-zh" lang="zh-Hans">近期一份威胁情报报告指出，AI正在降低新参与者开展干预和影响行动的门槛。相关手段的演变速度已超过反制机制的更新速度。</p>
         
         
@@ -1624,6 +1498,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">U.S. data centers were already expanding beyond northern Virginia into Southern states that could deliver large amounts of electricity quickly. The 2026 elections are likely to complicate siting and delay access to power, raising the cost of supplying AI even if the direct geographic effects are smaller than the headlines suggest.</p><p class="summary t-zh" lang="zh-Hans">美国数据中心的布局早已开始突破弗吉尼亚州北部，向能够迅速提供大规模电力的南部各州扩展。2026年选举可能使选址更复杂、接电等待更久，推高AI服务成本，但选举直接改变选址的范围可能小于外界预期。</p>
         
@@ -1647,6 +1522,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Releasing a costly AI model for free is rational because firms profit in different ways: some sell access, some use AI to make existing businesses more profitable, and others hope open availability spurs downstream innovation that pays off later. That variety of strategies explains why closed models (OpenAI&#39;s GPT, Anthropic&#39;s Claude) coexist with open ones (Meta&#39;s Llama, Alibaba&#39;s Qwen, DeepSeek).</p><p class="summary t-zh" lang="zh-Hans">免费开放造价高昂的AI模型并不违背商业逻辑，因为各家盈利路径不同：有的出售模型访问权限，有的借AI提升既有业务利润，还有的指望开放能催生下游创新、带来日后收益。这解释了为何OpenAI的GPT、Anthropic的Claude等闭源模型，与Meta的Llama、阿里巴巴的通义千问（Qwen）、DeepSeek等较开放的模型并存。</p>
         
         
@@ -1668,6 +1544,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">After the Quad pledged over US$85 million for Indo-Pacific AI capacity, Trump threatened a heavy tax on US firms building data centres overseas, showing that access to AI and control over its development are different things. Smaller democracies such as Australia are steadily building leverage to set their own terms on AI, regulating it as they did social media.</p><p class="summary t-zh" lang="zh-Hans">四方机制承诺投入逾8500万美元建设印太地区AI能力后，特朗普却威胁对在海外建数据中心的美国企业征收重税，这表明获得AI技术与掌控其发展是两回事。澳大利亚等中小民主国家正稳步积累筹码，像监管社交媒体那样为AI设定自己的条件。</p>
         
@@ -1691,6 +1568,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Tax Foundation Europe advised Poland’s Ministry of Digital Affairs to drop a proposed 3 percent digital services tax, arguing that taxing revenue can leave low-margin businesses with a large effective tax burden. Experiences elsewhere in Europe suggest such taxes typically raise relatively little revenue.</p><p class="summary t-zh" lang="zh-Hans">税收基金会欧洲分部建议波兰数字事务部放弃拟议中的3％数字服务税，认为按营业收入征税可能使利润率较低的企业承担较高的实际税负。欧洲其他国家的经验表明，此类税收通常只能带来有限的财政收入。</p>
         
         
@@ -1712,6 +1590,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">AI is spreading quickly across U.S. health care, and workers are uncertain whether its deployment will benefit them. Labor-management training partnerships offer a model for preparing workers for changing job requirements through cooperation between employers and worker representatives.</p><p class="summary t-zh" lang="zh-Hans">AI正在美国医疗行业迅速普及，员工对相关应用能否给自己带来好处仍存疑虑。劳资双方可以通过培训合作，由雇主和员工代表共同帮助员工适应不断变化的岗位要求。</p>
         
@@ -1735,6 +1614,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The 1199SEIU Training and Employment Funds illustrate how employers and workers can jointly support training as AI and labor market changes reshape U.S. health care. These partnerships can help employers fill evolving skills needs while giving workers affordable routes to career advancement.</p><p class="summary t-zh" lang="zh-Hans">随着AI和劳动力市场变化重塑美国医疗行业，1199SEIU培训与就业基金展示了雇主和员工如何共同开展培训。此类合作可以帮助雇主满足不断变化的技能需求，也为员工提供负担得起的职业发展途径。</p>
         
         
@@ -1748,8 +1628,54 @@
       </section>
       
       <section data-sec="4" id="sec-4">
-        <h2 class="section-h"><span class="t-en">US Macro &amp; Fiscal Policy</span><span class="t-zh">美国宏观与财政</span> <span class="cnt">16</span></h2>
+        <h2 class="section-h"><span class="t-en">US Macro &amp; Fiscal Policy</span><span class="t-zh">美国宏观与财政</span> <span class="cnt">17</span></h2>
         
+      <article class="item hi"
+               data-source="cato" data-tags="fiscal,us-politics">
+        
+        <h3><a href="https://www.cato.org/commentary/ron-johnsons-social-security-fix-would-make-bad-problem-worse" target="_blank" rel="noopener"><span class="t-en">Ron Johnson’s Social Security ‘Fix’ Would Make a Bad Problem Worse</span><span class="t-zh" lang="zh-Hans">罗恩·约翰逊的社保改革方案将加剧资金缺口问题</span></a></h3>
+        <div class="title-orig t-zh">Ron Johnson’s Social Security ‘Fix’ Would Make a Bad Problem Worse</div>
+        
+        <div class="meta">
+          <span class="src">Cato Institute</span>
+          <span class="sep">/</span><span>2026-11-27</span>
+          <span class="sep">/</span><span>Romina Boccia</span>
+          
+          
+          
+        </div>
+        
+        
+        <p class="summary t-en">Senator Ron Johnson’s Social Security bill would shift the cost of closing the program’s funding gap to younger Americans, including the interest accrued in the meantime. Spreading the cost of reform across generations would avoid concentrating the burden on younger households.</p><p class="summary t-zh" lang="zh-Hans">参议员罗恩·约翰逊的社保法案将把填补资金缺口的成本转嫁给年轻一代，连同期间累积的利息一并由他们承担。让各代人共同分担改革成本，可以避免负担集中落在年轻家庭身上。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
+        
+      </article>
+      
+      <article class="item hi"
+               data-source="bruegel" data-tags="europe,fiscal,finance,labor">
+        
+        <h3><a href="https://www.bruegel.org/working-paper/accelerating-europes-transition-funded-pension-systems" target="_blank" rel="noopener"><span class="t-en">Accelerating Europe’s transition to funded pension systems</span><span class="t-zh" lang="zh-Hans">加快欧洲向积累制养老金转型</span></a></h3>
+        <div class="title-orig t-zh">Accelerating Europe’s transition to funded pension systems</div>
+        
+        <div class="meta">
+          <span class="src">Bruegel</span>
+          <span class="sep">/</span><span>2026-11-26</span>
+          <span class="sep">/</span><span>Zsolt Darvas, Jacob Funk Kirkegaard, Alexandre Mendonça +1</span>
+          
+          <span class="typebadge"><span class="t-en">Working paper</span><span class="t-zh">工作论文</span></span>
+          
+        </div>
+        
+        
+        <p class="summary t-en">Ageing and shrinking workforces are putting pressure on European pay-as-you-go pensions, while incremental reforms can take decades to build funded accounts at scale. Drawing on Denmark, the Netherlands and Sweden, the proposal calls for governments with sufficient fiscal capacity to borrow 25 percent of GDP and deposit the proceeds into individual retirement accounts for working-age citizens.</p><p class="summary t-zh" lang="zh-Hans">人口老龄化和劳动力萎缩给欧洲现收现付制养老金带来压力，渐进式改革可能需要数十年才能建立有一定规模的积累制账户。研究借鉴丹麦、荷兰和瑞典的经验，建议有足够财政空间的政府发行相当于GDP 25%的债务，将所得资金存入劳动年龄公民的个人退休账户。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="europe" role="button" tabindex="0">#europe</span><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span><span class="tag" data-tag="finance" role="button" tabindex="0">#finance</span><span class="tag" data-tag="labor" role="button" tabindex="0">#labor</span></div>
+        
+      </article>
+      
       <article class="item hi"
                data-source="brookings" data-tags="finance,monetary,fiscal">
         
@@ -1764,6 +1690,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The $32 trillion US Treasury market still functions well, but heavy issuance and a shift toward more leveraged investors are testing its resilience. At a Brookings event, Cleveland Fed president Beth Hammack urged the Federal Reserve to agree on principles for intervening in the market before the next crisis, and panelists called for preparing now while conditions are calm.</p><p class="summary t-zh" lang="zh-Hans">规模达32万亿美元的美国国债市场目前运转良好，但大规模发行以及投资者结构向高杠杆机构转移，正在考验其韧性。在布鲁金斯学会的活动上，克利夫兰联储主席哈马克呼吁美联储在下一次危机前就干预国债市场的原则达成一致，与会专家也主张趁市场平静时未雨绸缪。</p>
         
@@ -1787,6 +1714,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The Iran war has aggravated an existing U.S. affordability crisis by raising energy and shipping costs that feed into food and other consumer prices. The commentary attributes part of the rise in mortgage rates to war-related inflation expectations and federal borrowing, citing October defense spending of $129 billion and a $404 billion federal deficit.</p><p class="summary t-zh" lang="zh-Hans">伊朗战争推高能源和运输成本，并传导至食品等消费品价格，加剧美国原有的生活成本压力。评论援引美国10月国防支出达1290亿美元、联邦赤字达4040亿美元的数据，认为战争引发的通胀预期和联邦举债是抵押贷款利率上升的部分原因。</p>
         
         
@@ -1808,6 +1736,7 @@
           <span class="typebadge"><span class="t-en">Brief</span><span class="t-zh">简报</span></span>
           
         </div>
+        
         
         <p class="summary t-en">Plausible tax increases on high-income households would fall short of covering projected Medicare spending growth and the near-term financial pressure on the Part A Hospital Insurance trust fund. Competing fiscal priorities and taxpayers’ behavioral responses further limit the revenue available, making broader financing and cost control necessary.</p><p class="summary t-zh" lang="zh-Hans">在现实可行的范围内提高高收入家庭税负，所获税收不足以应对美国联邦医疗保险的预计支出增长和A部分住院保险信托基金面临的近期财务压力。其他财政支出需求和纳税人行为反应还会限制可用收入，因此需要拓宽筹资来源并控制成本。</p>
         
@@ -1831,6 +1760,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Entitlement and interest costs have squeezed defense from 49% to 13% of the federal budget since 1962, and with deficits projected to reach 14% of GDP, defense may struggle to stay even at 3% of GDP. The Pentagon should plan for a long-term budget of at most 3% of GDP and get more security per dollar through procurement reform, personnel savings, cheaper technologies and allied burden-sharing.</p><p class="summary t-zh" lang="zh-Hans">自1962年以来，社会保障、医疗保险和医疗补助的扩张以及利息支出已使国防开支占联邦预算的比重从49%降至13%；在赤字预计升至GDP的14%的情况下，国防支出可能连GDP的3%都难以维持。五角大楼应按长期最多占GDP的3%来规划预算，并通过采购改革、人员成本节约、更廉价的技术和盟友分担负担，让每一美元换来更多安全。</p>
         
         
@@ -1853,32 +1783,11 @@
           
         </div>
         
+        
         <p class="summary t-en">The 10-year Treasury yield rose from about 4 percent to near 5 percent between February and early November 2026. A decomposition into real, inflation and Fed reaction-function shocks assesses what drove the rise, and the authors draw mixed implications for emerging market and developing economies.</p><p class="summary t-zh" lang="zh-Hans">2026年2月至11月初，美国10年期国债收益率从约4%升至近5%。文章把这一上升分解为实际冲击、通胀冲击和美联储反应函数冲击，判断其驱动因素，并指出这对新兴市场和发展中经济体的影响好坏参半。</p>
         
         
         <div class="tags"><span class="tag" data-tag="monetary" role="button" tabindex="0">#monetary</span><span class="tag" data-tag="emerging-markets" role="button" tabindex="0">#emerging-markets</span><span class="tag" data-tag="finance" role="button" tabindex="0">#finance</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="cato" data-tags="fiscal">
-        
-        <h3><a href="https://www.cato.org/public-comments/public-comment-re-social-security-reality" target="_blank" rel="noopener"><span class="t-en">Public Comment re: Social Security: The Reality</span><span class="t-zh" lang="zh-Hans">美国社会保障现状：提交国会的书面证词</span></a></h3>
-        <div class="title-orig t-zh">Public Comment re: Social Security: The Reality</div>
-        
-        <div class="meta">
-          <span class="src">Cato Institute</span>
-          <span class="sep">/</span><span>2026-11-18</span>
-          <span class="sep">/</span><span>Romina Boccia</span>
-          
-          <span class="typebadge"><span class="t-en">Testimony</span><span class="t-zh">证词</span></span>
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
-        </div>
-        
-        <p class="summary t-en">Social Security’s cash shortfalls and associated interest costs are projected to add about $300 billion to US debt held by the public in 2026 alone. When the Old-Age and Survivors Insurance Trust Fund is projected to exhaust its reserves in late 2032, incoming revenue would cover only 78 percent of scheduled benefits. Congress should act before then by slowing automatic benefit growth, gradually raising eligibility ages as life expectancy rises, and protecting beneficiaries with limited means.</p><p class="summary t-zh" lang="zh-Hans">预计仅在2026年，社会保障的现金缺口和由此产生的利息就将使美国公众持有的联邦债务增加约3000亿美元。预计老年与遗属保险信托基金将在2032年末耗尽储备，届时当期收入只能支付原定给付额的78%。国会应在此之前放缓给付水平的自动增长，随预期寿命延长逐步提高领取年龄，并保障经济困难的受益人。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span></div>
         
       </article>
       
@@ -1896,6 +1805,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Bernie Sanders’s proposal would expand Social Security, but granting benefits the program cannot sustain risks leaving Americans financially worse off. The priority should be a retirement system that can keep its commitments and reduce households’ dependence on federal promises.</p><p class="summary t-zh" lang="zh-Hans">伯尼·桑德斯的提案将扩大社会保障，但如果新增福利难以为继，美国民众的财务状况反而可能恶化。改革应优先确保退休制度能够兑现承诺，减少家庭对联邦政府未来给付的依赖。</p>
         
@@ -1919,6 +1829,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The economy sits in a “grey zone of partial knowledge and partial ignorance,” with diffuse uncertainty about how it actually responds to policy. Monetary thinking therefore needs more humility and plain common sense.</p><p class="summary t-zh" lang="zh-Hans">经济处于“部分知情、部分无知的灰色地带”，人们对它如何回应政策仍存在大量不确定性。货币政策思考因此需要多一些审慎与常识。</p>
         
         
@@ -1941,6 +1852,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Congress should replace government-run air traffic control with a privately operated, user-financed nonprofit, a model already used in other countries, rather than approve a $50 billion federal aviation outlay requested by Trump.</p><p class="summary t-zh" lang="zh-Hans">国会不应批准特朗普提出的500亿美元航空拨款，而应以其他国家已在运行的模式，用由用户付费的私营非营利机构取代政府运营的空中交通管制。</p>
         
         
@@ -1948,30 +1860,8 @@
         
       </article>
       
-      <article class="item"
-               data-source="brookings" data-tags="tax,labor">
         
-        <h3><a href="https://www.brookings.edu/articles/rebuilding-the-road-to-public-service-employees-perspectives-on-motivation-and-mission-at-the-irs" target="_blank" rel="noopener"><span class="t-en">Rebuilding the road to public service: Employees’ perspectives on motivation and mission at the IRS</span><span class="t-zh" lang="zh-Hans">重建公共服务队伍：美国国税局员工谈职业动力与使命</span></a></h3>
-        <div class="title-orig t-zh">Rebuilding the road to public service: Employees’ perspectives on motivation and mission at the IRS</div>
-        
-        <div class="meta">
-          <span class="src">Brookings</span>
-          <span class="sep">/</span><span>2026-11-24</span>
-          <span class="sep">/</span><span>Vanessa Williamson, Ellis Chen</span>
-          
-          
-          
-        </div>
-        
-        <p class="summary t-en">Interviews with U.S. Internal Revenue Service employees found that many were drawn to raising public revenue, delivering benefits through tax credits, and making tax administration fairer and more efficient. Nearly all former employees interviewed said they would return if there were a serious opportunity to rebuild the agency and the civil service, though some doubted that the political climate would allow it.</p><p class="summary t-zh" lang="zh-Hans">对美国国税局员工的访谈发现，筹集公共收入、通过税收抵免发放福利，以及提高税务管理的公平性和效率，是许多人选择这份工作的原因。几乎所有受访的前员工都表示，如果有切实机会重建国税局和公务员队伍，他们愿意回归，但部分人怀疑当前的政治环境能否允许重建。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="tax" role="button" tabindex="0">#tax</span><span class="tag" data-tag="labor" role="button" tabindex="0">#labor</span></div>
-        
-      </article>
-      
-        
-        <a class="tailmore" href="#tail"><span class="t-en">+ 6 more in also published</span><span class="t-zh">+ 6 条见「更多发布」</span></a>
+        <a class="tailmore" href="#tail"><span class="t-en">+ 7 more in also published</span><span class="t-zh">+ 7 条见「更多发布」</span></a>
         
       </section>
       
@@ -1992,6 +1882,7 @@
           <span class="typebadge"><span class="t-en">Working paper</span><span class="t-zh">工作论文</span></span>
           
         </div>
+        
         
         <p class="summary t-en">Panel regressions on 18 emerging market economies show private capital flows remain subdued despite better policymaking. Improved financial development in emerging markets, which boosts inflows, has been entirely offset by similar improvements in advanced economies, using World Bank governance and IMF financial development measures alongside standard variables.</p><p class="summary t-zh" lang="zh-Hans">对18个新兴市场经济体的面板回归显示，尽管政策制定有所改善，私人资本流入仍然低迷。新兴市场金融发展水平提高本会带动资本流入，但这一效应被发达经济体同样的金融发展进步完全抵消；研究在常规变量之外，加入了世界银行的治理指标和国际货币基金组织（IMF）的金融发展指标。</p>
         
@@ -2015,6 +1906,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The Center for American Progress’s small-business plan aims to spur hiring and help Americans build wealth through business growth. Its Spanish-language executive summary outlines the plan’s support for the country’s 36 million existing small businesses.</p><p class="summary t-zh" lang="zh-Hans">美国进步中心提出通过促进小企业招聘和发展，为美国民众创造积累财富的机会。西班牙语版执行摘要概述了为全美现有3600万家小企业提供支持的计划。</p>
         
         
@@ -2036,6 +1928,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The Center for American Progress proposes boosting job creation by helping small businesses grow. Its plan would support the 36 million existing small businesses in the United States and help households build wealth through business ownership.</p><p class="summary t-zh" lang="zh-Hans">美国进步中心建议扶持小企业发展，以创造更多就业岗位。该计划面向美国现有的3600万家小企业，希望帮助家庭通过经营企业积累财富。</p>
         
@@ -2059,6 +1952,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Helping Americans start businesses and supporting the country’s 36 million existing small businesses are the two pillars of the Center for American Progress’s plan. The proposal links small-business growth with stronger local economies and more ways for households to build wealth.</p><p class="summary t-zh" lang="zh-Hans">美国进步中心的计划有两项重点：鼓励创业，并为现有的3600万家美国小企业提供支持。小企业成长有望带动地方经济，也能为家庭积累财富拓宽渠道。</p>
         
         
@@ -2080,6 +1974,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Europe&#39;s main risk is not formal EU dissolution but a gradual erosion of its capacity to act, as affordability crises, weakening public services and falling confidence in governments fuel protests across France, Germany, Italy and Spain. The protests are not a single movement, but they reflect a widening gap between public expectations and what strained economies and budgets can deliver, especially for young people. Four upcoming elections could determine whether the political fragmentation becomes irreversible.</p><p class="summary t-zh" lang="zh-Hans">欧盟面临的主要风险不是正式解体，而是行动能力的逐步侵蚀：生活成本危机、公共服务恶化以及对政府改善民生的信心下降，已在法国、德国、意大利和西班牙引发抗议。这些抗议并非统一运动，但都反映出公众期待与疲弱经济和财政所能提供的东西之间的差距，青年群体尤甚。未来四场选举将决定这种政治碎片化是否不可逆转。</p>
         
@@ -2103,6 +1998,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Spain&#39;s Prime Minister Pedro Sánchez presides over the EU&#39;s best-performing economy, yet corruption scandals, the Catalan amnesty, a plan to regularize 500,000 undocumented migrants and voter fatigue have eroded his standing ahead of this weekend&#39;s election. The housing crisis, which he oversaw, may paradoxically help him by mobilizing voters around affordability.</p><p class="summary t-zh" lang="zh-Hans">西班牙首相桑切斯任内西班牙成为欧盟表现最好的经济体，但腐败丑闻、加泰罗尼亚大赦、为50多万无证移民提供入籍途径的计划以及选民疲劳，使他在本周末大选前支持率下滑。他任内出现的住房危机，反而可能因调动选民对住房负担的关切而助他连任。</p>
         
         
@@ -2124,6 +2020,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Ukraine claimed an attack on two Russian vessels off Libya, signaling that Africa is increasingly a proxy theater of the Russia-Ukraine war. The weekly brief also covers The Gambia&#39;s landmark win at the International Court of Justice and African reactions to a disappointing UN climate summit.</p><p class="summary t-zh" lang="zh-Hans">乌克兰宣称袭击了利比亚附近的两艘俄罗斯船只，表明非洲正日益成为俄乌冲突的代理战场。本期《非洲简报》还涉及冈比亚在国际法院的里程碑式胜诉，以及非洲国家对令人失望的联合国气候峰会的反应。</p>
         
@@ -2147,6 +2044,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The ICJ&#39;s 19 November ruling in The Gambia v. Myanmar found Myanmar responsible for genocide against the Rohingya, the first such state finding in the Court&#39;s history. The harder task is safe, dignified return for more than 1.2 million Rohingya refugees stranded in camps in Bangladesh.</p><p class="summary t-zh" lang="zh-Hans">国际法院11月19日就冈比亚诉缅甸案裁定缅甸须对针对罗兴亚人的种族灭绝负责，这是该法院历史上首次认定一国犯有种族灭绝罪。更艰巨的任务是让滞留孟加拉国难民营的120多万罗兴亚难民安全、有尊严地返回家园。</p>
         
         
@@ -2169,6 +2067,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Papua New Guinea adds about 230,000 people a year, putting pressure on public services that already face tight budgets. The prime minister’s suggestion that families have no more than three children leaves the practical barriers to family planning in place, including shortages of contraceptives and trained staff and unreliable supplies.</p><p class="summary t-zh" lang="zh-Hans">巴布亚新几内亚每年新增约23万人，给本已面临预算压力的公共服务带来更大负担。总理提出每个家庭最多生育三个孩子的倡议，但计划生育服务仍面临避孕用品和受训人员短缺、供应不稳定等实际困难。</p>
         
         
@@ -2190,6 +2089,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The Right to Financial Privacy Act established new protections for financial information. Exceptions elsewhere in the same law substantially weakened the privacy protections it created.</p><p class="summary t-zh" lang="zh-Hans">美国《金融隐私权法》为个人金融信息提供了新的保护。但同一部法律中的例外条款大幅削弱了这些保护。</p>
         
@@ -2221,6 +2121,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">The International Tribunal for the Law of the Sea denied Argentina’s request to halt work at the Sea Lion oilfield off the Falkland Islands. Deciding who holds rights over the continental shelf would first require deciding who has sovereignty over the islands, a question outside the tribunal’s jurisdiction under the UN Convention on the Law of the Sea. The ruling leaves the pending arbitration panel free to reach its own decision, but it strengthens the UK’s grounds for challenging that panel’s jurisdiction.</p><p class="summary t-zh" lang="zh-Hans">国际海洋法法庭驳回了阿根廷暂停福克兰群岛附近海狮油田（Sea Lion）开发的请求。认定大陆架权利归属，须先裁定岛屿主权，而《联合国海洋法公约》并未授权法庭裁定这一问题。该裁决不约束后续仲裁庭，但为英国质疑仲裁庭的管辖权提供了更有力的依据。</p>
         
         
@@ -2242,6 +2143,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Declining enrollment in Asian languages is weakening Australia’s ability to recognize when environmental disasters may turn into security crises. Scenarios such as coastal flooding in Indonesia or a major earthquake in Japan illustrate why effective responses depend on understanding local languages, institutions, and social relationships.</p><p class="summary t-zh" lang="zh-Hans">亚洲语言课程的选课人数大幅减少，削弱了澳大利亚预判环境灾害何时可能演变为安全危机的能力。以印度尼西亚沿海洪灾和日本特大地震为例，有效应对这类灾害需要了解当地语言、制度和社会关系。</p>
         
@@ -2265,6 +2167,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Nearly nine months after Operation Epic Fury began, US strikes have largely stopped but the blockade of the Strait of Hormuz continues and US-Iran talks are stalled. Atlantic Council experts offer competing paths for Trump, from ending the war and lifting the blockade, to finishing the job, to keeping the blockade and waiting, to leaving the work to the next administration.</p><p class="summary t-zh" lang="zh-Hans">“史诗之怒”行动（Operation Epic Fury）开始近九个月后，美国的打击已基本停止，但对霍尔木兹海峡的封锁仍在继续，美伊谈判陷入停滞。大西洋理事会专家为特朗普提出了不同路径：结束战争并解除封锁、彻底完成任务、维持封锁再观望，或把重担留给下届政府。</p>
         
         
@@ -2286,6 +2189,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">COP31 in Antalya ended without consensus on fossil-fuel phaseouts and the financing to support them, with the US absent for a second straight conference. Climate cooperation is shifting to smaller coalitions of like-minded countries, such as the Brazilian voluntary roadmap on fossil-fuel transition and deforestation developed outside the formal negotiations, and the Action Agenda track.</p><p class="summary t-zh" lang="zh-Hans">第31届联合国气候变化大会（COP31）在安塔利亚闭幕，未能就化石燃料淘汰及配套融资达成共识，美国连续第二次缺席。气候合作正转向志同道合国家组成的小型联盟，例如巴西在正式谈判之外制定的化石燃料转型与遏制毁林自愿路线图，以及“行动议程”轨道。</p>
         
@@ -2309,6 +2213,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Russia is intensifying strikes on Ukrainian energy and heating infrastructure before winter, including a third major hit on DTEK thermal plants in November, but territorial control is unlikely to shift in coming weeks. Ukrainian naval drones reportedly sank a Russian corvette off Benghazi, Libya, extending Kyiv&#39;s campaign against Russian logistics into the Mediterranean. Further Russian probing incursions into Polish airspace remain plausible.</p><p class="summary t-zh" lang="zh-Hans">俄罗斯在入冬前加大对乌克兰能源和供暖设施的打击，11月已第三次重创DTEK的火电资产，但未来数周领土控制不太可能出现大的变化。乌克兰海上无人艇据报在利比亚班加西外海击沉俄罗斯护卫舰，把针对俄军后勤的行动扩展到地中海。俄方再度试探性侵入波兰领空的可能性依然存在。</p>
         
         
@@ -2330,6 +2235,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">William Nordhaus helped establish the Brookings Papers on Economic Activity as a forum for policy-oriented research and coauthored or authored 13 papers for it. His work there ranged from manufacturing wages and productivity to energy markets and political business cycles, alongside the climate economics research for which he won the 2018 Nobel Prize in Economics.</p><p class="summary t-zh" lang="zh-Hans">威廉·诺德豪斯帮助《布鲁金斯经济活动论文集》发展成为面向政策研究的学术平台，并为该刊独立或合作发表了13篇论文。他在该刊的研究涵盖制造业工资、生产率、能源市场和政治经济周期，并因气候变化经济学研究获得2018年诺贝尔经济学奖。</p>
         
@@ -2353,6 +2259,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The Trump administration&#39;s domestic and foreign policies, plus cuts to weather monitoring and climate readiness, would leave Americans less safe and food less affordable during the 2026-27 super El Niño season. The piece lists five ways these policies worsen El Niño-driven food insecurity.</p><p class="summary t-zh" lang="zh-Hans">特朗普政府的国内外政策，加上削减气象监测和气候应对能力，将使美国人在2026至27年超强厄尔尼诺期间更不安全，食品也更难负担。文章列出五方面，说明这些政策如何加剧厄尔尼诺引发的粮食不安全。</p>
         
         
@@ -2374,6 +2281,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">COP31 in Antalya ended without a final agreement, the first such failure in seventeen years, with fossil fuel phase-out and electrification the main sticking points. Atlantic Council experts say the Paris commitments still stand, that climate policy must work with the realities of the global economy, and that consensus is not everything in climate diplomacy.</p><p class="summary t-zh" lang="zh-Hans">安塔利亚举行的COP31气候大会未能达成最终协议，为十七年来首次，化石燃料淘汰与电气化是主要症结。大西洋理事会专家认为《巴黎协定》承诺依然有效，气候政策须顺应全球经济现实，协商一致并非气候外交的全部。</p>
         
@@ -2397,6 +2305,7 @@
           
         </div>
         
+        
         <p class="summary t-en">A permitting reform bill that passed the Senate last week offers Democrats an early test of whether they can deliver on affordability, even though they voted two-to-one against it. By speeding environmental reviews, limiting litigation delays, and easing transmission siting, it would expand clean energy, lower energy prices, and make future climate action more effective.</p><p class="summary t-zh" lang="zh-Hans">上周通过参议院的许可审批改革法案，是民主党兑现“让生活更可负担”承诺的一次早期检验，尽管民主党参议员以二比一的票数反对该法案。法案加快环境审查、限制诉讼拖延并简化输电选址，可扩大清洁能源、压低能源价格，并提升未来气候行动的成效。</p>
         
         
@@ -2418,6 +2327,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Abolishing fixed electricity charges would change how customers pay for power while leaving the underlying cost of supplying it unresolved. Reforms to electricity supply offer a more direct way to bring prices down.</p><p class="summary t-zh" lang="zh-Hans">取消固定电费会改变用户支付电费的方式，供电本身的成本问题依然存在。推进电力供给侧改革，更能直接降低电价。</p>
         
@@ -2447,6 +2357,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Former Australian defence chief Chris Barrie has called for scrapping the AUKUS nuclear-powered submarine program, questioning its strategic rationale and the failure to consider alternatives. Two sidelined Australian officers in the 1930s offer a precedent for the cost of letting alliance commitments override an assessment of national defence needs.</p><p class="summary t-zh" lang="zh-Hans">澳大利亚国防军前司令克里斯·巴里（Chris Barrie）呼吁取消AUKUS核动力潜艇计划，质疑其战略依据以及为何未评估替代方案。20世纪30年代，两名被排挤的澳大利亚军官事后被证明判断正确，这段历史说明，把联盟承诺置于本国防卫需求评估之上可能付出代价。</p>
         
         
@@ -2468,6 +2379,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Stephen Walt sees reasons for optimism in global politics despite serious problems that persist in 2026. He begins with the U.S. midterm elections, which he reads as a sign that American democracy is healthier than many feared.</p><p class="summary t-zh" lang="zh-Hans">斯蒂芬·沃尔特（Stephen Walt）认为，尽管2026年仍有许多严峻问题，全球政治也出现了值得乐观的迹象。他首先提到美国中期选举，认为选举显示美国民主的状况好于许多人此前的担忧。</p>
         
@@ -2491,6 +2403,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Multialignment helps explain why countries can cooperate with both a partner and that partner’s rival, upending familiar assumptions about alliances. Israel’s transfer of military technology to China despite U.S. export agreements illustrates how those overlapping relationships can undercut a partner’s strategic interests.</p><p class="summary t-zh" lang="zh-Hans">多方结盟有助于解释为何一国既能同伙伴合作，也能与该伙伴的竞争对手往来，这给传统的联盟判断带来挑战。以色列违反与美国的出口协议向中国转移军事技术，说明这种交错的关系可能损害伙伴的战略利益。</p>
         
         
@@ -2512,6 +2425,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Electoral setbacks for candidates who challenged the 2020 U.S. election result were widely read as a sign of democratic resilience after the 2022 midterms. Such victories provide limited evidence of a lasting global rejection of authoritarianism, and elections alone are insufficient to safeguard democracy.</p><p class="summary t-zh" lang="zh-Hans">在美国2022年中期选举中，一些否定2020年选举结果的候选人落败，舆论普遍将此视为美国民主具有韧性的迹象。个别选举的胜负难以证明全球选民正在形成持久的反威权趋势，单靠投票也不足以维护民主。</p>
         
@@ -2535,6 +2449,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The International Court of Justice ruled that Myanmar committed genocide against the Rohingya in 2017. Myanmar’s military government sees a chance of finding a sympathetic hearing from the Trump administration in the aftermath of the ruling.</p><p class="summary t-zh" lang="zh-Hans">国际法院裁定，缅甸于2017年对罗兴亚人实施了种族灭绝。裁决公布后，缅甸军政府认为特朗普政府可能会对其立场表示理解。</p>
         
         
@@ -2556,6 +2471,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Trump wants a Ukraine peace deal by early January, before Democrats, newly strong after their midterm win, take control of Congress. European officials say the US is pushing hard for a deal requiring heavy Ukrainian concessions while Putin is in no hurry, so the window for a Kremlin-friendly settlement is closing.</p><p class="summary t-zh" lang="zh-Hans">特朗普希望在1月初前达成乌克兰和平协议，赶在民主党凭中期选举大胜接管国会之前。欧洲官员称，美方正大力推动一项需要乌克兰作出重大让步的协议，而普京并不着急，对克里姆林宫有利的和解窗口正在收窄。</p>
         
@@ -2579,6 +2495,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Foreign Minister Penny Wong&#39;s parliamentary speech effectively replaces the foreign policy White Paper, saving hundreds of hours of bureaucratic effort. A speech conveys the direction of Australian foreign policy more effectively than a cumbersome booklet and ends an exercise in crystal-ball vanity.</p><p class="summary t-zh" lang="zh-Hans">外长黄英贤在议会的演讲实际上取代了外交政策白皮书，省下数百小时的官僚工作。相比冗长的官方册子，演讲更能有效传达澳大利亚外交政策方向，也终结了一场预测未来的虚荣之举。</p>
         
         
@@ -2600,6 +2517,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">After surviving a nationwide uprising and a devastating 2026 war with the US and Israel, Iran&#39;s rulers concluded that revolutionary ideology kept them afloat rather than weighed them down. Because the regime&#39;s core principles are theocratic rule at home and resistance to Israel and the US abroad, it cannot make peace without undermining itself.</p><p class="summary t-zh" lang="zh-Hans">伊朗在2026年挺过全国性民众起义以及与美国和以色列的毁灭性战争后，其统治者得出结论：革命意识形态不是负担，而是救生圈。由于政权的核心原则是国内神权统治、对外抵抗以色列和美国，它无法在不动摇自身根基的前提下实现和平。</p>
         
@@ -2623,6 +2541,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The risks of a nuclear-armed Iran may be smaller than commonly assumed when weighed against the substantial burdens Americans are already bearing. On that assessment, the United States should end its military involvement.</p><p class="summary t-zh" lang="zh-Hans">伊朗拥有核武器所带来的风险可能低于普遍预期，需要与美国民众已经承担的沉重代价一并衡量。基于这一判断，美国应结束军事介入。</p>
         
         
@@ -2644,6 +2563,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">El Salvador expanded its deployment to Haiti after four Salvadoran aviation technicians were kidnapped, sending a force roughly equal in size to the UN-backed mission. Operating outside that mission’s command raises concerns about coordination, civilian protection, and accountability, while Haiti’s weak institutions leave the long-term impact uncertain.</p><p class="summary t-zh" lang="zh-Hans">四名萨尔瓦多航空技术人员遭绑架后，萨尔瓦多扩大了在海地的军事部署，派驻兵力规模已接近联合国支持的行动部队。由于萨方部队独立于该行动的指挥体系，行动协调、平民保护和问责面临挑战，而海地薄弱的国家机构也使部署的长期效果难以判断。</p>
         
@@ -2675,6 +2595,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Strobe Talbott, the sixth president of the Brookings Institution, died on November 26. He joined Brookings in 2002 after leaving government service and founding Yale’s Center for the Study of Globalization, and Brookings credits him with bringing international affairs research to policymakers and the public.</p><p class="summary t-zh" lang="zh-Hans">布鲁金斯学会第六任会长斯特罗布·塔尔博特于11月26日逝世。他离开政府并创立耶鲁大学全球化研究中心后，于2002年加入布鲁金斯学会，推动国际事务研究走出学界，服务政策制定者与公众。</p>
         
         
@@ -2696,6 +2617,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">A court filing in Martin v. United States challenges the idea that federal agents are shielded from liability for raiding the wrong house. It treats the raid as an operational mistake that should fall outside the protection for discretionary policy judgments.</p><p class="summary t-zh" lang="zh-Hans">马丁诉美国案的一份法庭意见书质疑联邦执法人员突袭错住所后能否获得豁免。意见书将这一行为视为执行失误，认为保护政策裁量的豁免条款不适用。</p>
         
@@ -2719,6 +2641,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Foreign Policy staff and contributors recommend fiction and nonfiction for year-end reading. Their picks include books on the history of bond markets, the European Union’s adaptability, and grand strategy in the Middle East.</p><p class="summary t-zh" lang="zh-Hans">《外交政策》的编辑和撰稿人为读者推荐年末读物，涵盖小说和非虚构作品。入选书目涉及债券市场史、欧盟的适应能力以及中东大战略等主题。</p>
         
         
@@ -2740,6 +2663,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">High airfares and travel disruptions inspired a holiday gift guide for enjoying goods and pastimes from around the world at home. The roundup also recommends bags and gadgets for people who still plan to travel.</p><p class="summary t-zh" lang="zh-Hans">机票涨价和出行受阻促使《外交政策》编辑部挑选一批节日礼物，让读者在家也能体验世界各地的产品和消遣。指南还为计划出行的读者推荐了旅行包和实用小物。</p>
         
@@ -2763,6 +2687,7 @@
           
         </div>
         
+        
         <p class="summary t-en">A study finds that legal access to the pill may improve health and opportunities across multiple generations and help reduce racial disparities in infant health.</p><p class="summary t-zh" lang="zh-Hans">一项研究发现，合法获得避孕药可能改善多代人的健康状况与发展机会，并有助于缩小婴儿健康方面的种族差距。</p>
         
         
@@ -2784,6 +2709,7 @@
           <span class="typebadge"><span class="t-en">Brief</span><span class="t-zh">简报</span></span>
           
         </div>
+        
         
         <p class="summary t-en">A 2012 Norwegian reform cut the minimum equity requirement for new corporations by 70 percent, from about $17,000 to $5,000, and nearly doubled annual incorporations. Using linked administrative data on founders, the authors find no decline in firm quality, suggesting capital requirements deter viable entrepreneurship rather than screening out unproductive firms.</p><p class="summary t-zh" lang="zh-Hans">挪威2012年改革将新设公司的最低资本要求下调70%，从约1.7万美元降至5000美元，年度新设公司数量几乎翻倍。作者利用创业者的关联行政数据发现企业质量并未下降，说明资本门槛阻碍的是有潜力的创业，而非筛除低效企业。</p>
         
@@ -2807,6 +2733,7 @@
           
         </div>
         
+        
         <p class="summary t-en">US social trust has roughly halved, from 49.4 percent in 2002 to 25.4 percent in 2024, while life expectancy has fallen relative to peer countries. A new JAMA Health Forum study links the two trends, suggesting that rebuilding social trust could help Americans live longer, healthier lives.</p><p class="summary t-zh" lang="zh-Hans">美国的社会信任度已大致减半，从2002年的49.4%降至2024年的25.4%，同期预期寿命相对同类国家出现下滑。发表于《JAMA健康论坛》的新研究将两者联系起来，认为重建社会信任有助于美国人更长寿、更健康。</p>
         
         
@@ -2828,6 +2755,7 @@
           <span class="typebadge"><span class="t-en">Brief</span><span class="t-zh">简报</span></span>
           
         </div>
+        
         
         <p class="summary t-en">Develops an evidence-informed framework for understanding and assessing institutional trustworthiness, drawing on the literature and contemporary policy examples. This is the summary of a longer diagnostic report on institutional trust.</p><p class="summary t-zh" lang="zh-Hans">基于已有文献和当代政策案例，构建了一个以证据为基础的框架，用于理解和评估机构的可信度。本文是一份关于机构信任的诊断性长篇报告的摘要。</p>
         
@@ -2851,6 +2779,7 @@
           
         </div>
         
+        
         <p class="summary t-en">U.S. life expectancy recovered from the COVID-19 setback to a record 79.3 years in 2024. Even so, it gained less than 0.6 years over 14 years, a rate below one-quarter of the pace recorded between 1950 and 2000 despite the country’s affluence.</p><p class="summary t-zh" lang="zh-Hans">美国预期寿命在新冠疫情冲击后回升，2024年达到79.3岁的历史新高。但纵观此前14年，美国预期寿命提高不到0.6岁，增速不足1950年至2000年的四分之一，与美国的富裕程度形成反差。</p>
         
         
@@ -2872,6 +2801,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The roundup reviews the aftermath of the 2026 U.S. midterm elections. It also revisits disputes over election law and administration leading up to the vote.</p><p class="summary t-zh" lang="zh-Hans">本期综述梳理了美国2026年中期选举后的事态发展，并回顾投票前围绕选举法律和选务管理出现的争议。</p>
         
@@ -2896,7 +2826,7 @@
 
       
       <details data-sec="tail" id="tail">
-        <summary><h2 class="section-h"><span class="t-en">also published</span><span class="t-zh">更多发布</span> (<span id="tailn">146</span>)</h2></summary>
+        <summary><h2 class="section-h"><span class="t-en">also published</span><span class="t-zh">更多发布</span> (<span id="tailn">153</span>)</h2></summary>
         <ul class="tail">
           
           <li data-source="foreignaffairs" data-tags="china,technology,geopolitics">
@@ -2922,6 +2852,11 @@
           <li data-source="bruegel" data-tags="energy-climate,technology,europe,china">
             <a href="https://www.bruegel.org/analysis/meeting-growing-global-demand-sustainable-aviation-fuels" target="_blank" rel="noopener"><span class="t-en">Meeting the growing global demand for sustainable aviation fuels</span><span class="t-zh" lang="zh-Hans">如何满足全球不断增长的可持续航空燃料需求</span></a>
             <span class="meta-inline">Bruegel / 2026-11-26</span>
+          </li>
+          
+          <li data-source="merics" data-tags="china,industrial-policy,technology">
+            <a href="https://merics.org/en/merics-briefs/new-energy-vehicles-pharmaceutical-industry-smes" target="_blank" rel="noopener"><span class="t-en">New energy vehicles + pharmaceutical industry + SMEs</span><span class="t-zh" lang="zh-Hans">新能源汽车、医药产业与中小企业：中国重点行业五年规划解读</span></a>
+            <span class="meta-inline">MERICS / 2026-11-25</span>
           </li>
           
           <li data-source="foreignaffairs" data-tags="china,geopolitics">
@@ -3004,6 +2939,26 @@
             <span class="meta-inline">Chatham House / 2026-11-25</span>
           </li>
           
+          <li data-source="foreignaffairs" data-tags="china,technology,security,trade">
+            <a href="https://www.foreignaffairs.com/china/real-nvidia-scandal-kilcrease-chilukuri" target="_blank" rel="noopener"><span class="t-en">The Real Nvidia Scandal</span><span class="t-zh" lang="zh-Hans">英伟达丑闻的真相：中国如何钻了国家安全的大漏洞</span></a>
+            <span class="meta-inline">Foreign Affairs / 2026-11-24</span>
+          </li>
+          
+          <li data-source="carnegie" data-tags="china,technology,development">
+            <a href="https://carnegieendowment.org/research/2026/11/china-and-the-united-states-are-running-different-ai-races-in-africa" target="_blank" rel="noopener"><span class="t-en">China and the United States Are Running Different AI Races in Africa</span><span class="t-zh" lang="zh-Hans">中美在非洲展开两种不同的AI竞争</span></a>
+            <span class="meta-inline">Carnegie Endowment / 2026-11-24</span>
+          </li>
+          
+          <li data-source="atlanticcouncil" data-tags="china,technology,trade">
+            <a href="https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning" target="_blank" rel="noopener"><span class="t-en">Huang is back at Nvidia. But the fight over who controls chip exports is just beginning.</span><span class="t-zh" lang="zh-Hans">黄仁勋重掌英伟达，芯片出口管制主导权之争才刚开始</span></a>
+            <span class="meta-inline">Atlantic Council / 2026-11-24</span>
+          </li>
+          
+          <li data-source="atlanticcouncil" data-tags="china,sanctions,trade,security">
+            <a href="https://www.atlanticcouncil.org/dispatches/what-congress-can-do-about-chinas-support-for-russias-war" target="_blank" rel="noopener"><span class="t-en">What Congress can do about China’s support for Russia’s war</span><span class="t-zh" lang="zh-Hans">美国国会如何应对中国企业支持俄罗斯战争</span></a>
+            <span class="meta-inline">Atlantic Council / 2026-11-24</span>
+          </li>
+          
           <li data-source="atlanticcouncil" data-tags="china,technology,trade,finance">
             <a href="https://www.atlanticcouncil.org/blogs/geotech-cues/to-compete-with-china-on-technology-the-united-states-must-address-data-and-trust-deficits" target="_blank" rel="noopener"><span class="t-en">To compete with China on technology, the United States must address data and trust deficits</span><span class="t-zh" lang="zh-Hans">美国要在科技上与中国竞争，须补齐数据和信任短板</span></a>
             <span class="meta-inline">Atlantic Council / 2026-11-24</span>
@@ -3054,6 +3009,11 @@
             <span class="meta-inline">Foreign Policy / 2026-11-24</span>
           </li>
           
+          <li data-source="lowy" data-tags="industrial-policy,trade,energy-climate">
+            <a href="https://www.lowyinstitute.org/the-interpreter/australia-s-next-critical-mineral-step-is-metallisation" target="_blank" rel="noopener"><span class="t-en">Australia’s next critical mineral step is metallisation</span><span class="t-zh" lang="zh-Hans">澳大利亚关键矿产的下一步是金属化</span></a>
+            <span class="meta-inline">Lowy Institute / 2026-11-24</span>
+          </li>
+          
           <li data-source="atlanticcouncil" data-tags="security,technology,trade">
             <a href="https://www.atlanticcouncil.org/dispatches/the-coast-guard-offers-a-model-for-defending-us-critical-infrastructure-against-cyberattacks" target="_blank" rel="noopener"><span class="t-en">The Coast Guard offers a model for defending US critical infrastructure against cyberattacks</span><span class="t-zh" lang="zh-Hans">美国海岸警卫队为关键基础设施网络防护提供范例</span></a>
             <span class="meta-inline">Atlantic Council / 2026-11-24</span>
@@ -3087,6 +3047,11 @@
           <li data-source="lowy" data-tags="technology,security">
             <a href="https://www.lowyinstitute.org/the-interpreter/india-s-voter-rolls-microsoft-s-outage-why-software-should-bug-you" target="_blank" rel="noopener"><span class="t-en">India’s voter rolls, Microsoft’s outage: why software should bug you</span><span class="t-zh" lang="zh-Hans">从印度选民名册到微软宕机：老旧软件的隐患</span></a>
             <span class="meta-inline">Lowy Institute / 2026-11-24</span>
+          </li>
+          
+          <li data-source="brookings" data-tags="tax,labor">
+            <a href="https://www.brookings.edu/articles/rebuilding-the-road-to-public-service-employees-perspectives-on-motivation-and-mission-at-the-irs" target="_blank" rel="noopener"><span class="t-en">Rebuilding the road to public service: Employees’ perspectives on motivation and mission at the IRS</span><span class="t-zh" lang="zh-Hans">重建公共服务队伍：美国国税局员工谈职业动力与使命</span></a>
+            <span class="meta-inline">Brookings / 2026-11-24</span>
           </li>
           
           <li data-source="taxfoundation" data-tags="tax">

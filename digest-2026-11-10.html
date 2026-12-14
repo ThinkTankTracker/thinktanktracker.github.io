@@ -312,6 +312,9 @@
                      padding: 1px 6px; color: var(--muted);
                      letter-spacing: .04em; }
   .summary { font-size: 13.5px; color: var(--soft); max-width: 620px; }
+  /* why this one leads the issue: the ranker's one line, above the summary */
+  .why { font-size: 14px; font-weight: 500; color: var(--star); max-width: 620px;
+         margin: 0 0 6px; }
   .summary.pending { color: var(--muted); font-style: italic; }
   .tags { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
   .tag { font: 10.5px var(--mono); color: var(--muted); border: 1px solid var(--line);
@@ -560,12 +563,12 @@
         <a class="jump-row" href="#sec-1" data-jump="1"
            title="China Economy &amp; Politics" data-title-zh="中国经济与政治">
           <span class="name"><span class="t-en">China</span><span class="t-zh">中国</span></span>
-          <span class="n">41</span></a>
+          <span class="n">42</span></a>
         
         <a class="jump-row" href="#sec-2" data-jump="2"
            title="Trade, Tariffs &amp; Industrial Policy" data-title-zh="贸易、关税与产业政策">
           <span class="name"><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
-          <span class="n">22</span></a>
+          <span class="n">21</span></a>
         
         <a class="jump-row" href="#sec-3" data-jump="3"
            title="Tech &amp; Digital Policy" data-title-zh="科技与数字政策">
@@ -892,6 +895,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Under Lagarde the ECB built climate into its analysis, adopting the premise that transition risks affect output, investment and prices, and into its operations through a climate tilt of corporate bond purchases from 2022 and a collateral climate factor from July 2025. With Lagarde leaving on 7 February 2027 and several executive board terms expiring, successors may deprioritise climate, which the piece says would be a mistake since climate shocks are monetary risks.</p><p class="summary t-zh" lang="zh-Hans">拉加德任内，欧洲央行把气候纳入分析框架，认为转型风险会影响产出、投资和价格，并在操作层面自2022年起向气候表现较好的企业债倾斜购债，2025年7月又引入抵押品气候因子。拉加德将于2027年2月7日卸任，多名执行董事会成员任期也将届满，继任者可能弱化气候议题；文章认为这是错误的，因为气候冲击就是货币政策风险。</p>
         
         
@@ -914,6 +918,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">El Niño is already causing floods in the American Southwest, downpours in South America and drought in Southeast Asia, and its full force is yet to come. It is hitting agricultural production in a global economy already strained by the Iran war and months of trade turmoil, raising the risk of further economic and food-price pain.</p><p class="summary t-zh" lang="zh-Hans">厄尔尼诺已在美国西南部引发洪水，在南美造成持续暴雨，在东南亚带来干旱，真正的冲击尚未到来。它正冲击农业生产，而全球经济本已受伊朗战争和数月贸易动荡拖累，经济和粮价压力可能进一步加大。</p>
         
         
@@ -922,68 +927,25 @@
       </article>
       
       <article class="item hi"
-               data-source="aei" data-tags="china,trade,us-politics">
+               data-source="csis" data-tags="trade,technology,security">
         
-        <h3><a href="https://www.aei.org/foreign-and-defense-policy/last-chance-for-republicans-on-china" target="_blank" rel="noopener"><span class="t-en">Last Chance for Republicans on China</span><span class="t-zh" lang="zh-Hans">共和党对华立法的最后机会</span></a></h3>
-        <div class="title-orig t-zh">Last Chance for Republicans on China</div>
-        
-        <div class="meta">
-          <span class="src">AEI</span>
-          <span class="sep">/</span><span>2026-11-09</span>
-          <span class="sep">/</span><span>Derek Scissors</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
-          
-          
-        </div>
-        
-        <p class="summary t-en">Republicans should pass serious China legislation before Congress changes hands, centered on supply chains and limits on presidential discretion. China is failing on conventional macro terms (real Q3 growth likely below 3 percent, rising debt, shrinking workforce), but Xi Jinping is pursuing strategic leverage by reducing foreign leverage over China and raising China&#39;s leverage over rivals through control of key components.</p><p class="summary t-zh" lang="zh-Hans">共和党应在国会易手之前通过实质性的对华立法，重点放在供应链并限制总统的自由裁量权。按常规宏观标准看中国正在失速（第三季度实际增速可能低于3%，债务上升，劳动力萎缩），但习近平追求的是战略杠杆：降低外国对华的牵制，同时通过掌控关键零部件提升对竞争对手的影响力。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="aei" data-tags="china,development,emerging-markets">
-        
-        <h3><a href="https://www.aei.org/research-products/report/china-in-sub-saharan-africa-some-facts-about-investing-and-building" target="_blank" rel="noopener"><span class="t-en">China in Sub-Saharan Africa: Some Facts About Investing and Building</span><span class="t-zh" lang="zh-Hans">中国在撒哈拉以南非洲：投资与建设的若干事实</span></a></h3>
-        <div class="title-orig t-zh">China in Sub-Saharan Africa: Some Facts About Investing and Building</div>
+        <h3><a href="https://www.csis.org/analysis/mind-gap-keeping-export-compliance-within-reach-bis-focuses-enforcement" target="_blank" rel="noopener"><span class="t-en">Mind the Gap: Keeping Export Compliance Within Reach as BIS Focuses on Enforcement</span><span class="t-zh" lang="zh-Hans">弥合差距：在BIS聚焦执法之际让出口合规可行</span></a></h3>
+        <div class="title-orig t-zh">Mind the Gap: Keeping Export Compliance Within Reach as BIS Focuses on Enforcement</div>
         
         <div class="meta">
-          <span class="src">AEI</span>
+          <span class="src">CSIS</span>
           <span class="sep">/</span><span>2026-11-09</span>
-          <span class="sep">/</span><span>Ian Jones, Derek Scissors</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
+          <span class="sep">/</span><span>Kate Koren, Kevin Kurland, Joshua Massey +1</span>
+          <span class="sep">/</span><span><span class="t-en">Trade</span><span class="t-zh">贸易</span></span>
           
-          
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
-        <p class="summary t-en">China&#39;s engagement in sub-Saharan Africa has shifted from building to buying: construction peaked in the mid-2010s and declined, while investment, led by metals, now rivals it in value. Investment follows minerals while construction follows population growth, state-owned enterprises dominate both, and a few recent investment losses may signal a move into ownership stakes once seen as too risky.</p><p class="summary t-zh" lang="zh-Hans">中国在撒哈拉以南非洲的角色已从“建”转向“买”：工程承包在2010年代中期见顶后下滑，而以金属为主的投资如今在规模上与之相当。投资跟着矿产走，工程跟着人口走，国有企业在两类业务中均居主导，近期几起投资亏损或预示中国将转向此前被视为风险过高的股权持有。</p>
+        
+        <p class="summary t-en">BIS is shifting from proactive industry engagement to enforcement, shifting day-to-day export control compliance burden onto companies and widening a knowledge gap that hits small and medium-sized firms hardest. The authors propose four steps to keep compliance manageable so controls advance national security without impairing US technology leadership or legitimate commerce.</p><p class="summary t-zh" lang="zh-Hans">美国商务部工业与安全局（BIS）正从主动与业界沟通转向强化执法，将出口管制合规的日常负担转嫁给企业，使知识鸿沟扩大，中小企业受冲击最大。作者提出四项措施，使合规负担可控，让出口管制既服务国家安全，又不损害美国技术领先地位和正当商业往来。</p>
         
         
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="development" role="button" tabindex="0">#development</span><span class="tag" data-tag="emerging-markets" role="button" tabindex="0">#emerging-markets</span></div>
-        
-      </article>
-      
-      <article class="item hi"
-               data-source="bruegel" data-tags="china,trade,us-politics">
-        
-        <h3><a href="https://www.bruegel.org/opinion-piece/americas-blue-wave-spells-trouble-us-china-truce" target="_blank" rel="noopener"><span class="t-en">America&#39;s &#39;Blue Wave&#39; spells trouble for the US-China truce</span><span class="t-zh" lang="zh-Hans">美国“蓝色浪潮”给中美休战添变数</span></a></h3>
-        <div class="title-orig t-zh">America&#39;s &#39;Blue Wave&#39; spells trouble for the US-China truce</div>
-        
-        <div class="meta">
-          <span class="src">Bruegel</span>
-          <span class="sep">/</span><span>2026-11-09</span>
-          <span class="sep">/</span><span>Alicia García-Herrero</span>
-          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
-          
-          
-        </div>
-        
-        <p class="summary t-en">The Democratic wave in the US midterms threatens the fragile US-China trade truce, with the new political balance in Washington complicating its durability.</p><p class="summary t-zh" lang="zh-Hans">美国中期选举中民主党的大胜给脆弱的中美贸易休战带来变数，华盛顿新的政治格局使这一休战能否持续更难预料。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
+        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="technology" role="button" tabindex="0">#technology</span><span class="tag" data-tag="security" role="button" tabindex="0">#security</span></div>
         
       </article>
       
@@ -1001,6 +963,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">China&#39;s currency is undervalued by around 20 percent in real effective terms, and China&#39;s trade surplus relative to world output already exceeds its China Shock peak of the 2000s and keeps rising. Chinese officials&#39; denial of a link between the currency and the surplus repeats their 2006-07 arguments, which the data rejected then and now. Rebalancing requires much more Chinese consumption through social safety net reform, greater market access for foreign firms, and a substantial appreciation that policymakers must actively support.</p><p class="summary t-zh" lang="zh-Hans">按实际有效汇率计算，人民币被低估约20%，中国贸易顺差占世界经济的比重已超过2000年代“中国冲击”时期的峰值且仍在上升。中国官员否认汇率与顺差有关，重复了2006至2007年的论调，数据当时和现在都不支持这一说法。再平衡需要通过社会保障改革大幅提高消费、让外国企业更容易进入中国市场，并需要政策层积极支持人民币大幅升值。</p>
         
@@ -1024,6 +987,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">A simulation with the Federal Reserve&#39;s FRB/US model finds the data center buildout alone has raised US GDP by only about 0.3 percent, because most of the investment is imported. Together with the accompanying stock market boom, it has lifted GDP about 0.6 percent and cut unemployment about 0.3 percentage point, so a fall in equities could erase much of the growth. Productivity gains from AI are so far small and debatable.</p><p class="summary t-zh" lang="zh-Hans">利用美联储的FRB/US模型模拟发现，数据中心建设本身仅使美国GDP提高约0.3%，因为大部分投资来自进口。加上随之而来的股市繁荣，GDP共提高约0.6%，失业率降低约0.3个百分点，若股市涨幅消失，大部分增长可能随之消失。AI带来的生产率提升目前规模较小，且存在争议。</p>
         
         
@@ -1031,35 +995,6 @@
         
       </article>
       
-      <article class="item hi"
-               data-source="cato" data-tags="fiscal,us-politics">
-        
-        <h3><a href="https://www.cato.org/blog/lame-duck-choice-shortcuts-or-responsibility" target="_blank" rel="noopener"><span class="t-en">The Lame-Duck Choice: Shortcuts or Responsibility</span><span class="t-zh" lang="zh-Hans">跛脚鸭会期的抉择：走捷径还是担责任</span></a></h3>
-        <div class="title-orig t-zh">The Lame-Duck Choice: Shortcuts or Responsibility</div>
-        
-        <div class="meta">
-          <span class="src">Cato Institute</span>
-          <span class="sep">/</span><span>2026-11-09</span>
-          <span class="sep">/</span><span>David Ditch</span>
-          <span class="sep">/</span><span><span class="t-en">US Macro</span><span class="t-zh">美国宏观</span></span>
-          
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
-        </div>
-        
-        <p class="summary t-en">Republicans face repeated choices during the lame-duck session between political shortcuts and fiscal responsibility, and should shrink deficits rather than add to them.</p><p class="summary t-zh" lang="zh-Hans">共和党在跛脚鸭会期内将多次面临在政治捷径与财政责任之间的选择，应当缩减而非扩大赤字。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
-        
-      </article>
-      
-      </section>
-      
-
-      
-      <section data-sec="1" id="sec-1">
-        <h2 class="section-h"><span class="t-en">China Economy &amp; Politics</span><span class="t-zh">中国经济与政治</span> <span class="cnt">41</span></h2>
-        
       <article class="item hi"
                data-source="hudson" data-tags="china,europe,finance,geopolitics">
         
@@ -1070,10 +1005,11 @@
           <span class="src">Hudson Institute</span>
           <span class="sep">/</span><span>2026-11-09</span>
           <span class="sep">/</span><span>Peter Rough, Jan Růžiĉka</span>
-          
+          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Europe screens who owns its assets but not who finances them, even as Chinese FDI in Europe rose 67 percent to 16.8 billion euros in 2025 and China&#39;s goods surplus with Europe reached about 360 billion euros. The report proposes extending EU screening to credit and vendor finance on critical infrastructure and creating a transatlantic strategic capital facility, with US DFC participation, to fund de-risking and replacement of high-risk vendor equipment.</p><p class="summary t-zh" lang="zh-Hans">欧洲审查资产归谁所有，却不审查由谁出资：2025年中国对欧直接投资增长67%至168亿欧元，中国对欧货物贸易顺差约3600亿欧元。报告建议把欧盟审查框架扩展到关键基础设施的信贷和供应商融资，并设立有美国国际开发金融公司（DFC）参与的跨大西洋战略资本机制，为去风险和替换高风险供应商设备融资。</p>
         
@@ -1092,15 +1028,115 @@
           <span class="src">CSET</span>
           <span class="sep">/</span><span>2026-11-09</span>
           <span class="sep">/</span><span>Emily Tavenner</span>
-          
+          <span class="sep">/</span><span><span class="t-en">China</span><span class="t-zh">中国</span></span>
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">The US leads in frontier models, semiconductors and computing, but China conceives of general AI more broadly, stressing robotics, embodiment and brain-inspired systems, and brings engineering capacity, electrical infrastructure and large-scale physical deployment. Treating AI competition as one LLM race may miss which advantages count if a different technological route proves more productive; a forthcoming CSET report develops the comparison.</p><p class="summary t-zh" lang="zh-Hans">美国在前沿模型、半导体和算力上领先，而中国对通用人工智能的理解更宽，强调机器人、具身智能和类脑系统，并拥有工程能力、电力基础设施和大规模物理部署能力。若把AI竞争只看作大语言模型竞赛，可能忽略另一条技术路线胜出时哪些优势更关键。CSET即将发布的报告将展开比较。</p>
         
         
         <div class="tags"><span class="tag" data-tag="technology" role="button" tabindex="0">#technology</span><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="geopolitics" role="button" tabindex="0">#geopolitics</span></div>
+        
+      </article>
+      
+      <article class="item hi"
+               data-source="cato" data-tags="fiscal,us-politics">
+        
+        <h3><a href="https://www.cato.org/blog/lame-duck-choice-shortcuts-or-responsibility" target="_blank" rel="noopener"><span class="t-en">The Lame-Duck Choice: Shortcuts or Responsibility</span><span class="t-zh" lang="zh-Hans">跛脚鸭会期的抉择：走捷径还是担责任</span></a></h3>
+        <div class="title-orig t-zh">The Lame-Duck Choice: Shortcuts or Responsibility</div>
+        
+        <div class="meta">
+          <span class="src">Cato Institute</span>
+          <span class="sep">/</span><span>2026-11-09</span>
+          <span class="sep">/</span><span>David Ditch</span>
+          <span class="sep">/</span><span><span class="t-en">US Macro</span><span class="t-zh">美国宏观</span></span>
+          
+          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
+        </div>
+        
+        
+        <p class="summary t-en">Republicans face repeated choices during the lame-duck session between political shortcuts and fiscal responsibility, and should shrink deficits rather than add to them.</p><p class="summary t-zh" lang="zh-Hans">共和党在跛脚鸭会期内将多次面临在政治捷径与财政责任之间的选择，应当缩减而非扩大赤字。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="fiscal" role="button" tabindex="0">#fiscal</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
+        
+      </article>
+      
+      </section>
+      
+
+      
+      <section data-sec="1" id="sec-1">
+        <h2 class="section-h"><span class="t-en">China Economy &amp; Politics</span><span class="t-zh">中国经济与政治</span> <span class="cnt">42</span></h2>
+        
+      <article class="item hi"
+               data-source="aei" data-tags="china,trade,us-politics">
+        
+        <h3><a href="https://www.aei.org/foreign-and-defense-policy/last-chance-for-republicans-on-china" target="_blank" rel="noopener"><span class="t-en">Last Chance for Republicans on China</span><span class="t-zh" lang="zh-Hans">共和党对华立法的最后机会</span></a></h3>
+        <div class="title-orig t-zh">Last Chance for Republicans on China</div>
+        
+        <div class="meta">
+          <span class="src">AEI</span>
+          <span class="sep">/</span><span>2026-11-09</span>
+          <span class="sep">/</span><span>Derek Scissors</span>
+          
+          
+          
+        </div>
+        
+        
+        <p class="summary t-en">Republicans should pass serious China legislation before Congress changes hands, centered on supply chains and limits on presidential discretion. China is failing on conventional macro terms (real Q3 growth likely below 3 percent, rising debt, shrinking workforce), but Xi Jinping is pursuing strategic leverage by reducing foreign leverage over China and raising China&#39;s leverage over rivals through control of key components.</p><p class="summary t-zh" lang="zh-Hans">共和党应在国会易手之前通过实质性的对华立法，重点放在供应链并限制总统的自由裁量权。按常规宏观标准看中国正在失速（第三季度实际增速可能低于3%，债务上升，劳动力萎缩），但习近平追求的是战略杠杆：降低外国对华的牵制，同时通过掌控关键零部件提升对竞争对手的影响力。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
+        
+      </article>
+      
+      <article class="item hi"
+               data-source="aei" data-tags="china,development,emerging-markets">
+        
+        <h3><a href="https://www.aei.org/research-products/report/china-in-sub-saharan-africa-some-facts-about-investing-and-building" target="_blank" rel="noopener"><span class="t-en">China in Sub-Saharan Africa: Some Facts About Investing and Building</span><span class="t-zh" lang="zh-Hans">中国在撒哈拉以南非洲：投资与建设的若干事实</span></a></h3>
+        <div class="title-orig t-zh">China in Sub-Saharan Africa: Some Facts About Investing and Building</div>
+        
+        <div class="meta">
+          <span class="src">AEI</span>
+          <span class="sep">/</span><span>2026-11-09</span>
+          <span class="sep">/</span><span>Ian Jones, Derek Scissors</span>
+          
+          
+          
+        </div>
+        
+        
+        <p class="summary t-en">China&#39;s engagement in sub-Saharan Africa has shifted from building to buying: construction peaked in the mid-2010s and declined, while investment, led by metals, now rivals it in value. Investment follows minerals while construction follows population growth, state-owned enterprises dominate both, and a few recent investment losses may signal a move into ownership stakes once seen as too risky.</p><p class="summary t-zh" lang="zh-Hans">中国在撒哈拉以南非洲的角色已从“建”转向“买”：工程承包在2010年代中期见顶后下滑，而以金属为主的投资如今在规模上与之相当。投资跟着矿产走，工程跟着人口走，国有企业在两类业务中均居主导，近期几起投资亏损或预示中国将转向此前被视为风险过高的股权持有。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="development" role="button" tabindex="0">#development</span><span class="tag" data-tag="emerging-markets" role="button" tabindex="0">#emerging-markets</span></div>
+        
+      </article>
+      
+      <article class="item hi"
+               data-source="bruegel" data-tags="china,trade,us-politics">
+        
+        <h3><a href="https://www.bruegel.org/opinion-piece/americas-blue-wave-spells-trouble-us-china-truce" target="_blank" rel="noopener"><span class="t-en">America&#39;s &#39;Blue Wave&#39; spells trouble for the US-China truce</span><span class="t-zh" lang="zh-Hans">美国“蓝色浪潮”给中美休战添变数</span></a></h3>
+        <div class="title-orig t-zh">America&#39;s &#39;Blue Wave&#39; spells trouble for the US-China truce</div>
+        
+        <div class="meta">
+          <span class="src">Bruegel</span>
+          <span class="sep">/</span><span>2026-11-09</span>
+          <span class="sep">/</span><span>Alicia García-Herrero</span>
+          
+          
+          
+        </div>
+        
+        
+        <p class="summary t-en">The Democratic wave in the US midterms threatens the fragile US-China trade truce, with the new political balance in Washington complicating its durability.</p><p class="summary t-zh" lang="zh-Hans">美国中期选举中民主党的大胜给脆弱的中美贸易休战带来变数，华盛顿新的政治格局使这一休战能否持续更难预料。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
         
       </article>
       
@@ -1118,6 +1154,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The US leads China in AI overall, with data centres holding nearly 40 times China&#39;s compute and AI chips 31 times, and top US models ahead by roughly six to nine months, though the gap is narrowing. China leads production of 30 of 60 critical minerals versus eight for the US and accounts for 78 per cent of US-China open model downloads, but US models draw over 90 per cent of web traffic and 80 per cent of app use. Neither power is widely trusted to regulate AI, leaving room for middle powers like Australia.</p><p class="summary t-zh" lang="zh-Hans">美国在人工智能领域整体领先：美国数据中心的算力接近中国的40倍，AI芯片为31倍，顶级模型领先中国约六至九个月，但差距在缩小。中国在60种关键矿产中主导30种的生产（美国为8种），开源模型占中美模型下载量的78%，但美国模型占据超过90%的网页流量和80%以上的应用使用。两国都难获广泛信任来监管AI，为澳大利亚等中等强国留出空间。</p>
         
@@ -1141,6 +1178,7 @@
           
         </div>
         
+        
         <p class="summary t-en">China lacks a macroeconomic strategy capable of correcting the persistent gap between weak domestic demand and large external surpluses, according to Pisani-Ferry.</p><p class="summary t-zh" lang="zh-Hans">皮萨尼-费里认为，中国缺乏能够纠正内需疲弱与外部顺差长期并存这一失衡的宏观经济战略。</p>
         
         
@@ -1162,6 +1200,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Voters&#39; affordability concerns should push the administration to adjust its economic policy, but Trump is likely to hold firm on tariffs. Even so, tariffs can be used more strategically and in coordination with partners rather than against them.</p><p class="summary t-zh" lang="zh-Hans">选民对物价的不满应促使政府调整经济政策，但特朗普很可能在关税问题上不松口。即便如此，关税仍可用得更有策略，并与伙伴国协调而非对抗。</p>
         
@@ -1185,6 +1224,7 @@
           
         </div>
         
+        
         <p class="summary t-en">European firms, especially German carmakers, chemicals and suppliers, are localizing more of their value chains in China while cutting jobs at home (Bosch 22,000, ZF 14,000, VW 50,000). This undermines EU de-risking, and the author urges mandatory screening of outbound investment in more sectors and conditioning public funds on keeping R&amp;D and capacity in Europe.</p><p class="summary t-zh" lang="zh-Hans">欧洲企业尤其是德国车企、化工企业和零部件供应商正把更多价值链环节迁往中国，同时在国内裁员（博世2.2万人、采埃孚1.4万人、大众5万人）。这削弱了欧盟的去风险努力，作者呼吁将对外投资审查改为强制并扩大行业范围，并把公共资金与在欧洲保留研发和产能挂钩。</p>
         
         
@@ -1206,6 +1246,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Beijing has correctly diagnosed its core problems: overreliance on investment and exports and chronically weak household consumption, which also drive trade friction with other economies. Yet the leadership has not made the major changes needed, and economists warn that slower growth and cascading trade conflicts lie ahead. The authors, both at Rhodium Group, describe a leadership that acknowledges failure while maintaining its theory of success.</p><p class="summary t-zh" lang="zh-Hans">中国领导层对核心问题的诊断是正确的：经济过度依赖投资和出口，居民消费长期疲弱，这也引发与其他经济体的贸易摩擦。但决策层并未推出所需的重大改革，经济学家警告增长将持续放缓、贸易冲突不断蔓延。作者来自荣鼎咨询，指出北京一边承认问题、一边坚持自己的成功理论。</p>
         
@@ -1229,6 +1270,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The Democratic rout in the midterms will modestly constrain US conduct abroad: Congress is likely to resist a sustained Gulf deployment against Iran and reassert authority over tariffs, though tariffs probably stay for now. Ukraine will not get more aid given bipartisan consensus that Europe should pay its own way, and congressional wariness of China and Russia persists. Russia and China will brace for a cooler US while probing for weakness.</p><p class="summary t-zh" lang="zh-Hans">民主党在中期选举中的大胜将对美国对外行为形成有限约束：国会可能阻止在海湾地区对伊朗的长期军事部署，并重新主张对关税的权力，但关税短期内多半保留。两党对欧洲应自负防务已有共识，乌克兰不会因此获得更多援助，国会对中俄的警惕也将持续。俄罗斯和中国将为美国变冷做好准备，同时试探其弱点。</p>
         
         
@@ -1251,6 +1293,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Chinese companies announced 143 overseas FDI transactions worth $23.1 billion in Q3 2026, a 36% drop from the prior two quarters, with greenfield at 76% of the total ($17.5 billion) and M&amp;A at $5.6 billion, the lowest since Q2 2024. Autos and materials remained the main drivers, led by Gotion&#39;s $1.25 billion stake in Volkswagen&#39;s Valencia battery plant, while new overseas real estate investment hit a 9-year high.</p><p class="summary t-zh" lang="zh-Hans">2026年第三季度，中国企业宣布143笔海外直接投资交易，总额231亿美元，较前两个季度下降36%；绿地投资占76%（175亿美元），并购降至56亿美元，为2024年第二季度以来最低。汽车和材料仍是主要驱动力，其中国轩高科以12.5亿美元收购大众瓦伦西亚电池工厂49%股权最为突出，海外房地产新投资则升至9年来高点。</p>
         
         
@@ -1258,58 +1301,14 @@
         
       </article>
       
-      <article class="item hi"
-               data-source="chathamhouse" data-tags="china,energy-climate,trade,europe">
         
-        <h3><a href="https://www.chathamhouse.org/2026/11/consumer-interest-chinese-made-solar-panels-and-evs-markedly-rises-europe-and-canada-says" target="_blank" rel="noopener"><span class="t-en">Consumer interest in Chinese-made solar panels and EVs markedly rises in Europe and Canada, says Chatham House survey</span><span class="t-zh" lang="zh-Hans">查塔姆研究所调查：欧洲和加拿大消费者对中国制造太阳能电池板和电动车的兴趣明显上升</span></a></h3>
-        <div class="title-orig t-zh">Consumer interest in Chinese-made solar panels and EVs markedly rises in Europe and Canada, says Chatham House survey</div>
-        
-        <div class="meta">
-          <span class="src">Chatham House</span>
-          <span class="sep">/</span><span>2026-11-05</span>
-          <span class="sep">/</span><span>jon.wallace</span>
-          
-          
-          
-        </div>
-        
-        <p class="summary t-en">A GlobeScan survey for Chatham House across 33 countries finds consumer willingness to buy Chinese solar panels and EVs rose markedly in a year: German likelihood of buying a Chinese EV rose 13 points, Canada&#39;s 12, the Netherlands&#39; 9 and the UK&#39;s 7. Fewer consumers also cite cost as a barrier to clean tech. The authors say Europe should avoid choking off clean tech uptake as it tightens trade measures against Chinese imports.</p><p class="summary t-zh" lang="zh-Hans">查塔姆研究所委托环球扫描（GlobeScan）在33个国家开展的调查显示，一年内消费者购买中国太阳能电池板和电动车的意愿明显上升：德国购买中国电动车的可能性上升13个百分点，加拿大上升12个，荷兰上升9个，英国上升7个。认为清洁技术价格过高的消费者也在减少。研究人员指出，欧洲在收紧对华贸易措施时，应避免扼杀清洁技术的普及。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="china" role="button" tabindex="0">#china</span><span class="tag" data-tag="energy-climate" role="button" tabindex="0">#energy-climate</span><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="europe" role="button" tabindex="0">#europe</span></div>
-        
-      </article>
-      
-        
-        <a class="tailmore" href="#tail"><span class="t-en">+ 31 more in also published</span><span class="t-zh">+ 31 条见「更多发布」</span></a>
+        <a class="tailmore" href="#tail"><span class="t-en">+ 32 more in also published</span><span class="t-zh">+ 32 条见「更多发布」</span></a>
         
       </section>
       
       <section data-sec="2" id="sec-2">
-        <h2 class="section-h"><span class="t-en">Trade, Tariffs &amp; Industrial Policy</span><span class="t-zh">贸易、关税与产业政策</span> <span class="cnt">22</span></h2>
+        <h2 class="section-h"><span class="t-en">Trade, Tariffs &amp; Industrial Policy</span><span class="t-zh">贸易、关税与产业政策</span> <span class="cnt">21</span></h2>
         
-      <article class="item hi"
-               data-source="csis" data-tags="trade,technology,security">
-        
-        <h3><a href="https://www.csis.org/analysis/mind-gap-keeping-export-compliance-within-reach-bis-focuses-enforcement" target="_blank" rel="noopener"><span class="t-en">Mind the Gap: Keeping Export Compliance Within Reach as BIS Focuses on Enforcement</span><span class="t-zh" lang="zh-Hans">弥合差距：在BIS聚焦执法之际让出口合规可行</span></a></h3>
-        <div class="title-orig t-zh">Mind the Gap: Keeping Export Compliance Within Reach as BIS Focuses on Enforcement</div>
-        
-        <div class="meta">
-          <span class="src">CSIS</span>
-          <span class="sep">/</span><span>2026-11-09</span>
-          <span class="sep">/</span><span>Kate Koren, Kevin Kurland, Joshua Massey +1</span>
-          
-          
-          <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
-        </div>
-        
-        <p class="summary t-en">BIS is shifting from proactive industry engagement to enforcement, shifting day-to-day export control compliance burden onto companies and widening a knowledge gap that hits small and medium-sized firms hardest. The authors propose four steps to keep compliance manageable so controls advance national security without impairing US technology leadership or legitimate commerce.</p><p class="summary t-zh" lang="zh-Hans">美国商务部工业与安全局（BIS）正从主动与业界沟通转向强化执法，将出口管制合规的日常负担转嫁给企业，使知识鸿沟扩大，中小企业受冲击最大。作者提出四项措施，使合规负担可控，让出口管制既服务国家安全，又不损害美国技术领先地位和正当商业往来。</p>
-        
-        
-        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="technology" role="button" tabindex="0">#technology</span><span class="tag" data-tag="security" role="button" tabindex="0">#security</span></div>
-        
-      </article>
-      
       <article class="item hi"
                data-source="cato" data-tags="trade,us-politics">
         
@@ -1324,6 +1323,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Democrats won the tariff argument in the midterms, and restricting the president&#39;s tariff authority is sound on political and policy grounds. They should take back tariff power from this and future presidents, including Democratic ones, since a Congress that objects only when the other party imposes tariffs fails its constituents and the Constitution.</p><p class="summary t-zh" lang="zh-Hans">民主党在中期选举中赢得了关税之争，限制总统的关税权力在政治和政策上都站得住脚。民主党应从本届及未来所有总统（包括民主党总统）手中收回关税权力，因为只在对方党派加征关税时才反对的国会，辜负了选民和宪法。</p>
         
@@ -1347,6 +1347,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">The critical minerals crisis was solved by markets, not governments: high prices are themselves the solution, because they signal scarcity and motivate market actors to expand supply and find substitutes. The case argues against government-led intervention in the sector.</p><p class="summary t-zh" lang="zh-Hans">关键矿产“危机”是市场而非政府化解的：高价本身就是解药，它传递稀缺信号，促使市场主体扩大供给、寻找替代。文章反对政府主导的干预。</p>
         
         
@@ -1368,6 +1369,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Global trade rules are stalled: the WTO is hamstrung, regional agreements are being ignored and trust in institutions is eroding. APEC&#39;s 1990s Pathfinder approach, which lets willing members move ahead incrementally, offers Australia a practical way to build trust and momentum at the Shenzhen summit. Open medium-sized economies like Australia have the most to lose when rules fail.</p><p class="summary t-zh" lang="zh-Hans">全球贸易规则陷入停滞：世贸组织动弹不得，区域贸易协定被无视，机构信任不断流失。亚太经合组织上世纪90年代的“探路者”方式允许有意愿的成员逐步推进，可为澳大利亚在深圳峰会上积累信任与动力提供务实路径。澳大利亚这类开放的中等经济体在规则失效时损失最大。</p>
         
@@ -1391,6 +1393,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Democratic gains in the midterms should constrain Trump, lowering the oil risk premium through a likelier negotiated exit from the Iran war and reducing new tariff shocks. Presidential tariff authority and current sectoral duties will stay, but tariff announcements become harder, while China and Russia may find dealings with Trump more constrained.</p><p class="summary t-zh" lang="zh-Hans">民主党在中期选举中的斩获将制约特朗普，伊朗战争通过谈判退出的可能性上升，将压低石油风险溢价，新的关税冲击也会减少。总统的关税权限和现有行业关税仍将保留，但以总统宣布方式加征关税会更难，中俄与特朗普的往来也可能受到更多约束。</p>
         
         
@@ -1412,6 +1415,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">South Korea&#39;s export-led model is losing its enabling conditions: a shrinking workforce, weak capital deepening, productivity gaps, China&#39;s self-sufficiency drive and trade coercion, and US demands for trade rebalancing. The report weighs three currents in the economic security debate, including technological self-reliance through industrial policy, and hedging between China and the US, and identifies ways to strengthen Korea&#39;s position with other market economies.</p><p class="summary t-zh" lang="zh-Hans">韩国出口导向模式赖以成功的条件正在消退：劳动力萎缩、资本深化放缓、生产率差距持续，中国推进自给自足并屡次动用贸易限制手段，美国则以贸易再平衡要求作为市场准入条件。报告梳理了经济安全辩论中的三种思路，包括通过产业政策实现技术自立，以及在中美之间对冲，并提出韩国如何与其他市场经济体共同巩固自身地位。</p>
         
@@ -1435,6 +1439,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The Democratic wave left trade-committee leadership largely intact, with six Republicans leaving the Senate Finance Committee and Democrats gaining seats as the majority; Sherrod Brown&#39;s return is a wildcard over seniority. The column assesses how Democratic majorities in both chambers might approach trade policy in the next Congress.</p><p class="summary t-zh" lang="zh-Hans">民主党大胜之后，国会贸易相关委员会的领导层基本保持不变，参议院财政委员会有六名共和党人离任，民主党作为多数党将增加席位，谢罗德·布朗回归后的资历安排是一个变数。文章分析了两院民主党多数派在下届国会可能如何处理贸易政策。</p>
         
         
@@ -1456,6 +1461,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">US concessions secured from Vietnam in services and investment may also benefit European, Australian, and Japanese firms through Vietnam’s other trade agreements. Most-favored-nation provisions in its EFTA deal and commitments under the CPTPP could dilute the commercial exclusivity of Washington’s negotiating gains, although the US-Vietnam text has not been published.</p><p class="summary t-zh" lang="zh-Hans">美国从越南争取到的服务业和投资开放待遇，可能通过越南其他贸易协定惠及欧洲、澳大利亚和日本企业。越南与欧洲自由贸易联盟的协定及《全面与进步跨太平洋伙伴关系协定》（CPTPP）中的相关条款，可能削弱美国谈判成果的独占性，但美越协议文本尚未公布。</p>
         
@@ -1479,6 +1485,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The US G20 presidency has narrowed the agenda to regulation, affordable energy, technology, and reciprocal trade, securing some tangible outcomes. A tighter agenda can address institutional overreach, but objections from China and disputes with South Africa leave its contribution to effective international economic cooperation uncertain.</p><p class="summary t-zh" lang="zh-Hans">美国担任G20主席国后，将议程收窄至监管、可负担能源、技术创新和对等贸易，并取得了一些具体成果。精简议程有助于缓解议题过度扩张，但中国的反对意见及与南非的分歧，使这一做法能否提升国际经济合作成效仍存疑问。</p>
         
         
@@ -1501,6 +1508,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Democrats won both chambers amid the Iran war and concerns over tariffs and the cost of living, producing divided government with a Republican White House. Nine CFR experts expect the new Congress to focus on affordability and challenge the administration over the war, but without a veto-proof majority it cannot reverse Trump&#39;s tariffs or his Ukraine and European policy, though it controls the purse and key nominations.</p><p class="summary t-zh" lang="zh-Hans">在伊朗战争以及对关税和生活成本的担忧之下，民主党赢得两院，形成与共和党白宫并存的分裂政府。外交关系委员会九位专家预计，新国会将聚焦民生并就战争问题挑战政府，但由于缺乏足以推翻否决的多数，无法扭转特朗普的关税政策及其对乌克兰和欧洲的立场，不过国会掌握预算权和关键人事任命权。</p>
         
         
@@ -1508,8 +1516,31 @@
         
       </article>
       
+      <article class="item hi"
+               data-source="foreignpolicy" data-tags="trade,us-politics">
         
-        <a class="tailmore" href="#tail"><span class="t-en">+ 12 more in also published</span><span class="t-zh">+ 12 条见「更多发布」</span></a>
+        <h3><a href="https://foreignpolicy.com/2026/11/04/midterms-democrats-trump-tariffs-trade-war-congress" target="_blank" rel="noopener"><span class="t-en">Trump’s Next Trade War Could Be With Congress</span><span class="t-zh" lang="zh-Hans">特朗普的下一场贸易战或将对准国会</span></a></h3>
+        <div class="title-orig t-zh">Trump’s Next Trade War Could Be With Congress</div>
+        
+        <div class="meta">
+          <span class="src">Foreign Policy</span>
+          <span class="sep">/</span><span>2026-11-04</span>
+          <span class="sep">/</span><span>Keith Johnson</span>
+          
+          
+          
+        </div>
+        
+        
+        <p class="summary t-en">Unpopular tariffs were a major driver of the Democratic midterm sweep, with about two-thirds of voters saying they were hurt economically and inflation the top concern. The new Congress is likely to make tariffs and trade a central battleground as lawmakers try to claw back trade authority from the president.</p><p class="summary t-zh" lang="zh-Hans">关税不得人心是民主党在中期选举中大胜的重要原因，约三分之二的选民称自己因关税受损，通胀是首要关切。新一届国会很可能把关税与贸易变成核心战场，议员们将设法从总统手中收回贸易权力。</p>
+        
+        
+        <div class="tags"><span class="tag" data-tag="trade" role="button" tabindex="0">#trade</span><span class="tag" data-tag="us-politics" role="button" tabindex="0">#us-politics</span></div>
+        
+      </article>
+      
+        
+        <a class="tailmore" href="#tail"><span class="t-en">+ 11 more in also published</span><span class="t-zh">+ 11 条见「更多发布」</span></a>
         
       </section>
       
@@ -1530,6 +1561,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">AI-exposed stocks sold off after the midterms as local ballot measures restricting data centers passed and anti-data-center Democrats won; the S&amp;P 500 fell 4.36 percent and the Nasdaq 5.52 percent, the worst day since April 2025&#39;s tariff announcements. The strength of the economy and the drivers of the selling will determine what follows.</p><p class="summary t-zh" lang="zh-Hans">中期选举后，多州限制数据中心的地方公投获得通过，反对数据中心扩张的民主党候选人获胜，人工智能相关股票遭到抛售；标普500指数下跌4.36%，纳斯达克下跌5.52%，为2025年4月关税公布以来最大单日跌幅。后市走向取决于经济的强度和抛售的成因。</p>
         
@@ -1553,6 +1585,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Stocks in Europe and Asia fell on Friday after a Wall Street sell-off, as investors feared the Democratic midterm gains would bring tighter regulation of AI and data centers.</p><p class="summary t-zh" lang="zh-Hans">华尔街抛售后，欧洲和亚洲股市周五下挫，投资者担心民主党在中期选举中的胜利将带来对人工智能和数据中心更严格的监管。</p>
         
         
@@ -1574,6 +1607,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Individual income and payroll taxes supply roughly 85 percent of federal receipts, so an AI-driven shift of income from labor to capital could erode revenue just as demand for aid to displaced workers grows. The paper compares five AI-specific tax proposals, aimed at points from compute used for training to model profits, on objectives, revenue potential, economic costs and administrability. It notes that these goals do not strictly require an AI-specific tax; reforming capital income taxation or adopting a broad consumption tax could serve them.</p><p class="summary t-zh" lang="zh-Hans">个人所得税和工薪税约占联邦税收的85%，若人工智能使收入从劳动转向资本，联邦收入可能受到侵蚀，而援助失业工人的支出需求却在增加。报告比较了五种针对人工智能的征税方案，征税环节从模型训练所用算力到模型产生的利润不等，并从目标、潜在收入、经济成本和征管难度加以评估。报告指出，实现这些目标未必需要专门针对人工智能的税种，改革资本所得税或开征广泛的消费税同样可行。</p>
         
@@ -1597,6 +1631,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">The Seventh Circuit&#39;s decision in United States v. Anderegg, on prosecuting possession of obscene AI-generated child sexual abuse material that depicts no real child, exposes an aging Supreme Court precedent on the First Amendment. The concurring judge asked the Supreme Court for guidance, and the piece argues the Court should clarify or modify obscenity and virtual CSAM principles for the generative AI era.</p><p class="summary t-zh" lang="zh-Hans">第七巡回上诉法院在“美国诉安德雷格案”中审理了持有完全由生成式AI制作、不涉及真实儿童的淫秽儿童性虐待材料的追诉问题，暴露出最高法院一项涉及第一修正案的旧判例已显过时。撰文者认为，应由最高法院针对生成式AI时代的淫秽及虚拟儿童性虐待材料原则作出澄清或修正。</p>
         
         
@@ -1618,6 +1653,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Voters weighed 47 ballot measures on data centers this year and, with one exception in tiny Harwood, North Dakota, mostly sided with restricting construction. That hostility, together with Senator Sanders&#39;s call for a national moratorium, clashes with the incoming Democratic majority&#39;s plan to fund expanded benefits with new tax revenue from data centers.</p><p class="summary t-zh" lang="zh-Hans">今年选民就数据中心表决了47项公投议案，除北达科他州小镇哈伍德一例外，大多支持限制建设。这种敌意，加上参议员桑德斯呼吁在全国暂停建设数据中心，与即将掌权的民主党多数派打算靠数据中心新增税收为扩大福利提供资金的计划相冲突。</p>
         
@@ -1641,6 +1677,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Europe should lead a global AI incident reporting compact, since asymmetric information about AI failures is a cross-border market failure and rapid sharing would limit harm from a flawed model used across countries. Despite divergent US, Chinese, EU and Global South interests, a minimal common floor for information sharing is a feasible first step toward international AI governance.</p><p class="summary t-zh" lang="zh-Hans">欧洲应牵头建立全球人工智能事件报告协议：AI故障信息不对称是一种跨境市场失灵，及时共享可避免同一缺陷模型在多国造成损害。尽管中美欧及全球南方利益分歧明显，设立最低限度的信息共享底线仍是迈向国际AI治理的可行第一步。</p>
         
         
@@ -1662,6 +1699,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">The $6 billion Binance theft by North Korea&#39;s TraderTraitor closely resembled a scenario given to student teams at the Atlantic Council&#39;s 2025 Monterey Cyber 9/12 competition, where spear-phishing drained a fictional exchange. Student recommendations anticipated several real responses, but missed the human vulnerabilities that let attackers breach the exchange.</p><p class="summary t-zh" lang="zh-Hans">朝鲜黑客组织TraderTraitor盗走币安60亿美元一案，与大西洋理事会2025年蒙特雷Cyber 9/12竞赛给学生团队的情景高度相似：一家虚构交易所因鱼叉式网络钓鱼被洗劫一空。学生团队的建议预见了现实中的若干应对措施，却忽视了让攻击者得以突破交易所的人为漏洞。</p>
         
@@ -1685,6 +1723,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Three essays on how artificial intelligence relates to work in the United States, using quantitative and qualitative methods to assess the implications for workers.</p><p class="summary t-zh" lang="zh-Hans">三篇论文运用定量与定性方法，考察人工智能与美国就业的关系及其对劳动者的影响。</p>
         
         
@@ -1707,6 +1746,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Films like Blade Runner assume technological progress benefits only a tiny elite, a fallacy about inequality and innovation that the new Blade Runner 2099 series is likely to repeat. The post argues for replacing dystopian images of the future with accurate, positive ones to build support for abundance.</p><p class="summary t-zh" lang="zh-Hans">《银翼杀手》系列默认技术进步的成果只属于极少数精英，这是对不平等与创新关系的误解，即将上线的《银翼杀手2099》很可能延续这一点。文章主张用准确、积极的未来图景取代反乌托邦想象，为富足议程赢得支持。</p>
         
         
@@ -1728,6 +1768,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The 2026 midterms matter for AI policy in three ways: AI&#39;s role in the campaign itself, the outcomes of AI ballot questions and its influence on voters, and the effect of the results on existing AI policy debates. The piece assesses what each means for AI policy in the coming years.</p><p class="summary t-zh" lang="zh-Hans">2026年中期选举从三个方面影响AI政策：AI在竞选中的作用，AI相关投票议题的结果及其对选民决策的影响，以及选举结果对现有AI政策辩论的冲击。文章评估了这三点对未来几年AI政策意味着什么。</p>
         
@@ -1759,6 +1800,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The U.S. no longer borrows more cheaply than its G10 peers: persistent deficits and rising debt have led markets to charge a risk premium, eroding the Treasury convenience yield. The erosion has played out steadily over the past decade, so the exorbitant privilege is fading.</p><p class="summary t-zh" lang="zh-Hans">美国已不再比其他十国集团（G10）国家以更低成本借款：持续的赤字和不断攀升的债务促使市场收取风险溢价，美国国债的便利收益率不断下降。这一侵蚀过程在过去十年稳步展开，美元“嚣张特权”正在消退。</p>
         
         
@@ -1780,6 +1822,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">With Lagarde leaving on 7 February 2027, Schnabel departing in January and Lane&#39;s term ending in May, the ECB Board faces at least 50% turnover. Successors need inflation-management skills and expertise in banking, payments and financial stability, not just minimal credentials.</p><p class="summary t-zh" lang="zh-Hans">拉加德将于2027年2月7日卸任，施纳贝尔1月离任，莱恩任期5月届满，欧洲央行执行委员会至少50%的席位将发生更替。继任者需要具备管控通胀以及银行、支付和金融稳定方面的专长，而不只是满足最低任职资格。</p>
         
@@ -1803,6 +1846,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The 10-year Treasury yield has risen about 100 basis points over the past year to near 5 percent, with CBO projecting deficits above 6 percent of GDP and debt exceeding the post-WWII peak by 2029. Unsustainable public debt in the US, France, Japan and the UK is compounded by leveraged hedge funds in bonds, near-record margin debt, AI-sector borrowing and stress in commercial real estate and private credit. The author warns of a financial market crisis in the not-too-distant future.</p><p class="summary t-zh" lang="zh-Hans">过去一年美国10年期国债收益率上升约100个基点，接近5%，国会预算办公室预计赤字将持续超过GDP的6%，到2029年公共债务占GDP比重将超过二战后的峰值。美国、法国、日本和英国的公共债务路径均不可持续，加之债券市场的高杠杆对冲基金、接近纪录的保证金债务、人工智能行业的债务激增以及商业地产和私人信贷的高负债，作者警告不远的将来可能爆发金融市场危机。</p>
         
         
@@ -1824,6 +1868,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">With Democrats retaking the House and Senate, 2027 tax debate will center on restoring larger health insurance credits, the child tax credit, and the EITC, paid for by higher taxes on corporations and high earners. Republican control of the White House limits what can pass, and existing debt constrains new spending, while the proposed tax increases would dampen long-term growth.</p><p class="summary t-zh" lang="zh-Hans">民主党夺回众议院和参议院后，2027年的税收辩论将围绕恢复更大规模的医保税收抵免、儿童税收抵免和劳动所得税抵免展开，资金来自对企业和高收入者加税。共和党掌控白宫限制了立法空间，现有债务也制约新增支出，而拟议的增税将拖累长期增长。</p>
         
@@ -1847,6 +1892,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Strong Democratic majorities set up budget and debt ceiling showdowns with the White House. The $41.1 trillion limit is projected to be hit in the first half of next year, and the 10-year Treasury yield already crossed 5 percent in September, so gridlock could threaten US creditworthiness.</p><p class="summary t-zh" lang="zh-Hans">民主党在两院的稳固多数为预算和债务上限之争与白宫的对峙埋下伏笔。41.1万亿美元的债务上限预计明年上半年触及，十年期美债收益率9月已突破5%，僵局可能威胁美国信用。</p>
         
         
@@ -1868,6 +1914,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The US debt limit authorizes borrowing to pay obligations already incurred rather than approving new spending; the ceiling rose to $41.1 trillion in July 2025 as total debt has since exceeded $40 trillion. Default must be avoided, but reforms should preserve or expand opportunities for bipartisan deficit reduction rather than remove one of Congress’s few checks on unsustainable borrowing.</p><p class="summary t-zh" lang="zh-Hans">美国债务上限限制的是为履行既有支付义务而进行的借款，并不批准新增支出；上限于2025年7月提高至41.1万亿美元，此后政府债务总额已超过40万亿美元。政策制定者必须避免违约，同时改革应保留或增加两党协商削减赤字的机会，维持国会约束不可持续借债的重要渠道。</p>
         
@@ -1891,6 +1938,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Digital services taxes raise little: the UK collected 808 million pounds in 2024-25 and Belgium would raise a projected 148 million euros, each under 0.1 percent of government revenue. Dynamic modeling shows they cut labor and capital supply, investment, GDP and wages, with GDP losses of 903 million pounds in the UK and 342 million euros in Belgium, exceeding the revenue raised, driven largely by taxation of business inputs.</p><p class="summary t-zh" lang="zh-Hans">数字服务税的收入微不足道：英国2024至2025年实际征收8.08亿英镑，比利时预计征收1.48亿欧元，均不到政府收入的0.1%。动态模型显示，该税会减少劳动力和资本供给，拖累投资、GDP和劳动报酬，英国GDP损失9.03亿英镑、比利时损失3.42亿欧元，均超过所得税收，主要源于对企业投入品征税推高资本成本。</p>
         
         
@@ -1912,6 +1960,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Proposals to temporarily suspend the federal gasoline tax are a bad idea for three reasons. Heightened threats to shipping and production since military action against Iran began are likely permanent, so prices will not return to roughly $3 per gallon and a temporary suspension would prove enduring; the suspension would widen the highway trust fund deficit, already papered over with about $275 billion in general fund transfers since 2008; and a more subtle third problem lies in the international crude market.</p><p class="summary t-zh" lang="zh-Hans">暂停征收联邦汽油税的提议有三点不妥。自对伊朗采取军事行动以来，航运和生产设施面临的威胁很可能长期存在，油价难以回到每加仑约3美元，所谓“暂时”暂停会变成长期；暂停还会扩大公路信托基金赤字，而2008年以来该基金已靠约2750亿美元一般基金转移支付弥补；第三点涉及国际原油市场，更为隐蔽。</p>
         
@@ -1935,6 +1984,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">California voters rejected Proposition 40, a retroactive wealth tax, and approved Proposition 42, which bans both wealth taxes and retroactive taxes. The post surveys how other ballot measures fared.</p><p class="summary t-zh" lang="zh-Hans">加州选民否决了追溯性财富税的第40号提案，并通过了同时禁止财富税和追溯性税收的第42号提案。文章还梳理了其他投票提案的结果。</p>
         
         
@@ -1956,6 +2006,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Three essays on US pandemic-era expansions of financial assistance for low-income households and households with children, assessing the effects on household wellbeing.</p><p class="summary t-zh" lang="zh-Hans">美国疫情期间扩大了三项面向低收入家庭和有子女家庭的财政援助政策，三篇论文分别评估其对家庭福祉的影响。</p>
         
@@ -1987,6 +2038,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The Middle East war has created industrial and fiscal pressures for Asian states. Governments are shifting from absorbing immediate energy shocks toward diversifying and restructuring Asia&#39;s economic-security and resilience architecture.</p><p class="summary t-zh" lang="zh-Hans">中东战争给亚洲各国带来产业和财政压力。各国政府的应对重心正从消化眼前的能源冲击，逐步转向分散来源，并重构亚洲的经济安全与韧性体系。</p>
         
         
@@ -2008,6 +2060,7 @@
           <span class="typebadge"><span class="t-en">Brief</span><span class="t-zh">简报</span></span>
           
         </div>
+        
         
         <p class="summary t-en">The 2008 Santiago Principles need updating as sovereign wealth funds now manage an estimated $14 trillion in a changed global investment environment. Funds should disclose risk-management practices and noncommercial investment objectives more clearly, publish independent external audits, and assess and report climate-related portfolio risks.</p><p class="summary t-zh" lang="zh-Hans">主权财富基金管理的资产估计已达14万亿美元，全球投资环境也已改变，2008年制定的《圣地亚哥原则》亟须修订。基金应更充分披露风险管理方式及非经济投资目标，公布独立外部审计，并评估和披露投资组合面临的气候风险。</p>
         
@@ -2031,6 +2084,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Europe&#39;s air superiority doctrine leans on US-made F-35 fighters and Patriot air defence, a choice that created path dependency and deepened reliance on the US. Because US political commitment to Europe cannot be taken for granted and the US defence industrial base faces hard capacity constraints, this bet is becoming a strategic liability against the Russian threat.</p><p class="summary t-zh" lang="zh-Hans">欧洲的制空权战略依赖美制F-35战机和爱国者防空系统，由此形成技术路径依赖，加深了对美国的长期依赖。美国对欧洲的政治承诺不可想当然，其国防工业基础又面临产能硬约束，这一押注在俄罗斯威胁面前正变成战略负债。</p>
         
         
@@ -2052,6 +2106,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Russia&#39;s war in Ukraine and escalating subthreshold activity against the UK and NATO have revived the prospect of peer conflict in Europe by 2030. The paper sets out a hypothetical NATO-Russia war and examines the threats, challenges, and options for deterring it.</p><p class="summary t-zh" lang="zh-Hans">俄罗斯对乌克兰的战争以及针对英国和北约不断升级的低于战争门槛的行动，使2030年前欧洲爆发大国冲突的可能性重新抬头。文章设想了一场北约与俄罗斯之间的战争，分析相关威胁、挑战和遏制选项。</p>
         
@@ -2075,6 +2130,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Global fertility fell below the replacement rate last year for the first time ever, and world population is projected to peak around 2055 as a result of people&#39;s own choices. The piece argues the baby bust is making the world more unequal, as children become a luxury good.</p><p class="summary t-zh" lang="zh-Hans">去年全球总和生育率首次降至更替水平以下，世界人口预计在2055年前后见顶，而这纯粹源于人们自己的选择。文章认为，生育率下滑正在加剧世界的不平等，养育子女日益成为一种奢侈。</p>
         
         
@@ -2096,6 +2152,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Pacific island states emit under 0.03 percent of global greenhouse gases yet need at least US$3.3 billion a year in adaptation finance and receive under 3 percent of global climate finance, while a single cyclone can cost 20 percent of GDP. The Cook Islands&#39; prime minister contrasts the speed of fuel-crisis funding with the wait for climate finance and sets three tests for COP31.</p><p class="summary t-zh" lang="zh-Hans">太平洋岛国的温室气体排放不到全球的0.03%，每年却至少需要33亿美元气候适应资金，实际获得的全球气候资金不足3%，一次气旋就可能造成相当于GDP 20%的损失。库克群岛总理对比了燃料危机资金的迅速到位与气候资金的迟迟不来，并为COP31提出三项检验标准。</p>
         
@@ -2119,6 +2176,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Two years of mass protests have ousted Serbia&#39;s Aleksandar Vučić, and the student-led Student List now has to deliver on its promises. Bechev cautions that, despite the geopolitical framing of the result as a win for the EU over Russia, China, and the Trump administration, the election was driven by domestic Serbian grievances, and the country&#39;s trajectory remains uncertain.</p><p class="summary t-zh" lang="zh-Hans">持续两年的大规模抗议推翻了塞尔维亚的武契奇，学生运动组建的“学生名单”如今必须兑现承诺。作者提醒，尽管外界把结果解读为欧盟战胜俄罗斯、中国和特朗普政府的地缘政治胜利，这次选举其实由塞尔维亚国内不满所推动，该国走向仍不明朗。</p>
         
         
@@ -2140,6 +2198,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The UK can pragmatically adapt lessons from Sweden&#39;s decade-long rebuilding of Total Defence since 2015 to strengthen national resilience and warfighting readiness, as European security concerns rise.</p><p class="summary t-zh" lang="zh-Hans">在欧洲安全担忧上升之际，英国可以务实借鉴瑞典自2015年起十年来重建全面防御体系的经验，以增强国家韧性和作战准备。</p>
         
@@ -2163,6 +2222,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Twenty-five years after 9/11, Africa is where terrorism persists and grows, as weak states and rare-earth resources drive transnational extremism. While Washington focuses on China, Ukraine, and the Middle East, extremist groups such as Islamic State affiliates continue to inflict damage in places like the Democratic Republic of Congo.</p><p class="summary t-zh" lang="zh-Hans">“9·11”事件25年后，恐怖主义在非洲不但持续而且蔓延，脆弱国家与稀土资源共同推动跨国极端主义。美国忙于应对中国、乌克兰和中东之际，伊斯兰国关联组织仍在刚果民主共和国等地肆虐。</p>
         
         
@@ -2184,6 +2244,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">The median purchase mortgage note rate held at 7.125% in week 43, and preliminary year-over-year home price appreciation slowed to 0.8% in September from 1.4% in August, especially in lower price tiers. Nonbanks now originate roughly 70% of purchase mortgages, with only five of the 20 largest GSE originators being banks.</p><p class="summary t-zh" lang="zh-Hans">第43周购房贷款利率中位数维持在7.125%，9月房价同比涨幅初值降至0.8%，8月为1.4%，低价位段放缓尤为明显。非银行机构约占购房抵押贷款发放量的70%，最大的20家政府支持企业（GSE）发放机构中仅有5家为银行。</p>
         
@@ -2215,6 +2276,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Zoning and development of apartments are disproportionately concentrated near busy roads, and completed housing is associated with subsequent highway construction, with new highways accelerating existing development trends. Apartment residents are therefore on average far more exposed to traffic noise and air pollution.</p><p class="summary t-zh" lang="zh-Hans">公寓的分区规划与开发更集中于繁忙道路沿线，新建住房竣工后往往伴随公路建设，新公路还会加速既有开发趋势。因此公寓住户平均承受着多得多的交通噪音和空气污染。</p>
         
         
@@ -2236,6 +2298,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Kazakhstan&#39;s proposal to engage Russia in the Organization of Turkic States is a pragmatic step to improve transport corridors and perhaps lay groundwork for freezing the Ukraine war, given that about 80 percent of its crude exports pass through the Russia-crossing CPC pipeline. Astana prefers westward Caspian links over deeper dependence on China, and Washington should see such outreach as preserving flexibility, not capitulation.</p><p class="summary t-zh" lang="zh-Hans">哈萨克斯坦提议让俄罗斯参与突厥国家组织，是务实之举：既可改善交通走廊，也可能为冻结乌克兰战争铺路，因其约80%的原油出口经过穿越俄罗斯的里海管道联盟（CPC）。阿斯塔纳更倾向于发展跨里海的西向通道，而非加深对中国的依赖；华盛顿应将这类对俄接触视为保持战略灵活，而非屈服。</p>
         
@@ -2259,6 +2322,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Climate diplomacy keeps sidelining the ocean: glaciers and forests get dedicated sessions at this year&#39;s summit while the sea that regulates the climate does not. After COP17 in Yerevan found the world off track on 2030 biodiversity targets and produced another plan, financing and implementation still lag commitments.</p><p class="summary t-zh" lang="zh-Hans">气候外交再度冷落海洋：今年的气候峰会为冰川和森林设有专门议程，而调节气候的海洋却没有。埃里温COP17认定全球未能实现2030年生物多样性目标，并通过了又一份行动计划，但资金和执行仍落后于承诺。</p>
         
         
@@ -2280,6 +2344,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">COP31 in Antalya, Turkey (November 9-20) opens without an official US delegation, a decade after the Paris Agreement took effect and with the world projected to overshoot 1.5°C. The presidency is pushing implementation over new pledges, including a 35-by-35 goal to lift electricity&#39;s share of energy use from 23 percent to 35 percent, but major concrete outcomes are not expected.</p><p class="summary t-zh" lang="zh-Hans">第31届联合国气候变化大会（COP31）将于11月9日至20日在土耳其安塔利亚举行，美国不派官方代表团，此时距《巴黎协定》生效已十年，全球预计将突破1.5°C温控阈值。主办方主打落实而非新承诺，包括把电力在终端能源消费中的占比从23%提高到2035年35%的“35-by-35”倡议，但预计不会有重大实质成果。</p>
         
@@ -2303,6 +2368,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Midterm campaigns for governor framed clean energy as part of the answer to rising energy costs. The suggested policy path pairs near-term bill relief and stronger utility oversight with clean energy and efficiency investments that lower bills over time.</p><p class="summary t-zh" lang="zh-Hans">州长竞选活动把清洁能源视为应对能源成本上涨的一部分。文章提出的政策路径是：短期内减轻账单负担并加强公用事业监管，同时投资清洁能源和能效，长期压低账单。</p>
         
         
@@ -2325,6 +2391,7 @@
           
         </div>
         
+        
         <p class="summary t-en">With the United States set to become the first country to leave the UN climate convention, smaller and less formal climate clubs will carry more weight in global climate governance. The piece previews COP31 in Antalya and what such groupings can and cannot deliver without Washington.</p><p class="summary t-zh" lang="zh-Hans">美国即将成为首个退出联合国气候公约的国家，规模较小、形式松散的气候俱乐部在全球气候治理中的分量将上升。文章结合安塔利亚COP31大会，分析在缺少美国的情况下这类机制能做什么、不能做什么。</p>
         
         
@@ -2346,6 +2413,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Global energy disruptions have renewed the strategic appeal of West African oil after earlier expectations of a major shift in U.S. sourcing failed to materialize. U.S. domestic production and West African regulatory and security obstacles previously limited that opportunity; renewed attention to the Gulf of Guinea could help diversify energy supplies amid shocks from the wars in Ukraine and Iran.</p><p class="summary t-zh" lang="zh-Hans">乌克兰和伊朗战事持续冲击全球能源市场，使西非石油资源重新获得战略关注。此前，美国本土增产以及西非监管和安全障碍，使扩大该地区对美供油的设想落空；如今重新重视几内亚湾，有助于拓宽能源供应来源。</p>
         
@@ -2375,6 +2443,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">After an unprecedented church attack in Jordan that killed nine, the perpetrator turned out to be a recently released terrorism convict, and the government responded with airstrikes in Syria that killed seven civilians. The authors argue that Jordan&#39;s security agencies, funded by billions in US assistance, prioritise shielding the monarchy from political dissent over accountable counterterrorism.</p><p class="summary t-zh" lang="zh-Hans">约旦发生前所未有的教堂袭击，造成九人死亡，主犯是刚刚出狱的恐怖主义罪犯，政府随后空袭叙利亚，造成七名平民死亡。作者认为，约旦安全机构获得美国数十亿美元援助，却优先保护君主制免受政治异见冲击，而非开展可问责的反恐。</p>
         
         
@@ -2396,6 +2465,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">ASEAN leaders meet in Manila on 16 to 18 November, with a first Quad summit in over two years expected on the sidelines. Southeast Asian elites are uneasy that ASEAN is becoming a backdrop for others&#39; agendas, and confidence in US leadership under Trump, with its punitive tariffs, is slipping; the piece urges Australia to make the Quad work through ASEAN rather than around it.</p><p class="summary t-zh" lang="zh-Hans">东盟领导人将于11月16日至18日在马尼拉举行会议，美国方面表示四方机制领导人将在会议期间举行两年多来首次峰会。东南亚精英担心东盟沦为他国议程的背景板，对特朗普治下美国的惩罚性关税和难以预测的外交也信心下滑；文章建议澳大利亚推动四方机制与东盟协同，而非绕开东盟。</p>
         
@@ -2419,6 +2489,7 @@
           
         </div>
         
+        
         <p class="summary t-en">The US-Israeli strikes on Iran that Trump launched in February contributed to the Republican midterm defeat, with Trump and Vance both acknowledging the war&#39;s role. The piece frames the war as the latest case of Washington disregarding intelligence assessments and paying the price.</p><p class="summary t-zh" lang="zh-Hans">特朗普2月发动的美以对伊朗打击加重了共和党在中期选举中的失利，特朗普和万斯都承认战争是原因之一。文章认为，这场战争是华盛顿无视情报评估并为此付出代价的又一例证。</p>
         
         
@@ -2440,6 +2511,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">With the midterms over, Defense Secretary Pete Hegseth&#39;s future is in doubt: Hakeem Jeffries, set to become speaker, will vote for a resolution to impeach him. As the face of the unpopular Iran war, Hegseth faces a hostile Congress in a position resembling Rumsfeld&#39;s during the Iraq war.</p><p class="summary t-zh" lang="zh-Hans">中期选举结束后，国防部长赫格塞思的前景堪忧：即将出任众议院议长的杰弗里斯表示将投票支持弹劾他。作为不受欢迎的伊朗战争的代言人，赫格塞思面对敌意的国会，处境与伊拉克战争时期的拉姆斯菲尔德相似。</p>
         
@@ -2463,6 +2535,7 @@
           
         </div>
         
+        
         <p class="summary t-en">New Zealand&#39;s election left neither bloc able to claim victory, and weeks of limbo lie ahead until special votes are tallied by 27 November and recounts finish. The centre-right bloc has just enough to govern but could lose seats, and the delay will cost New Zealand a voice at APEC and COP.</p><p class="summary t-zh" lang="zh-Hans">新西兰大选后两大阵营均无法宣布获胜，在11月27日特别选票清点完毕及重新计票结束前，将有数周的政治悬空。中右翼阵营目前勉强够组阁，但可能失去席位，这一拖延还会让新西兰在亚太经合组织（APEC）和气候大会上失声。</p>
         
         
@@ -2484,6 +2557,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">The Philippine Navy, once among Southeast Asia&#39;s weakest, has grown quickly with US funding and South Korean shipbuilding, and Manila now speaks of an expeditionary navy. But its frigates lack weapons and its fleet lacks the fuel to operate at distance.</p><p class="summary t-zh" lang="zh-Hans">菲律宾海军曾是东南亚最弱的海军之一，在美国资金和韩国造船支持下迅速成长，马尼拉如今谈论建设远洋海军。但其护卫舰缺少武器，舰队也缺乏远航所需的燃料。</p>
         
@@ -2507,6 +2581,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Damage to US bases in the Middle East from Operation Epic Fury now totals roughly $9.9 billion across 244 structures through October, about double AEI&#39;s April estimate of $5 billion. The tally covers facility reconstruction only, not lost equipment, and sits outside the Pentagon&#39;s $33.4 billion operation cost estimate through June.</p><p class="summary t-zh" lang="zh-Hans">截至10月，“史诗之怒”行动（Operation Epic Fury）造成美国中东基地244处设施受损，重建成本约99亿美元，约为美国企业研究所4月估算的50亿美元的两倍。该数字仅含设施重建，不含损失装备，也不在五角大楼截至6月的334亿美元行动成本估算之内。</p>
         
         
@@ -2528,6 +2603,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Operation High Eagle, a bilateral US-Mexico counter-drone mission against cartel drones on the southwest border, put the US military in a law enforcement support role with ambiguous results, and neither government has released comprehensive metrics. The central question is whether military support builds sustainable law enforcement counter-drone capacity or substitutes for it.</p><p class="summary t-zh" lang="zh-Hans">“高鹰行动”是美墨针对西南边境贩毒集团无人机的双边反无人机行动，使美军处于协助执法的角色，成效并不明确，两国政府均未公布完整数据。核心问题在于，军方支持是在帮助执法部门建立可持续的反无人机能力，还是在取而代之。</p>
         
@@ -2551,6 +2627,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Vance blamed the Iran war for the Republican midterm loss and called for “changing our relationship to Israel,” widening a split between Trump&#39;s traditional-hawk and restrainer wings, which Trump compounded by announcing an end to roughly $4 billion in annual aid to Israel. Doran argues the Israel alliance is a strategic asset for contesting Eurasia and for keeping Gulf capital and technology from drifting to China.</p><p class="summary t-zh" lang="zh-Hans">万斯把共和党在中期选举失利归咎于伊朗战争，并呼吁“改变我们与以色列的关系”，扩大了特朗普阵营中传统鹰派与克制派的裂痕；特朗普宣布结束每年约40亿美元的对以援助，更加深了矛盾。多兰认为，对以同盟是争夺欧亚大陆、防止海湾资本与技术流向中国的战略资产。</p>
         
         
@@ -2572,6 +2649,7 @@
           <span class="typebadge"><span class="t-en">Brief</span><span class="t-zh">简报</span></span>
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Video in which RAND researchers discuss Inverted Rook, a war game bringing national security leaders, emergency managers and private-sector infrastructure operators together to work through realistic crisis scenarios.</p><p class="summary t-zh" lang="zh-Hans">视频中，兰德公司研究人员介绍“倒置车”（Inverted Rook）兵棋推演，该推演汇集国家安全官员、应急管理人员和私营部门基础设施运营商，共同处理逼真的危机情景。</p>
         
@@ -2603,6 +2681,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">The traditional college-to-career path no longer works for many young Americans: 29.8 percent of college entrants leave without a credential and 52 percent of bachelor&#39;s graduates are underemployed a year out, while 71 percent of employers report trouble finding skilled talent. Apprenticeships are a proven alternative but reach too few workers and employers, so the report urges better funding streams, stronger intermediary institutions, and a more flexible regulatory structure.</p><p class="summary t-zh" lang="zh-Hans">对许多美国年轻人来说，上大学再就业的传统路径已经失灵：29.8%的入学者未获学历便离校，52%的学士毕业生毕业一年后处于就业不足状态，71%的雇主称难以招到熟练人才。学徒制是行之有效的替代路径，却惠及的工人和雇主太少；报告建议改善资金渠道、扶持中介机构，并建立更灵活的监管框架。</p>
         
         
@@ -2624,6 +2703,7 @@
           
           
         </div>
+        
         
         <p class="summary t-en">Mistrust of American institutions will not be cured by data alone, but by data that opens up elections to the kind of granular, multifaceted analysis seen in baseball. Using New Hampshire&#39;s saturation of attack ads as a foil, the piece argues campaign content offers no useful policy knowledge and that a richer data society would serve voters better.</p><p class="summary t-zh" lang="zh-Hans">对制度的不信任不能靠数据本身化解，而要靠能让选举像棒球那样接受精细、多维分析的数据。作者以新罕布什尔州铺天盖地的攻击性竞选广告为例，称其无助于获取有用的政策信息，更丰富的数据社会才能更好地服务选民。</p>
         
@@ -2647,6 +2727,7 @@
           
         </div>
         
+        
         <p class="summary t-en">Higher education is losing students, public confidence, and federal support at once, as Washington shifts funding and oversight burdens to states under a &#34;back to the states&#34; approach. The report, drawn from a bipartisan summit, recommends mission-driven institutions that downsize some research, athletic, and academic programs, demonstrate return on investment, and personalize education while cutting bureaucracy and building AI and data strategies.</p><p class="summary t-zh" lang="zh-Hans">高等教育同时面临生源、公众信心和联邦支持的流失，而“回归各州”的联邦制思路正把经费与监管负担转移给各州和院校。报告基于一次两党峰会，建议院校以使命为导向，收缩部分研究、体育和学术项目，证明投资回报，并在精简官僚体系的同时制定人工智能与数据战略，提供个性化教育。</p>
         
         
@@ -2668,6 +2749,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">The 2026 midterms produced a historically diverse slate of winners, including the first Muslim senator and the first Black governors of Florida, Georgia, Nevada and Wisconsin, which the author reads as a rebuke of the Trump administration&#39;s attacks on DEI. With Democrats now holding power at federal and state levels, anti-DEI policies are unlikely to resurge in the same way and a Democratic-led Congress may try to overturn them.</p><p class="summary t-zh" lang="zh-Hans">2026年中期选举选出了历史上最多元的一批当选者，包括首位穆斯林参议员，以及佛罗里达、佐治亚、内华达和威斯康星的首批黑人州长，作者认为这是对特朗普政府打压DEI的否定。民主党如今在联邦和州层面掌权，反DEI政策难以再以同样方式卷土重来，民主党主导的国会还可能设法推翻这些政策。</p>
         
@@ -2691,6 +2773,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">Studies of boys and men of color tend to be fragmented by policy domain, missing the structural links across systems that produce and reinforce outcomes. The paper examines community conditions, public systems and institutions tied to well-being, and presents aggregate analyses of socioeconomic well-being, community health and longevity.</p><p class="summary t-zh" lang="zh-Hans">对有色人种男孩和男性的研究往往按政策领域各自为政，忽略了不同系统之间产生并强化不良结果的结构性联系。文章考察与福祉相关的社区条件、公共系统和机构，并对社会经济福祉、社区健康和预期寿命作了汇总分析。</p>
         
         
@@ -2712,6 +2795,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">Moving high school start times later is often abandoned over transportation cost fears, but schedules that look very different can have very similar bus costs. Working with San Francisco Unified School District, the authors used optimization models and interactive spreadsheet tools to find schedules that met a new California mandate and cut bell times from 18 to three, freeing roughly $5.5 million in annual bus costs.</p><p class="summary t-zh" lang="zh-Hans">推迟高中上课时间常因担心交通成本而被搁置，但看起来差异很大的课表，校车成本可能相差无几。作者与旧金山联合学区合作，用优化模型和交互式电子表格工具找出符合加州新法的课表，将上课铃点从18个减至3个，每年节省约550万美元校车成本。</p>
         
@@ -2735,6 +2819,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">A million-dollar halftime lottery giveaway at a Jets game left the author&#39;s son uncomfortable, because random luck for standing around contradicts the hard-work-and-family-building story of the American Dream the author teaches his children. The essay uses the episode to reflect on how state-sponsored windfalls sit at odds with the Dream&#39;s core values.</p><p class="summary t-zh" lang="zh-Hans">喷气机队比赛中场的百万美元彩票抽奖让作者的儿子深感不安：站着不动、纯靠运气就能中奖，与他向子女传授的靠勤奋工作、成家立业实现美国梦的理念相悖。国家背书的意外之财，与美国梦的核心价值格格不入。</p>
         
         
@@ -2756,6 +2841,7 @@
           
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">A farm accused by a federal agency of violating a work contract has a constitutional right to have its case heard in federal court rather than before an administrative tribunal.</p><p class="summary t-zh" lang="zh-Hans">联邦机构指控农场违反用工合同时，农场有权在联邦法院而非行政裁决机构接受审理。</p>
         
@@ -2779,6 +2865,7 @@
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
         
+        
         <p class="summary t-en">A wage supplement of roughly $4 an hour in King County&#39;s Child Care Wage Boost Pilot reduced financial stress and depressive symptoms among recipients in the first year, though stress stayed high in both groups. Most child care professionals, recipients or not, reported high job satisfaction.</p><p class="summary t-zh" lang="zh-Hans">华盛顿州金县儿童保育工资提升试点项目每小时约4美元的工资补贴，在第一年降低了受助者的财务压力和抑郁症状，但两组人群的压力水平仍然偏高。无论是否受助，多数保育人员都表示工作满意度较高。</p>
         
         
@@ -2800,6 +2887,7 @@
           <span class="typebadge"><span class="t-en">Brief</span><span class="t-zh">简报</span></span>
           <span class="newmark"><span class="t-en">new</span><span class="t-zh">新</span></span>
         </div>
+        
         
         <p class="summary t-en">King County&#39;s Child Care Wage Boost Pilot reduced job searching among participating child care workers in its first year. Program directors reported easier recruitment and retention, and workers said the pilot helped them focus on children&#39;s needs.</p><p class="summary t-zh" lang="zh-Hans">金县儿童保育工资提升试点项目在第一年减少了参与者的求职行为。项目主管称招聘和留人更容易，保育人员则表示补贴让他们能更专注于儿童的需求。</p>
         
@@ -3182,6 +3270,11 @@
             <span class="meta-inline">Center for American Progress / 2026-11-06 <span class="newmark">new</span></span>
           </li>
           
+          <li data-source="chathamhouse" data-tags="china,energy-climate,trade,europe">
+            <a href="https://www.chathamhouse.org/2026/11/consumer-interest-chinese-made-solar-panels-and-evs-markedly-rises-europe-and-canada-says" target="_blank" rel="noopener"><span class="t-en">Consumer interest in Chinese-made solar panels and EVs markedly rises in Europe and Canada, says Chatham House survey</span><span class="t-zh" lang="zh-Hans">查塔姆研究所调查：欧洲和加拿大消费者对中国制造太阳能电池板和电动车的兴趣明显上升</span></a>
+            <span class="meta-inline">Chatham House / 2026-11-05</span>
+          </li>
+          
           <li data-source="rhodium" data-tags="china,energy-climate">
             <a href="https://rhg.com/research/rhodium-climate-outlook-2026" target="_blank" rel="noopener"><span class="t-en">Rhodium Climate Outlook 2026: Probabilistic Global Emissions and Energy Baseline Projections</span><span class="t-zh" lang="zh-Hans">荣鼎气候展望2026：全球排放与能源基线的概率性预测</span></a>
             <span class="meta-inline">Rhodium Group / 2026-11-05</span>
@@ -3500,11 +3593,6 @@
           <li data-source="cfr" data-tags="geopolitics,security,china">
             <a href="https://www.cfr.org/articles/the-rising-threat-of-great-power-war-and-the-lessons-of-1914" target="_blank" rel="noopener"><span class="t-en">The Rising Threat of Great Power War and the Lessons of 1914</span><span class="t-zh" lang="zh-Hans">大国战争风险上升与1914年的教训</span></a>
             <span class="meta-inline">CFR / 2026-11-04</span>
-          </li>
-          
-          <li data-source="foreignpolicy" data-tags="trade,us-politics">
-            <a href="https://foreignpolicy.com/2026/11/04/midterms-democrats-trump-tariffs-trade-war-congress" target="_blank" rel="noopener"><span class="t-en">Trump’s Next Trade War Could Be With Congress</span><span class="t-zh" lang="zh-Hans">特朗普的下一场贸易战或将对准国会</span></a>
-            <span class="meta-inline">Foreign Policy / 2026-11-04</span>
           </li>
           
           <li data-source="aei" data-tags="technology,us-politics">
