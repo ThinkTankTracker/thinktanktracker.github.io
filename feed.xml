@@ -6,7 +6,1004 @@
   <link href="https://thinktanktracker.github.io/" />
   <link rel="self" type="application/atom+xml" href="https://thinktanktracker.github.io/feed.xml" />
   <icon>https://thinktanktracker.github.io/apple-touch-icon.png</icon>
-  <updated>2026-12-16T12:23:33Z</updated>
+  <updated>2026-12-17T12:21:11Z</updated>
+  <entry>
+    <title>A Few Friendly Amendments to the Frontier Model Visibility Act — AEI</title>
+    <link href="https://www.aei.org/domestic-policy/a-few-friendly-amendments-to-the-frontier-model-visibility-act" />
+    <id>tag:thinktanktracker.github.io,2026:93cb17ec32b2aa1b</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-17T12:00:00Z</published>
+    <author>
+      <name>Will Rinehart</name>
+    </author>
+    <category term="technology" />
+    <category term="us-politics" />
+    <summary>The proposed Frontier Model Visibility Act would require large AI developers to submit quarterly reports and promptly notify the Commerce Department of urgent events. Clear definitions of covered and open-weight models would give developers more certainty and limit the discretion left to the department.</summary>
+  </entry>
+  <entry>
+    <title>After Amount A: Exploring the US Role in a Destination-Based Stabilizing Framework — Tax Foundation</title>
+    <link href="https://taxfoundation.org/research/all/global/destination-based-corporate-tax-pillar-one-amount-a" />
+    <id>tag:thinktanktracker.github.io,2026:94e2947aadced658</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-17T12:00:00Z</published>
+    <author>
+      <name>Alan Cole</name>
+    </author>
+    <category term="tax" />
+    <category term="trade" />
+    <category term="fiscal" />
+    <summary>A multilateral agreement to tax corporate profits where customers are located could improve on tariffs and digital services taxes. The OECD’s Amount A proposal held limited appeal for Washington because U.S.-parented companies would supply 61 percent of reallocated profits while the United States would receive 28 to 31 percent of additional revenues.</summary>
+  </entry>
+  <entry>
+    <title>International emissions trading: Cutting emissions, not just costs — Bruegel</title>
+    <link href="https://www.bruegel.org/opinion-piece/international-emissions-trading-cutting-emissions-not-just-costs" />
+    <id>tag:thinktanktracker.github.io,2026:2c6d991cca12f0c2</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-17T12:00:00Z</published>
+    <author>
+      <name>Annabelle Weisser</name>
+    </author>
+    <author>
+      <name>Georg Zachmann</name>
+    </author>
+    <category term="energy-climate" />
+    <category term="trade" />
+    <summary>International emissions trading can reduce the cost of meeting climate targets. The piece argues that cross-border trading should also deliver emissions reductions.</summary>
+  </entry>
+  <entry>
+    <title>An Even Bigger War in the Horn of Africa — Foreign Affairs</title>
+    <link href="https://www.foreignaffairs.com/ethiopia/even-bigger-war-horn-africa" />
+    <id>tag:thinktanktracker.github.io,2026:4def509d08b85438</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-17T12:00:00Z</published>
+    <author>
+      <name>Mulugeta Gebrehiwot Berhe</name>
+    </author>
+    <author>
+      <name>Alex de Waal</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>The wars in Sudan and Ethiopia have unfolded close to one another and are increasingly becoming intertwined. A cease-fire temporarily halted fighting in Ethiopia’s Tigray region, but unresolved tensions left the region vulnerable to a broader conflict.</summary>
+  </entry>
+  <entry>
+    <title>New Delhi wants capital, not just tariff cuts, for market access — Lowy Institute</title>
+    <link href="https://www.lowyinstitute.org/the-interpreter/new-delhi-wants-capital-not-just-tariff-cuts-for-market-access" />
+    <id>tag:thinktanktracker.github.io,2026:5ef45976b0a6dc4e</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-17T12:00:00Z</published>
+    <author>
+      <name>Shameek Godara</name>
+    </author>
+    <category term="trade" />
+    <category term="finance" />
+    <category term="emerging-markets" />
+    <summary>India’s recent trade negotiations with Canada and other partners have emphasized investment commitments as well as tariff reductions. Australia could use its pension funds and critical minerals to strengthen its position in trade talks with New Delhi, even though the investment pledges in such deals are largely political.</summary>
+  </entry>
+  <entry>
+    <title>Kiribati closes the constitutional door on Taiwan — Lowy Institute</title>
+    <link href="https://www.lowyinstitute.org/the-interpreter/kiribati-closes-the-constitutional-door-on-taiwan" />
+    <id>tag:thinktanktracker.github.io,2026:64e612f1b072c475</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-17T12:00:00Z</published>
+    <author>
+      <name>Rimon Rimon</name>
+    </author>
+    <category term="china" />
+    <category term="geopolitics" />
+    <summary>Kiribati’s parliament passed a constitutional amendment bill that would restrict diplomatic relations to UN members. The bill would make it harder to restore ties with Taiwan and reinforce Kiribati’s 2019 decision to recognize Beijing.</summary>
+  </entry>
+  <entry>
+    <title>Tianwen-2: China’s asteroid sample is only the first step — Lowy Institute</title>
+    <link href="https://www.lowyinstitute.org/the-interpreter/tianwen-2-china-s-asteroid-sample-is-only-the-first-step" />
+    <id>tag:thinktanktracker.github.io,2026:7b5873cee3646fc4</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-17T12:00:00Z</published>
+    <author>
+      <name>Richard de Grijs</name>
+    </author>
+    <category term="china" />
+    <category term="technology" />
+    <summary>China reported that Tianwen-2 collected surface material from the near-Earth object Kamoʻoalewa. Returning and cataloguing the sample could help test whether the object originated from the Moon or is an asteroid and determine the mission’s longer-term value for deep-space research.</summary>
+  </entry>
+  <entry>
+    <title>Further reflections on the 25th anniversary of China’s accession to the WTO — PIIE</title>
+    <link href="https://www.piie.com/commentary/speeches-papers/2026/further-reflections-25th-anniversary-chinas-accession-wto" />
+    <id>tag:thinktanktracker.github.io,2026:e1253ec21b3b81f0</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Alan Wm. Wolff</name>
+    </author>
+    <category term="china" />
+    <category term="trade" />
+    <summary>Prepared remarks marking 25 years since China’s WTO accession defend the U.S. decision to support accession given the economic transformation underway at the time. They argue that China, the United States, the European Union, and India all subsequently invested too little in the multilateral trading system.</summary>
+  </entry>
+  <entry>
+    <title>From planning to delivery: A catalog of tools to support the costing and financing of early childhood care and education — Brookings</title>
+    <link href="https://www.brookings.edu/articles/from-planning-to-delivery-a-catalog-of-tools-to-support-the-costing-and-financing-of-early-childhood-care-and-education" />
+    <id>tag:thinktanktracker.github.io,2026:4455532a1a890f7a</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Emily Gustafsson-Wright</name>
+    </author>
+    <author>
+      <name>Diane Coury</name>
+    </author>
+    <author>
+      <name>Divya Lata</name>
+    </author>
+    <author>
+      <name>Yuki Murakami</name>
+    </author>
+    <author>
+      <name>Elizabeth Lule</name>
+    </author>
+    <author>
+      <name>Polycarp Otieno</name>
+    </author>
+    <category term="development" />
+    <summary>Countries expanding early childhood care and education need evidence on what services cost and how to finance them. The catalog identifies tools for generating and using cost estimates as governments turn commitments into programs.</summary>
+  </entry>
+  <entry>
+    <title>Will mainline Protestants become the Democratic majority makers? — Brookings</title>
+    <link href="https://www.brookings.edu/articles/will-mainline-protestants-become-the-democratic-majority-makers" />
+    <id>tag:thinktanktracker.github.io,2026:7421708c8c8926a2</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>David C. Barker</name>
+    </author>
+    <author>
+      <name>Melissa Deckman</name>
+    </author>
+    <author>
+      <name>Ph.D.</name>
+    </author>
+    <category term="us-politics" />
+    <summary>White mainline Protestants could be important to future Democratic electoral majorities because they are about as numerous as white evangelicals. Highly enthusiastic regular churchgoers in this group favored Democrats by more than 30 percentage points.</summary>
+  </entry>
+  <entry>
+    <title>Five shifts in immigration enforcement during the second Trump administration — Brookings</title>
+    <link href="https://www.brookings.edu/articles/five-shifts-in-immigration-enforcement-during-the-second-trump-administration" />
+    <id>tag:thinktanktracker.github.io,2026:5f0f2183896e1064</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Jonathon Zars</name>
+    </author>
+    <author>
+      <name>Tara Watson</name>
+    </author>
+    <author>
+      <name>Deborah Aguirre</name>
+    </author>
+    <category term="us-politics" />
+    <summary>Monthly U.S. Immigration and Customs Enforcement arrests more than tripled during Trump’s second term as enforcement shifted from the border to the interior. The share of arrestees with a criminal conviction fell from 50 to 31 percent, while fewer detainees were released quickly.</summary>
+  </entry>
+  <entry>
+    <title>The deportation tracking problem — Brookings</title>
+    <link href="https://www.brookings.edu/articles/the-deportation-tracking-problem" />
+    <id>tag:thinktanktracker.github.io,2026:899057d350af3c98</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Jonathon Zars</name>
+    </author>
+    <author>
+      <name>Tara Watson</name>
+    </author>
+    <author>
+      <name>Deborah Aguirre</name>
+    </author>
+    <category term="us-politics" />
+    <summary>Different official sources count different aspects of deportation, and delays in publication make enforcement harder to track. Using available data, Brookings researchers estimate roughly 839,000 removals and returns from Inauguration Day through July 31, 2026, including about 445,000 following interior arrests.</summary>
+  </entry>
+  <entry>
+    <title>Why states should produce 10-year policy analysis and budget forecasts with stress tests — Brookings</title>
+    <link href="https://www.brookings.edu/articles/why-states-should-produce-10-year-policy-analysis-and-budget-forecasts-with-stress-tests" />
+    <id>tag:thinktanktracker.github.io,2026:6466e3b9cf07429d</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Wendy Edelberg</name>
+    </author>
+    <category term="fiscal" />
+    <summary>More than a quarter of U.S. states lack a documented public forecast beyond the first full future fiscal year for either revenue or spending. Ten-year projections and stress tests would help states distinguish temporary surpluses from lasting fiscal capacity and assess the longer-term effects of policy decisions.</summary>
+  </entry>
+  <entry>
+    <title>The Hamilton Project: 2026 in figures — Brookings</title>
+    <link href="https://www.brookings.edu/articles/the-hamilton-project-2026-in-figures" />
+    <id>tag:thinktanktracker.github.io,2026:8c676c0f11a0b201</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Aviva Aron-Dine</name>
+    </author>
+    <author>
+      <name>Joyce Chen</name>
+    </author>
+    <author>
+      <name>Melanie Gilarsky</name>
+    </author>
+    <category term="labor" />
+    <category term="technology" />
+    <category term="tax" />
+    <summary>Eleven charts highlight the Hamilton Project’s 2026 work on AI and jobs, business tax reform, and growing demand for long-term care. The collection emphasizes that data limitations still make it hard to identify AI’s labor-market effects.</summary>
+  </entry>
+  <entry>
+    <title>When the New School Got It Right — AEI</title>
+    <link href="https://www.aei.org/domestic-policy/when-the-new-school-got-it-right" />
+    <id>tag:thinktanktracker.github.io,2026:5f511965e69c5c51</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Samuel J. Abrams</name>
+    </author>
+    <category term="other" />
+    <summary>Two New School professors founded the Center for the American Experience, and the university’s president and provost supported its launch. When the student senate called for a boycott, the provost defended the program on academic freedom grounds.</summary>
+  </entry>
+  <entry>
+    <title>Good Luck to Ron Prosor, Israel’s Incoming Ambassador — AEI</title>
+    <link href="https://www.aei.org/foreign-and-defense-policy/good-luck-to-ron-prosor-israels-incoming-ambassador" />
+    <id>tag:thinktanktracker.github.io,2026:fccee7d1fcf601c3</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Daniel J. Samet</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="us-politics" />
+    <summary>Israel appointed former ambassador Ron Prosor to represent it in Washington as the bilateral relationship comes under increasing strain. His diplomatic experience includes previous posts in Germany, the United Kingdom, and at the United Nations, but new political pressures in the United States make the assignment difficult.</summary>
+  </entry>
+  <entry>
+    <title>Barack Obama Wants a Bigger FCC Role Online—The FCC’s Record Says No — Cato Institute</title>
+    <link href="https://www.cato.org/blog/obama-wants-bigger-fcc-role-online-fccs-record-says-no" />
+    <id>tag:thinktanktracker.github.io,2026:c4c9b656b28bacc6</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>David Inserra</name>
+    </author>
+    <category term="technology" />
+    <category term="us-politics" />
+    <summary>Barack Obama favors a larger role for the Federal Communications Commission in regulating online activity. The commentary argues that the FCC’s record weighs against expansion because broader authority could chill Americans’ expression.</summary>
+  </entry>
+  <entry>
+    <title>Walter Olson: My Last Two Years’ Worth of Election Law Writing — Cato Institute</title>
+    <link href="https://www.cato.org/blog/last-three-years-worth-election-law-writing" />
+    <id>tag:thinktanktracker.github.io,2026:54c758e2bd4f5fd3</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Walter Olson</name>
+    </author>
+    <category term="us-politics" />
+    <summary>Walter Olson’s catalog brings together his work on election law and election administration since December 2024. It includes written articles, televised panels, and podcasts.</summary>
+  </entry>
+  <entry>
+    <title>The Education Freedom Movement Must Resist the Bootlegger Bane — Cato Institute</title>
+    <link href="https://www.cato.org/blog/education-freedom-movement-must-resist-bootlegger-bane" />
+    <id>tag:thinktanktracker.github.io,2026:4dd4d8d179f56205</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Matthew Ladner</name>
+    </author>
+    <category term="other" />
+    <summary>Private school choice should give students and teachers more freedom to choose among schools and teaching methods. The movement should also protect their ability to create new schools and develop new educational approaches.</summary>
+  </entry>
+  <entry>
+    <title>Natural Gas Bans and CO2 Emissions — Cato Institute</title>
+    <link href="https://www.cato.org/blog/natural-gas-bans-co2-emissions" />
+    <id>tag:thinktanktracker.github.io,2026:fbe8ce9b256a5ac7</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Peter Van Doren</name>
+    </author>
+    <category term="energy-climate" />
+    <category term="us-politics" />
+    <summary>Some local governments in Democratic-leaning parts of the United States are banning natural gas. The commentary asks what is driving those decisions and examines their relationship to carbon dioxide emissions.</summary>
+  </entry>
+  <entry>
+    <title>Removing the roadblocks from Europe’s electric avenue — Bruegel</title>
+    <link href="https://www.bruegel.org/policy-brief/removing-roadblocks-europes-electric-avenue" />
+    <id>tag:thinktanktracker.github.io,2026:d5f1fbf550cb005d</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Alexander Roth</name>
+    </author>
+    <author>
+      <name>Jono Henderson</name>
+    </author>
+    <author>
+      <name>Thomas Mramor</name>
+    </author>
+    <author>
+      <name>Simone Tagliapietra</name>
+    </author>
+    <author>
+      <name>Georg Zachmann</name>
+    </author>
+    <category term="europe" />
+    <category term="energy-climate" />
+    <category term="industrial-policy" />
+    <summary>Electricity has accounted for around 23 percent of EU final energy consumption for a decade, even as the power supply has become cleaner. Lowering electricity prices relative to fossil fuels, helping households and industry meet upfront costs, and improving grid access would accelerate electrification.</summary>
+  </entry>
+  <entry>
+    <title>Donald Trump Shouldn’t Let Summitry Stall Taiwan Arms Sales — Heritage Foundation</title>
+    <link href="https://www.heritage.org/china/commentary/donald-trump-shouldnt-let-summitry-stall-taiwan-arms-sales" />
+    <id>tag:thinktanktracker.github.io,2026:7dfb5f8a6c134c09</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Brent Sadler</name>
+    </author>
+    <author>
+      <name>Allen Zhang</name>
+    </author>
+    <category term="china" />
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>Xi Jinping is expected to press Donald Trump to scale back U.S. support for Taiwan at their G20 meeting. The commentary argues that Trump should approve the arms package already cleared by Congress and keep U.S. security commitments to Taiwan outside the negotiations.</summary>
+  </entry>
+  <entry>
+    <title>U.S. and India Should Invest Together To Break China’s Grip on Supply Chains — Heritage Foundation</title>
+    <link href="https://www.heritage.org/trade/commentary/us-and-india-should-invest-together-break-chinas-grip-supply-chains" />
+    <id>tag:thinktanktracker.github.io,2026:5bc846dc365641de</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Kriti Upadhyaya</name>
+    </author>
+    <category term="china" />
+    <category term="trade" />
+    <category term="industrial-policy" />
+    <summary>Chinese restrictions on rare-earth exports disrupted manufacturers in both the United States and India. A jointly backed fund could use public and private capital to invest in critical industries and diversify the two countries’ supply chains.</summary>
+  </entry>
+  <entry>
+    <title>Larry Krasner: The Worst District Attorney in America — Heritage Foundation</title>
+    <link href="https://www.heritage.org/crime-and-justice/report/larry-krasner-the-worst-district-attorney-america" />
+    <id>tag:thinktanktracker.github.io,2026:dcb5d2b86cd22d66</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Charles Stimson</name>
+    </author>
+    <category term="us-politics" />
+    <summary>A Heritage Foundation legal memorandum assesses Philadelphia District Attorney Larry Krasner’s conduct against the duties of an elected prosecutor. It argues that his record shows repeated failures of prosecutorial judgment, management of the office, and adherence to the rule of law.</summary>
+  </entry>
+  <entry>
+    <title>Criminal Migrants Are Waiting in Mexico for Democrats To Open the Borders — Heritage Foundation</title>
+    <link href="https://www.heritage.org/border-security/commentary/criminal-migrants-are-waiting-mexico-democrats-open-the-borders" />
+    <id>tag:thinktanktracker.github.io,2026:3e9e3bbb4a62fa38</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Todd Bensman</name>
+    </author>
+    <category term="us-politics" />
+    <category term="geopolitics" />
+    <summary>Facing a U.S. tariff threat, Mexico broke up a Honduran migrant caravan before it approached the U.S. border. The commentary asks whether these caravans signal renewed migration pressure and what might happen if U.S. border policy changes.</summary>
+  </entry>
+  <entry>
+    <title>Arctic Security and the High North: U.S. Strategy, Allied Posture, and Competition for the North — Heritage Foundation</title>
+    <link href="https://www.heritage.org/defense/report/arctic-security-and-the-high-north-us-strategy-allied-posture-and-competition-the" />
+    <id>tag:thinktanktracker.github.io,2026:1460e5c65976be03</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Wilson Beaver</name>
+    </author>
+    <author>
+      <name>Jordan Embree</name>
+    </author>
+    <author>
+      <name>Kana Walsh</name>
+    </author>
+    <category term="security" />
+    <category term="geopolitics" />
+    <category term="energy-climate" />
+    <summary>Growing Chinese and Russian activity in the Arctic has prompted the United States to put more emphasis on the region. The report connects Arctic early warning to North American defense and identifies retreating sea ice and emerging shipping routes as factors in strategic competition.</summary>
+  </entry>
+  <entry>
+    <title>Four Ways Cities and Counties Can Support Residents’ Financial Resilience Before and After Disasters — Urban Institute</title>
+    <link href="https://www.urban.org/urban-wire/four-ways-cities-and-counties-can-support-residents-financial-resilience-and-after" />
+    <id>tag:thinktanktracker.github.io,2026:8ea9d53eefffb3eb</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Eleanor Pratt</name>
+    </author>
+    <author>
+      <name>Anna Doñate</name>
+    </author>
+    <author>
+      <name>Vivian Liu</name>
+    </author>
+    <category term="finance" />
+    <category term="development" />
+    <summary>Disasters can deepen financial hardship for households with little savings, inadequate insurance, or limited access to aid. Case studies show how cities and counties can use local relationships and coordinate services to make financial support part of disaster preparedness, response, and recovery.</summary>
+  </entry>
+  <entry>
+    <title>How Home-Based Provider Leadership Shapes Better Child Care Policy — Urban Institute</title>
+    <link href="https://www.urban.org/urban-wire/how-home-based-provider-leadership-shapes-better-child-care-policy" />
+    <id>tag:thinktanktracker.github.io,2026:2c0ac7df7f5d5cb5</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Eve Mefferd</name>
+    </author>
+    <author>
+      <name>Diane Schilder</name>
+    </author>
+    <author>
+      <name>Stephanie M Curenton</name>
+    </author>
+    <category term="labor" />
+    <category term="development" />
+    <summary>Home-based providers serve many U.S. families but are often left out of early education and care policy discussions. Flexible funding and compensation for providers’ time can help them participate directly in developing policies that affect their work.</summary>
+  </entry>
+  <entry>
+    <title>Five Ways California Can Invest in Community Colleges to Catalyze an Inclusive AI Workforce — Urban Institute</title>
+    <link href="https://www.urban.org/urban-wire/five-ways-california-can-invest-community-colleges-catalyze-inclusive-ai-workforce" />
+    <id>tag:thinktanktracker.github.io,2026:1ada1479c9cd4ee2</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Hoori S. Kalamkarian</name>
+    </author>
+    <author>
+      <name>Ryan Kelsey</name>
+    </author>
+    <category term="technology" />
+    <category term="labor" />
+    <summary>California’s community colleges can help workers prepare for jobs and skill requirements that are changing with AI. State funding could expand faculty training in AI literacy and give instructors more capacity to incorporate AI into teaching and student support.</summary>
+  </entry>
+  <entry>
+    <title>How China Obtained Export-Controlled AI Chips—and How to Stop It — CFR</title>
+    <link href="https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it" />
+    <id>tag:thinktanktracker.github.io,2026:9ead780dad3d6791</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Chris McGuire</name>
+    </author>
+    <category term="china" />
+    <category term="technology" />
+    <category term="trade" />
+    <summary>The Nvidia and Megaspeed case has drawn attention to the enforcement of U.S. controls on advanced AI chips. Gaps between Chinese and Taiwanese trade figures suggest the scale of possible diversion and underscore the need for stronger oversight.</summary>
+  </entry>
+  <entry>
+    <title>Takeaways from the G20 Summit in Miami — CSIS</title>
+    <link href="https://www.csis.org/analysis/takeaways-g20-summit-miami" />
+    <id>tag:thinktanktracker.github.io,2026:7c1bad51a5ebb7ef</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Brian Hart</name>
+    </author>
+    <author>
+      <name>Maria Snegovaya</name>
+    </author>
+    <author>
+      <name>Gregory B. Poling</name>
+    </author>
+    <author>
+      <name>Ilaria Mazzocco</name>
+    </author>
+    <author>
+      <name>Oge Onubogu</name>
+    </author>
+    <author>
+      <name>Aidan Powers-Riggs</name>
+    </author>
+    <author>
+      <name>Aman Thakker</name>
+    </author>
+    <category term="trade" />
+    <category term="geopolitics" />
+    <category term="china" />
+    <summary>The United States used the Miami G20 summit to emphasize growth and supply chain resilience, but bilateral meetings often drew more attention. The assessments examine U.S.–China tensions, disputes over critical minerals, and the trade negotiations that follow the summit.</summary>
+  </entry>
+  <entry>
+    <title>Financial News (Korea) Written Interview with Navin Girishankar — CSIS</title>
+    <link href="https://www.csis.org/analysis/financial-news-korea-written-interview-navin-girishankar" />
+    <id>tag:thinktanktracker.github.io,2026:1bba885e82b12ec0</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Navin Girishankar</name>
+    </author>
+    <category term="technology" />
+    <category term="industrial-policy" />
+    <category term="trade" />
+    <summary>In a written interview with Financial News, Navin Girishankar describes South Korea’s semiconductor boom as both a source of export growth and a concentration risk. He cautions that demand and productivity gains from AI remain uncertain even as investment and borrowing rise.</summary>
+  </entry>
+  <entry>
+    <title>The High Cost of Delaying Venezuela’s Transition — CSIS</title>
+    <link href="https://www.csis.org/analysis/high-cost-delaying-venezuelas-transition" />
+    <id>tag:thinktanktracker.github.io,2026:ccc62d2756da0c1c</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Mary Speck</name>
+    </author>
+    <category term="emerging-markets" />
+    <category term="geopolitics" />
+    <category term="energy-climate" />
+    <summary>Polling shows that Venezuelans remain hopeful about the future, but nearly half now believe their country is going in the wrong direction. The analysis argues that prioritizing an oil-led economic recovery while postponing political change is increasingly at odds with public opinion.</summary>
+  </entry>
+  <entry>
+    <title>China’s New Approach to Economic Retaliation — CSIS</title>
+    <link href="https://www.csis.org/analysis/chinas-new-approach-economic-retaliation" />
+    <id>tag:thinktanktracker.github.io,2026:73457df1a81d35a5</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Francesca Ghiretti</name>
+    </author>
+    <category term="china" />
+    <category term="trade" />
+    <category term="sanctions" />
+    <category term="europe" />
+    <summary>Chinese economic restrictions have shifted from a focus on neighboring countries toward more rapid retaliation against the United States and Europe using domestic legal authority. The analysis argues that EU members should take this pattern into account when designing their supply chain measures and prepare to respond together.</summary>
+  </entry>
+  <entry>
+    <title>Privacy Gaps Make AI-Cyber Threats Worse — CSIS</title>
+    <link href="https://www.csis.org/analysis/privacy-gaps-make-ai-cyber-threats-worse" />
+    <id>tag:thinktanktracker.github.io,2026:40e80bf0c7c0b58b</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Justin Sherman</name>
+    </author>
+    <category term="technology" />
+    <category term="security" />
+    <summary>Gaps in U.S. privacy protections leave sensitive information widely exposed and increase the risks of AI-enabled cyberattacks for government agencies, businesses, and individuals. A comprehensive federal privacy law, with additional protections where national security requires them, could reduce that exposure.</summary>
+  </entry>
+  <entry>
+    <title>Defining the Frontier in Biotechnology for Regulatory Framework — CSIS</title>
+    <link href="https://www.csis.org/analysis/defining-frontier-biotechnology-regulatory-framework" />
+    <id>tag:thinktanktracker.github.io,2026:540538461b77a767</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Shruti Sharma</name>
+    </author>
+    <author>
+      <name>Chris Fall</name>
+    </author>
+    <category term="technology" />
+    <category term="industrial-policy" />
+    <category term="security" />
+    <summary>Governments need criteria for deciding which biotechnology activities warrant security safeguards while preserving routine research and commercial activity. The analysis proposes a framework to help regulators balance security with continued innovation.</summary>
+  </entry>
+  <entry>
+    <title>Nuclear Rules of the Road: Accountability in an Era of Great Power Competition — CSIS</title>
+    <link href="https://www.csis.org/analysis/nuclear-rules-road-accountability-era-great-power-competition" />
+    <id>tag:thinktanktracker.github.io,2026:71e21ce66014e95d</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Heather Williams</name>
+    </author>
+    <author>
+      <name>Diya Ashtakala</name>
+    </author>
+    <author>
+      <name>Madeleine Riggs</name>
+    </author>
+    <category term="security" />
+    <category term="geopolitics" />
+    <summary>Russia and China continue to participate in international nuclear institutions even as their actions challenge established norms. The brief argues that the United States and United Kingdom can coordinate diplomatic efforts to strengthen accountability while preserving the consensus that multilateral institutions need.</summary>
+  </entry>
+  <entry>
+    <title>States Weekly: — CSIS</title>
+    <link href="https://www.csis.org/analysis/states-weekly-december-16-2026" />
+    <id>tag:thinktanktracker.github.io,2026:591bed21f0b2ce0b</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Aryan D’Rozario</name>
+    </author>
+    <category term="energy-climate" />
+    <category term="development" />
+    <category term="other" />
+    <summary>Recent Indian state policy decisions include Gujarat’s plan to contain antimicrobial resistance and Manipur’s new child welfare policy. Delhi also approved a system that refunds consumers for returning bottles and other packaging.</summary>
+  </entry>
+  <entry>
+    <title>Rising Prices Drove Protests Globally in 2026 — Carnegie Endowment</title>
+    <link href="https://carnegieendowment.org/emissary/2026/12/rising-prices-global-protest-2026" />
+    <id>tag:thinktanktracker.github.io,2026:c57a00a9f4696b1f</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Judy Lee</name>
+    </author>
+    <author>
+      <name>Thomas Carothers</name>
+    </author>
+    <category term="energy-climate" />
+    <category term="geopolitics" />
+    <category term="emerging-markets" />
+    <summary>Fuel prices surged after the Iran war began and helped drive protests in multiple countries. Carnegie’s Global Protest Tracker recorded 111 new demonstrations in 2026, with fuel prices and the broader cost of living emerging as the leading drivers.</summary>
+  </entry>
+  <entry>
+    <title>How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia — Atlantic Council</title>
+    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-us-south-korea-and-japan-can-cooperate-more-effectively-in-northeast-asia" />
+    <id>tag:thinktanktracker.github.io,2026:6f1506173c121af2</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Markus Garlauskas</name>
+    </author>
+    <author>
+      <name>Bee Yun Jo</name>
+    </author>
+    <author>
+      <name>Brian Kerg</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>China’s growing regional power and closer cooperation between North Korea and Russia are increasing pressure on the United States, South Korea, and Japan. The issue brief calls for closer consultation and stronger institutions to sustain cooperation through bilateral disputes and changes in U.S. regional policy.</summary>
+  </entry>
+  <entry>
+    <title>The G20 lives to fight another day — Atlantic Council</title>
+    <link href="https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day" />
+    <id>tag:thinktanktracker.github.io,2026:8b8a59af4aac4394</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Alisha Chhangani and Josh Lipsky</name>
+    </author>
+    <category term="china" />
+    <category term="trade" />
+    <category term="geopolitics" />
+    <category term="energy-climate" />
+    <category term="technology" />
+    <summary>Nineteen of the G20’s twenty-one members endorsed the Doral Declaration, showing the forum can still draw broad support despite deep disagreements. Brazil withheld its endorsement, South Africa was excluded from the summit, and divisions over trade, energy, and AI governance exposed the limits of consensus.</summary>
+  </entry>
+  <entry>
+    <title>Strategic Litigation Quarterly Newsletter: A look back at 2026 — Atlantic Council</title>
+    <link href="https://www.atlanticcouncil.org/content-series/strategic-litigation/strategic-litigation-quarterly-newsletter-a-look-back-at-2026" />
+    <id>tag:thinktanktracker.github.io,2026:a6123cfb87717640</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Strategic Litigation Project</name>
+    </author>
+    <category term="china" />
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>The Strategic Litigation Project’s year-end newsletter recounts its work to make evidence of abuses in Iran available to national prosecutors. It also highlights research on spyware and cybercrime and efforts to secure justice for victims through asset recovery.</summary>
+  </entry>
+  <entry>
+    <title>Ukraine Military Situation Report | December 16 — Hudson Institute</title>
+    <link href="https://www.hudson.org/national-security-defense/ukraine-military-situation-report-december-16-can-kasapoglu" />
+    <id>tag:thinktanktracker.github.io,2026:5a94fc1c580ee37a</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Can Kasapoğlu</name>
+    </author>
+    <category term="europe" />
+    <category term="security" />
+    <category term="geopolitics" />
+    <summary>Russia continued its winter air campaign while Ukraine faced delays in receiving air-defense supplies from partners. The update also notes growing defense-industrial cooperation between Germany and Ukraine.</summary>
+  </entry>
+  <entry>
+    <title>World Leaders, a Summit, and a Political Prisoner — Hudson Institute</title>
+    <link href="https://www.hudson.org/human-rights/world-leaders-summit-political-prisoner-olivia-enos-michael-sobolik" />
+    <id>tag:thinktanktracker.github.io,2026:033461f183ce8dc5</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Olivia Enos</name>
+    </author>
+    <author>
+      <name>Michael Sobolik</name>
+    </author>
+    <category term="china" />
+    <category term="geopolitics" />
+    <summary>Donald Trump’s meeting with Xi Jinping offers an opportunity to press for the release of Dr. Gulshan Abbas, who is detained in China. The authors point to the earlier release of pastor Jin Mingri as a precedent for raising the issue.</summary>
+  </entry>
+  <entry>
+    <title>This Man May Have the World’s Hardest Job — Hudson Institute</title>
+    <link href="https://www.hudson.org/foreign-policy/man-may-have-worlds-hardest-job" />
+    <id>tag:thinktanktracker.github.io,2026:1093df6571e044d9</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Walter Russell Mead</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>Israeli Prime Minister Gadi Eisenkot takes office with strong regional partnerships but difficult security challenges, including a continuing war and tensions with Iran. He also faces a predecessor, Benjamin Netanyahu, who has returned to power after previous defeats.</summary>
+  </entry>
+  <entry>
+    <title>Exploring the "Optimal Pathway" to AUKUS Pillar II Success — RAND</title>
+    <link href="https://www.rand.org/pubs/research_reports/RRA3536-1.html" />
+    <id>tag:thinktanktracker.github.io,2026:405ef99e0555fbe9</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Scott W. Harold</name>
+    </author>
+    <author>
+      <name>Laurinda L. Rohn</name>
+    </author>
+    <author>
+      <name>Heidi Peters</name>
+    </author>
+    <author>
+      <name>Austin Wyatt</name>
+    </author>
+    <author>
+      <name>Stuart Dee</name>
+    </author>
+    <author>
+      <name>James Black</name>
+    </author>
+    <author>
+      <name>Camille Reeves</name>
+    </author>
+    <author>
+      <name>Jennifer D. P. Moroney</name>
+    </author>
+    <author>
+      <name>Michael Cecire</name>
+    </author>
+    <author>
+      <name>Andrew Dowse</name>
+    </author>
+    <author>
+      <name>Austin Smidt</name>
+    </author>
+    <author>
+      <name>Kristina Novakovic</name>
+    </author>
+    <author>
+      <name>Conlan Ellis</name>
+    </author>
+    <author>
+      <name>Ryan J. Bain</name>
+    </author>
+    <category term="security" />
+    <category term="technology" />
+    <category term="geopolitics" />
+    <summary>The report examines how Australia, the United Kingdom, and the United States could improve cooperation under the second pillar of AUKUS. It compares options for how the partners organize development and acquisition of advanced defense technology.</summary>
+  </entry>
+  <entry>
+    <title>Perspectives on Prognostication and Hospice for Nursing Home Residents Living With Alzheimer's Disease and Related Dementias — RAND</title>
+    <link href="https://www.rand.org/pubs/external_publications/EP71563.html" />
+    <id>tag:thinktanktracker.github.io,2026:759062792838ac11</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Natalie C. Ernecoff</name>
+    </author>
+    <author>
+      <name>Aerielle Belk</name>
+    </author>
+    <author>
+      <name>Paola Rosa</name>
+    </author>
+    <author>
+      <name>Laura C. Hanson</name>
+    </author>
+    <author>
+      <name>Tamar Klaiman</name>
+    </author>
+    <category term="technology" />
+    <category term="other" />
+    <summary>Interviews with nursing home clinicians, administrators, and researchers examined whether an electronic health record tool could help identify residents with dementia who might benefit from hospice. The study also explored what facilities would need to put such a tool into practice.</summary>
+  </entry>
+  <entry>
+    <title>Mapping the terrain of AI in research — RAND</title>
+    <link href="https://www.rand.org/pubs/research_reports/RRA5216-1.html" />
+    <id>tag:thinktanktracker.github.io,2026:c6c750dd1b777757</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Youmna Hashem</name>
+    </author>
+    <author>
+      <name>Teodora Chis</name>
+    </author>
+    <author>
+      <name>Ishita Puri</name>
+    </author>
+    <author>
+      <name>Adam Urwick</name>
+    </author>
+    <author>
+      <name>Alec Ross</name>
+    </author>
+    <author>
+      <name>Jacqueline von Seth</name>
+    </author>
+    <author>
+      <name>Giulia Tomba</name>
+    </author>
+    <author>
+      <name>Salil Gunashekar</name>
+    </author>
+    <category term="technology" />
+    <category term="europe" />
+    <summary>A review of existing studies examines how researchers adopt AI, their attitudes toward it, and the potential effects on research. The findings helped shape the United Kingdom’s first national survey on AI use in research in 2026.</summary>
+  </entry>
+  <entry>
+    <title>Mapping the terrain of AI in research — RAND</title>
+    <link href="https://www.rand.org/pubs/research_reports/RRA5216-2.html" />
+    <id>tag:thinktanktracker.github.io,2026:b239c60b00286739</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Salil Gunashekar</name>
+    </author>
+    <author>
+      <name>Youmna Hashem</name>
+    </author>
+    <author>
+      <name>Giulia Tomba</name>
+    </author>
+    <author>
+      <name>Gianluca Boo</name>
+    </author>
+    <author>
+      <name>Jacqueline von Seth</name>
+    </author>
+    <author>
+      <name>Manuel Hernandez Gonzalez</name>
+    </author>
+    <author>
+      <name>Tuula Petersen</name>
+    </author>
+    <author>
+      <name>Teodora Chis</name>
+    </author>
+    <category term="technology" />
+    <category term="europe" />
+    <summary>Britain’s national survey on AI in research establishes a baseline for how researchers use the technology, what shapes adoption, and what effects they perceive. The 3,545 responses are intended to inform policy on responsible and effective AI use in research.</summary>
+  </entry>
+  <entry>
+    <title>Violence Mars Nigeria’s Upcoming Elections — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/16/nigeria-pre-election-violence-abubakar-attack-vote" />
+    <id>tag:thinktanktracker.github.io,2026:a0c4e7c89061bfec</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Nosmot Gbadamosi</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <category term="emerging-markets" />
+    <summary>A Nigerian presidential candidate survived an alleged assassination attempt as the country prepares for elections. The incident and rising civilian deaths underscore security concerns ahead of the vote.</summary>
+  </entry>
+  <entry>
+    <title>Trump and Modi Announce ‘Interim’ Trade Deal — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit" />
+    <id>tag:thinktanktracker.github.io,2026:604b96ff91d1023c</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Michael Kugelman</name>
+    </author>
+    <category term="trade" />
+    <category term="geopolitics" />
+    <category term="emerging-markets" />
+    <summary>Donald Trump and Narendra Modi announced an interim U.S.–India trade deal signed on the sidelines of the G20 summit. The agreement marks progress in bilateral trade talks while leaving the final terms unresolved.</summary>
+  </entry>
+  <entry>
+    <title>Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20" />
+    <id>tag:thinktanktracker.github.io,2026:8630b154a391f3f7</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Alexandra Sharp</name>
+    </author>
+    <category term="europe" />
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>Russia and Ukraine exchanged prisoners in Belarus for a second consecutive day with U.S. envoys present. If completed, the exchange would return more than 3,400 people and be the largest since Russia’s full-scale invasion began in 2022.</summary>
+  </entry>
+  <entry>
+    <title>The UK–EU reset can secure an easy win: digital finance — Chatham House</title>
+    <link href="https://www.chathamhouse.org/2026/12/uk-eu-reset-can-secure-easy-win-digital-finance" />
+    <id>tag:thinktanktracker.github.io,2026:4a4e96e7cc1618a9</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Chatham House</name>
+    </author>
+    <category term="finance" />
+    <category term="technology" />
+    <category term="europe" />
+    <summary>Digital finance offers a relatively straightforward area for the United Kingdom and EU to deepen cooperation as they reset their relationship. Working together on tokenization and fintech could open economic opportunities and build momentum for closer ties.</summary>
+  </entry>
+  <entry>
+    <title>Pursuing space development and sovereignty in the Asia-Pacific — IISS</title>
+    <link href="https://www.iiss.org/online-analysis/online-analysis/2026/12/pursuing-space-development-and-sovereignty-in-the-asia-pacific" />
+    <id>tag:thinktanktracker.github.io,2026:8099930c16454987</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Wakana Asano</name>
+    </author>
+    <category term="technology" />
+    <category term="security" />
+    <summary>Three Asia-Pacific countries differ in the political backing they give their space programs. Better digital connectivity and security depend on overcoming technical hurdles and finding resources in a complex international environment.</summary>
+  </entry>
+  <entry>
+    <title>In Pacific AI diplomacy, the process is the product — Lowy Institute</title>
+    <link href="https://www.lowyinstitute.org/the-interpreter/in-pacific-ai-diplomacy-the-process-is-the-product" />
+    <id>tag:thinktanktracker.github.io,2026:a8330be692d4f72f</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Raphael Merx</name>
+    </author>
+    <category term="technology" />
+    <category term="geopolitics" />
+    <summary>Australia could link officials across the Pacific and Timor-Leste in a peer network and share AI tools and computing capacity. Working through safety questions together could build ties among governments, firms, and universities that outlast individual grants.</summary>
+  </entry>
+  <entry>
+    <title>Your top 10 most-read articles on The Interpreter, 2026 — Lowy Institute</title>
+    <link href="https://www.lowyinstitute.org/the-interpreter/your-top-10-most-read-articles-on-the-interpreter-2026" />
+    <id>tag:thinktanktracker.github.io,2026:3d6d9afaa6691ba0</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Daniel Flitton</name>
+    </author>
+    <category term="other" />
+    <summary>The Interpreter recorded its largest annual readership in 2026. Mark Carney’s Davos speech prompted a flurry of pitches, and Anthony Albanese’s comments on China’s long-term ambitions also drew extensive analysis.</summary>
+  </entry>
+  <entry>
+    <title>Australia and Europe Should Compare Notes on How Chinese Investment Adapts — Asia Society Policy Institute</title>
+    <link href="https://asiasociety.org/policy-institute/australia-and-europe-should-compare-notes-how-chinese-investment-adapts" />
+    <id>tag:thinktanktracker.github.io,2026:b9f1266e470188c0</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-16T12:00:00Z</published>
+    <author>
+      <name>Asia Society Policy Institute</name>
+    </author>
+    <category term="china" />
+    <category term="europe" />
+    <category term="finance" />
+    <summary>Australia and Europe face similar challenges as Chinese investors adapt to investment screening. Their existing channels for cooperation could help officials compare how investment patterns are changing and how their reviews respond.</summary>
+  </entry>
+  <entry>
+    <title>Treasury’s Financial Surveillance Dragnet Just Hit a Wall — Cato Institute</title>
+    <link href="https://www.cato.org/commentary/treasurys-financial-surveillance-dragnet-just-hit-wall" />
+    <id>tag:thinktanktracker.github.io,2026:5984f4636c3a640c</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-15T12:00:00Z</published>
+    <author>
+      <name>Nicholas Anthony</name>
+    </author>
+    <category term="finance" />
+    <category term="us-politics" />
+    <summary>The U.S. Treasury has encountered resistance to broad financial surveillance. The dispute concerns how far the government can go in monitoring financial activity to fight crime while protecting individual rights.</summary>
+  </entry>
+  <entry>
+    <title>Violent Video Games Make Kids Violent? A Psychologist Examines the Science — Cato Institute</title>
+    <link href="https://www.cato.org/commentary/violent-video-games-make-kids-violent-psychologist-examines-science" />
+    <id>tag:thinktanktracker.github.io,2026:6344827e230d939b</id>
+    <updated>2026-12-17T12:21:11Z</updated>
+    <published>2026-12-15T12:00:00Z</published>
+    <author>
+      <name>Adam Omary</name>
+    </author>
+    <category term="technology" />
+    <category term="other" />
+    <summary>Fears that violent video games make children violent fit a wider pattern of overstating the harms of online activity. Efforts to keep young people safe online should take account of children’s capacity to use technology responsibly.</summary>
+  </entry>
   <entry>
     <title>No Work-Around: The Navy’s Yearslong Recovery and the Choices It Demands — AEI</title>
     <link href="https://www.aei.org/research-products/report/no-workaround-the-navys-yearslong-recovery-and-the-choices-it-demands" />
@@ -4663,1031 +5660,5 @@
     <category term="europe" />
     <category term="trade" />
     <summary>Europe still has too few tools to defend its economy against China, and its current China toolbox buys time rather than restoring competitiveness. The piece appeared in The Parliament Magazine.</summary>
-  </entry>
-  <entry>
-    <title>Limits to Arbitrage and Prediction Market Efficiency: The Case of PredictIt — Cato Institute</title>
-    <link href="https://www.cato.org/research-briefs-economic-policy/limits-arbitrage-prediction-market-efficiency-case-predictit" />
-    <id>tag:thinktanktracker.github.io,2026:203f986bf34f6c82</id>
-    <updated>2026-12-10T14:47:57Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Eric Zitzewitz</name>
-    </author>
-    <category term="finance" />
-    <summary>PredictIt's $850 per-contract risk limit and 10 percent fee on profits restricted arbitrage, allowing persistent pricing errors and lowering price accuracy even in heavily traded markets. The study compares PredictIt with Betfair, which lacks comparable limits, and examines the platform after its 2025 relaunch.</summary>
-  </entry>
-  <entry>
-    <title>Federal Reserve’s Consumer Protection Bureaucracy Requires Oversight — Cato Institute</title>
-    <link href="https://www.cato.org/briefing-paper/federal-reserves-consumer-protection-bureaucracy-requires-oversight" />
-    <id>tag:thinktanktracker.github.io,2026:3a6a8c1133bfd681</id>
-    <updated>2026-12-10T14:47:57Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Jai Kedia</name>
-    </author>
-    <author>
-      <name>Solveig Singleton</name>
-    </author>
-    <author>
-      <name>Norbert J. Michel</name>
-    </author>
-    <category term="monetary" />
-    <category term="finance" />
-    <category term="us-politics" />
-    <summary>The Fed's Division of Consumer and Community Affairs keeps growing while its responsibilities shrink. Because the Fed is self-funded and outside the appropriations process, Congress lacks its main oversight lever over the Fed's nonmonetary functions.</summary>
-  </entry>
-  <entry>
-    <title>Surveillance Without Safeguards: Government Monitoring and the Constitution — Cato Institute</title>
-    <link href="https://www.cato.org/testimony/surveillance-without-safeguards-government-monitoring-constitution" />
-    <id>tag:thinktanktracker.github.io,2026:6882639b666a425c</id>
-    <updated>2026-12-10T14:47:57Z</updated>
-    <published>2026-12-02T12:00:00Z</published>
-    <author>
-      <name>Laura Bondank-Harmon</name>
-    </author>
-    <category term="us-politics" />
-    <category term="technology" />
-    <summary>Testimony before two House Judiciary subcommittees argues that automated license plate readers, facial recognition and related tools let government track people in real time and retroactively, often without a warrant, and calls for constitutional safeguards. Using a hypothetical veteran attending a rally, it shows how routine surveillance can flag lawful political expression.</summary>
-  </entry>
-  <entry>
-    <title>The midterms upended conventional wisdom about how pickup truck owners vote — Brookings</title>
-    <link href="https://www.brookings.edu/articles/the-midterms-upended-conventional-wisdom-about-how-pickup-truck-owners-vote" />
-    <id>tag:thinktanktracker.github.io,2026:bc38b46662bc4c80</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Aaron Klein</name>
-    </author>
-    <author>
-      <name>Anisha Singhal</name>
-    </author>
-    <category term="us-politics" />
-    <category term="energy-climate" />
-    <summary>States with more pickup trucks saw larger Democratic gains in the 2026 midterms: each 10% increase in pickup trucks on the road is associated with a 1.2 percentage point rise in Democratic vote share, while states with more EVs stayed redder. The authors read this as evidence that high gas prices pushed truck owners to break with past voting patterns.</summary>
-  </entry>
-  <entry>
-    <title>Teaching Schoolchildren a Reflective Patriotism: The Bobby Kennedy Pathway — AEI</title>
-    <link href="https://www.aei.org/research-products/report/teaching-schoolchildren-a-reflective-patriotism-the-bobby-kennedy-pathway" />
-    <id>tag:thinktanktracker.github.io,2026:a836e1ef5f18c24a</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Richard D. Kahlenberg</name>
-    </author>
-    <author>
-      <name>Ruy Teixeira</name>
-    </author>
-    <category term="us-politics" />
-    <category term="other" />
-    <summary>Young Americans express low patriotism after growing up amid right-wing defiance of democratic norms and left-wing pessimism about the country. The authors urge schools to follow Robert F. Kennedy's liberal patriotism: teach what distinguishes America from nondemocratic societies, give an honest but hopeful account of its history, drop race-essentialist teaching, and promote national service.</summary>
-  </entry>
-  <entry>
-    <title>A U.S. Foreign Policy for a Multipolar World — Foreign Affairs</title>
-    <link href="https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world" />
-    <id>tag:thinktanktracker.github.io,2026:06bc96f5d4a6f96c</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Sara Jacobs</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="us-politics" />
-    <summary>The post-Cold War unipolar moment is over: China has built global clout, Europe acts more independently, and Brazil, India and Nigeria are rising. A Democratic congresswoman argues that bipartisan efforts to preserve US dominance have produced strategic paralysis, and that Democrats need a foreign policy fit for a multipolar world.</summary>
-  </entry>
-  <entry>
-    <title>America’s Vanishing Diplomats — Foreign Affairs</title>
-    <link href="https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats" />
-    <id>tag:thinktanktracker.github.io,2026:00369ebca1dddf90</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Linda Thomas-Greenfield</name>
-    </author>
-    <author>
-      <name>Jennifer L. Davis</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="us-politics" />
-    <summary>Mass departures and cuts at the State Department since 2025 have hollowed out US diplomacy. Two former senior diplomats lay out the costs of losing experienced staff for American influence and crisis response abroad.</summary>
-  </entry>
-  <entry>
-    <title>Are These Nihilistic Young People ‘Terrorists’? — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist" />
-    <id>tag:thinktanktracker.github.io,2026:9c5be4fcc1985997</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Julie Chernov Hwang and Jacob Ware</name>
-    </author>
-    <category term="security" />
-    <summary>An online movement that studies and lionizes mass killers inspired seven attacks across several countries in 13 days in October, including school shootings and stabbings in France, Poland and South Africa. The authors argue the True Crime Community is now an international threat with distinct regional forms, and weigh whether it should be classed as terrorism.</summary>
-  </entry>
-  <entry>
-    <title>Legal Limitations on the Use of Export Controls for AI Models — CSET</title>
-    <link href="https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models" />
-    <id>tag:thinktanktracker.github.io,2026:9ad560aae44d06a8</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>CSET</name>
-    </author>
-    <category term="technology" />
-    <category term="geopolitics" />
-    <category term="trade" />
-    <summary>Export controls have become a central AI governance tool under both the Biden and Trump administrations, and now reach intangible assets such as model weights and outputs. The report maps the regulatory, statutory and constitutional limits on that authority, noting that restrictions on communicating information face legal hurdles that have rarely been litigated.</summary>
-  </entry>
-  <entry>
-    <title>Modi in Canada: trade warms, trust lags — Lowy Institute</title>
-    <link href="https://www.lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags" />
-    <id>tag:thinktanktracker.github.io,2026:838c7bc58664c81a</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Saira Bano</name>
-    </author>
-    <category term="trade" />
-    <category term="geopolitics" />
-    <summary>Canada and India are close to concluding a Comprehensive Economic Partnership Agreement after seven negotiating rounds, targeting C$70 billion in two-way trade by 2030. Modi's visit to Toronto and Ottawa could mark the breakthrough, but trust strained by past disputes still lags the trade momentum.</summary>
-  </entry>
-  <entry>
-    <title>Trade openness means little without predictable policy — Lowy Institute</title>
-    <link href="https://www.lowyinstitute.org/the-interpreter/trade-openness-means-little-without-predictable-policy" />
-    <id>tag:thinktanktracker.github.io,2026:88b859a8dd74e274</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Mia Mikic</name>
-    </author>
-    <author>
-      <name>Sherry Stephenson</name>
-    </author>
-    <category term="trade" />
-    <summary>G20 economies introduced 206 restrictive trade measures in the first half of 2026, more than in all of 2025. A new ICC Open Market Index covering 29 economies adds a trade policy volatility component, which reshuffles the rankings and puts CPTPP members on top while pushing the United States down.</summary>
-  </entry>
-  <entry>
-    <title>India–UK CETA: New Delhi has London over a barrel on Scotch whisky — Lowy Institute</title>
-    <link href="https://www.lowyinstitute.org/the-interpreter/india-uk-ceta-new-delhi-has-london-over-a-barrel-on-scotch-whisky" />
-    <id>tag:thinktanktracker.github.io,2026:b2e9b9fb1560d84a</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Sanchari Ghosh</name>
-    </author>
-    <category term="trade" />
-    <summary>A dispute over how customs classifies bulk Scotch has idled British shipments to India since the India-UK trade agreement took effect on 15 July 2026, even though duties were cut from 150% to 75%. The row shows a gap between India's customs interpretations and the tariff concessions its government negotiated.</summary>
-  </entry>
-  <entry>
-    <title>Clean Investment Monitor: Q3 2026 Global Update — Rhodium Group</title>
-    <link href="https://rhg.com/research/clean-investment-monitor-q3-2026-global-update" />
-    <id>tag:thinktanktracker.github.io,2026:be6cff45abe8fb59</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Rhodium Group</name>
-    </author>
-    <category term="china" />
-    <category term="energy-climate" />
-    <category term="finance" />
-    <summary>Global clean technology investment reached nearly $450 billion in Q3 2026, up 3.3% from Q2 and 5.5% from Q3 2025, driven by EV sales and clean power installations while manufacturing capex fell. The rebound brings 2026 close to 2025's record $1.9 trillion, after investment ran 11% below year-earlier levels in the first half.</summary>
-  </entry>
-  <entry>
-    <title>The Conference Board Measure of CEO Confidence™ for China | H2 2026 — Conference Board China Center</title>
-    <link href="https://www.conference-board.org/publications/The-Conference-Board-Measure-of-CEO-Confidence-for-China-H2-2026" />
-    <id>tag:thinktanktracker.github.io,2026:e8d96fe1d78f112e</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-10T12:00:00Z</published>
-    <author>
-      <name>Conference Board China Center</name>
-    </author>
-    <category term="china" />
-    <category term="finance" />
-    <summary>CEO confidence for China fell to 51 in H2 2026 from 56 in H1, cooling toward neutral as assessments of current business conditions weakened markedly. Expectations for CEOs' own sales, profit and capital investment improved.</summary>
-  </entry>
-  <entry>
-    <title>AI has created an invisible governance crisis — Brookings</title>
-    <link href="https://www.brookings.edu/articles/ai-has-created-an-invisible-governance-crisis" />
-    <id>tag:thinktanktracker.github.io,2026:5d0c8fda9ad6eee6</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Renée Cummings</name>
-    </author>
-    <author>
-      <name>Josie Stewart</name>
-    </author>
-    <category term="technology" />
-    <summary>AI governance is hampered by opacity: outsiders can see little of how models work, and behavior can shift after deployment. The authors call for rules that mandate visibility, distribute oversight, build in contestability and require continuous measurement.</summary>
-  </entry>
-  <entry>
-    <title>Supporting youth learning and well-being through family and school collaboration in Kazakhstan — Brookings</title>
-    <link href="https://www.brookings.edu/articles/supporting-youth-learning-and-well-being-through-family-and-school-collaboration-in-kazakhstan" />
-    <id>tag:thinktanktracker.github.io,2026:a1316e19b1faf345</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Emily Markovich Morris</name>
-    </author>
-    <author>
-      <name>Richaa Hoysala</name>
-    </author>
-    <author>
-      <name>Maral Nuridin</name>
-    </author>
-    <category term="development" />
-    <summary>A study of family-school engagement in Kazakhstan's secondary schools finds that adolescent students need more family involvement, not less. The report offers policy recommendations for building family-centered education systems.</summary>
-  </entry>
-  <entry>
-    <title>Strict liability and mandatory insurance for AI developers could improve AI safety — Brookings</title>
-    <link href="https://www.brookings.edu/articles/strict-liability-and-mandatory-insurance-for-ai-developers-could-improve-ai-safety" />
-    <id>tag:thinktanktracker.github.io,2026:0a46524d0b84d134</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>David Beier</name>
-    </author>
-    <author>
-      <name>Mark MacCarthy</name>
-    </author>
-    <category term="technology" />
-    <category term="us-politics" />
-    <summary>Congress could pair a mandatory predeployment safety-testing regime for AI models with strict liability and compulsory liability insurance for developers. Strict liability would give developers an incentive to take safety precautions, though it would not automatically become the litigation standard under current law.</summary>
-  </entry>
-  <entry>
-    <title>Risk reclassified: The changing geography of homeowners insurance prices — Brookings</title>
-    <link href="https://www.brookings.edu/articles/risk-reclassified-the-changing-geography-of-homeowners-insurance-prices" />
-    <id>tag:thinktanktracker.github.io,2026:9dd343b13c207635</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Judson Boomhower</name>
-    </author>
-    <author>
-      <name>Meredith Fowlie</name>
-    </author>
-    <category term="finance" />
-    <category term="energy-climate" />
-    <summary>Using State Farm filings, the authors reconstruct implied premiums for a standardized policy in every populated square-kilometer cell in California, Colorado and Texas from 2010 to 2025. They examine how the shift from coarse, experience-based rating to granular catastrophe-model rating changes premium geography and where mitigation could offset higher costs.</summary>
-  </entry>
-  <entry>
-    <title>How many children are affected by parental immigrant detention? — Brookings</title>
-    <link href="https://www.brookings.edu/articles/how-many-children-are-affected-by-parental-immigrant-detention-2" />
-    <id>tag:thinktanktracker.github.io,2026:4d66ebd2e54e7d61</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Maria Cancian</name>
-    </author>
-    <author>
-      <name>Nissi Cantu</name>
-    </author>
-    <author>
-      <name>Lanikque Howard</name>
-    </author>
-    <author>
-      <name>Eileen Powell</name>
-    </author>
-    <author>
-      <name>Emily Snider</name>
-    </author>
-    <author>
-      <name>Tara Watson</name>
-    </author>
-    <category term="us-politics" />
-    <category term="labor" />
-    <summary>Updated estimate of how many US children are affected by a parent's immigration detention, using data on the administration's detention figures. The authors present the methodology and a data appendix.</summary>
-  </entry>
-  <entry>
-    <title>The administration has detained 480,000 immigrants: What do we know about their children? — Brookings</title>
-    <link href="https://www.brookings.edu/articles/the-administration-has-detained-480000-immigrants-what-do-we-know-about-their-children" />
-    <id>tag:thinktanktracker.github.io,2026:a2de7166725249f0</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Maria Cancian</name>
-    </author>
-    <author>
-      <name>Nissi Cantu</name>
-    </author>
-    <author>
-      <name>Lanikque Howard</name>
-    </author>
-    <author>
-      <name>Emily Snider</name>
-    </author>
-    <author>
-      <name>Tara Watson</name>
-    </author>
-    <category term="us-politics" />
-    <category term="labor" />
-    <summary>With 480,000 immigrants detained by the administration, the authors assemble what is known about the children of detainees, including estimates of how many are affected. The updated analysis comes with a data appendix.</summary>
-  </entry>
-  <entry>
-    <title>What the Film Industry Can Teach Lawmakers About Tax Reform — AEI</title>
-    <link href="https://www.aei.org/economics/what-the-film-industry-can-teach-lawmakers-about-tax-reform" />
-    <id>tag:thinktanktracker.github.io,2026:cd5e085522e26caa</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Kyle Pomerleau</name>
-    </author>
-    <category term="tax" />
-    <category term="fiscal" />
-    <summary>Ahead of a House Ways and Means hearing on film tax policy, the author argues lawmakers should skip the proposed film tax credit that Trump has backed and revisit the expired Section 181 deduction. Section 181 let producers deduct costs as paid, up to $15 million, which reflects the sound principle that businesses should deduct costs when incurred.</summary>
-  </entry>
-  <entry>
-    <title>An “Unexpected Rebuke” of President Trump’s Equity Deals — Cato Institute</title>
-    <link href="https://www.cato.org/blog/unexpected-rebuke-trumps-equity-deals" />
-    <id>tag:thinktanktracker.github.io,2026:097f18fb1f95756a</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Tad DeHaven</name>
-    </author>
-    <category term="industrial-policy" />
-    <category term="us-politics" />
-    <summary>The apparent demise of the Senate NDAA and House DPA provisions that would have given the executive branch express authority to take ownership stakes in private companies removes one avenue for expanding federal equity stakes. The author reads this as a rebuke of Trump's equity deals.</summary>
-  </entry>
-  <entry>
-    <title>The Education Freedom Movement: Taking Stock of the State of Play — Cato Institute</title>
-    <link href="https://www.cato.org/blog/education-freedom-movement-taking-stock-state-play" />
-    <id>tag:thinktanktracker.github.io,2026:da6eafb0fab8e11f</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Matthew Ladner</name>
-    </author>
-    <category term="us-politics" />
-    <category term="other" />
-    <summary>Parents have had to defend their right to direct their children's education against successive political and institutional opponents. The post takes stock of where the school choice movement stands and what threats remain.</summary>
-  </entry>
-  <entry>
-    <title>The Fed’s Consumer Protection Division Needs Oversight — Cato Institute</title>
-    <link href="https://www.cato.org/blog/feds-consumer-protection-division-needs-oversight" />
-    <id>tag:thinktanktracker.github.io,2026:b6cd84c7c04b497f</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Solveig Singleton</name>
-    </author>
-    <category term="monetary" />
-    <category term="finance" />
-    <category term="us-politics" />
-    <summary>The Fed's Division of Consumer and Community Affairs has become bloated as its responsibilities have shrunk, illustrating wider bureaucratization at the central bank. Funding the Fed's regulatory work through congressional appropriations would let Congress better understand and control it.</summary>
-  </entry>
-  <entry>
-    <title>FISA Title VII Reauthorization Fight Resumes — Cato Institute</title>
-    <link href="https://www.cato.org/blog/fisa-title-vii-reauthorization-fight-resumes" />
-    <id>tag:thinktanktracker.github.io,2026:205d102b3c5c5383</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Patrick G. Eddington</name>
-    </author>
-    <category term="security" />
-    <category term="us-politics" />
-    <summary>As the fight over reauthorizing FISA Title VII resumes, a provision in the bill would require the FISA Court to give top preference to amicus candidates drawn from a list supplied by Congress rather than by the Court. The post objects to this shift in who selects the amici.</summary>
-  </entry>
-  <entry>
-    <title>STOP CSAM in the NDAA Will Not Protect Kids from Exploitation — Cato Institute</title>
-    <link href="https://www.cato.org/blog/stop-csam-ndaa-will-not-protect-kids-exploitation" />
-    <id>tag:thinktanktracker.github.io,2026:85cf309f932b1600</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>David Inserra</name>
-    </author>
-    <category term="technology" />
-    <category term="us-politics" />
-    <summary>The STOP CSAM provisions attached to the NDAA are well intentioned but counterproductive, and would not deliver the child protection they promise.</summary>
-  </entry>
-  <entry>
-    <title>Unconstitutional California Recycling Provisions Create Opportunity for Broader Reform — Tax Foundation</title>
-    <link href="https://taxfoundation.org/blog/california-epr-program-reform" />
-    <id>tag:thinktanktracker.github.io,2026:1a546d4352789b4d</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Adam Hoffer</name>
-    </author>
-    <author>
-      <name>Jacob Macumber-Rosin</name>
-    </author>
-    <category term="tax" />
-    <category term="energy-climate" />
-    <summary>A court has enjoined California's recyclability definitions in SB 343 as likely unconstitutional, and the state's extended producer responsibility program under SB 54 depends on them. Proceeding to collect related fees risks refunds with interest, so California should reexamine a program whose problems go beyond semantics.</summary>
-  </entry>
-  <entry>
-    <title>Preparing the EU budget for enlargement: lessons from the Montenegro package — Bruegel</title>
-    <link href="https://www.bruegel.org/analysis/preparing-eu-budget-enlargement-lessons-montenegro-package" />
-    <id>tag:thinktanktracker.github.io,2026:8fe2bb550629240c</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Zsolt Darvas</name>
-    </author>
-    <author>
-      <name>Clara Lyk-Jensen</name>
-    </author>
-    <category term="europe" />
-    <category term="fiscal" />
-    <summary>The Commission's accession package for Montenegro adds €3.2 billion to the 2028-2034 EU budget, about 0.16 percent of the proposed total. Its methodology is opaque and departs from EU rules, and since similar packages for Albania, Moldova and Ukraine would follow the same principles, several improvements are needed.</summary>
-  </entry>
-  <entry>
-    <title>Stronger State Tax Revenues Mask Mounting Budget Pressures: State Tax and Economic Review, 2026 Q2 — Urban Institute</title>
-    <link href="https://www.urban.org/research/publication/stronger-state-tax-revenues-mask-mounting-budget-pressures" />
-    <id>tag:thinktanktracker.github.io,2026:d5295b50c57d0cfa</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Lucy Dadayan</name>
-    </author>
-    <category term="fiscal" />
-    <category term="tax" />
-    <summary>State tax revenue rose 6.2 percent nominally in fiscal 2026, but gains were concentrated in a few states by strong stock markets and nonwithholding income tax payments, while real growth was modest or negative in many others. A weakening labor market, past tax cuts, rising spending pressures and changing federal funding are narrowing state fiscal flexibility.</summary>
-  </entry>
-  <entry>
-    <title>Outdoor Workers Face Dangerous Heat on 4 in 10 Summer Days — Urban Institute</title>
-    <link href="https://www.urban.org/research/publication/outdoor-workers-face-dangerous-heat-4-10-summer-days" />
-    <id>tag:thinktanktracker.github.io,2026:5d7eeda3ca37be6e</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Lisa Dubay</name>
-    </author>
-    <author>
-      <name>Vincent Pancini</name>
-    </author>
-    <author>
-      <name>Lisa Clemans-Cope</name>
-    </author>
-    <category term="labor" />
-    <category term="energy-climate" />
-    <summary>Outdoor workers faced dangerous heat on 41.7 percent of summer days, with Black workers at 52.0 percent and Hispanic workers at 48.4 percent versus 37.5 percent for white workers. With federal heat rules stalled and only six states protecting workers, the brief outlines the core elements of heat standards that states and localities can adopt.</summary>
-  </entry>
-  <entry>
-    <title>Properly Structured Fixed Income–Funded Land Leases with Leasehold Mortgages Can Improve Affordability with Traditional Homeownership Economic Benefits — Urban Institute</title>
-    <link href="https://www.urban.org/research/publication/properly-structured-fixed-income-funded-land-leases-leasehold-mortgages-can" />
-    <id>tag:thinktanktracker.github.io,2026:d4a18ba1bd972549</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Michael Stegman</name>
-    </author>
-    <category term="finance" />
-    <category term="other" />
-    <summary>Well-designed land leases with purchase options, evaluated across models from Estately, Jubilee and Cedar, can cut monthly payments by 15 to 20 percent and down payments by roughly 40 percent while preserving most of homeownership's wealth-building benefits. They help buyers constrained by debt-to-income limits.</summary>
-  </entry>
-  <entry>
-    <title>The AfD Now Leads a German State. What Comes Next? — CFR</title>
-    <link href="https://www.cfr.org/articles/the-afd-now-leads-a-german-state-what-comes-next" />
-    <id>tag:thinktanktracker.github.io,2026:142805e1b5b4360b</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Liana Fix</name>
-    </author>
-    <category term="europe" />
-    <category term="geopolitics" />
-    <summary>The AfD took power in Saxony-Anhalt after Ulrich Siegmund was elected premier with at least five votes from non-AfD lawmakers, the first far-right-led state government in postwar Germany. The firewall has broken at the state level but not yet federally, and the outcome may reflect conservative willingness to cooperate.</summary>
-  </entry>
-  <entry>
-    <title>The Next Cost Curve in Biology: Predictions Meet Petri Dishes — CSIS</title>
-    <link href="https://www.csis.org/analysis/next-cost-curve-biology-predictions-meet-petri-dishes" />
-    <id>tag:thinktanktracker.github.io,2026:58014e5799936135</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Shruti Sharma</name>
-    </author>
-    <author>
-      <name>Chandresh Harjivan</name>
-    </author>
-    <category term="technology" />
-    <summary>AI could drive the next big drop in the cost of biological discovery, as falling sequencing costs from about $100 million per genome in 2001 to a few hundred dollars by 2022 did, helped by explicit public targets. Realizing it requires investment in experimental infrastructure and measurable cost-reduction goals.</summary>
-  </entry>
-  <entry>
-    <title>Enhancing Australia’s Defense Sustainment for Contested Environments — CSIS</title>
-    <link href="https://www.csis.org/analysis/enhancing-australias-defense-sustainment-contested-environments" />
-    <id>tag:thinktanktracker.github.io,2026:1540d98551fcc907</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Cynthia R. Cook</name>
-    </author>
-    <author>
-      <name>Carl Rhodes</name>
-    </author>
-    <author>
-      <name>Audrey Aldisert</name>
-    </author>
-    <author>
-      <name>David G. Batcheler</name>
-    </author>
-    <author>
-      <name>Awais Hanif</name>
-    </author>
-    <author>
-      <name>Alek Jovovic</name>
-    </author>
-    <category term="security" />
-    <summary>Australia's sustainment ecosystem is vulnerable because of its small market, distance from allies, workforce limits and reliance on long global supply chains and foreign-owned primes. Case studies show sustainment cannot be treated as downstream, and Defence should address its most consequential dependencies with a tailored mix of domestic capability, stockpiles, redundancy and partnerships.</summary>
-  </entry>
-  <entry>
-    <title>States Weekly: — CSIS</title>
-    <link href="https://www.csis.org/analysis/states-weekly-december-9-2026" />
-    <id>tag:thinktanktracker.github.io,2026:0d2fcfcdd6291979</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Aryan D’Rozario</name>
-    </author>
-    <category term="other" />
-    <summary>Weekly roundup of Indian state policy actions, including Goa's compressed biogas policy, Haryana's industrial policy guidelines, Ladakh's startup policy, and Tamil Nadu's elderly health insurance scheme. Also covers Maharashtra spa guidelines and Himachal Pradesh's extended flavored tobacco ban.</summary>
-  </entry>
-  <entry>
-    <title>Trendlines December 2026 Newsletter — CSIS</title>
-    <link href="https://www.csis.org/analysis/trendlines-december-2026-newsletter" />
-    <id>tag:thinktanktracker.github.io,2026:a1ca5c1b9c4bab86</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Joyce Bongongo</name>
-    </author>
-    <author>
-      <name>Grace Dereemer</name>
-    </author>
-    <category term="trade" />
-    <category term="geopolitics" />
-    <summary>With APEC held in Shenzhen and the G20 coming to Doral, Florida, tariff relief, critical minerals access and nuclear cooperation are emerging as the main bargaining chips in dealmaking diplomacy. The newsletter's full analysis is in the PDF.</summary>
-  </entry>
-  <entry>
-    <title>AI’s Development Dividend Isn’t Automatic, but National Transformation Plans Can Unlock It — Carnegie Endowment</title>
-    <link href="https://carnegieendowment.org/research/2026/12/artificial-intelligence-ai-development-dividend-national-transformation-plan" />
-    <id>tag:thinktanktracker.github.io,2026:167d1043811a2bde</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>McNair</name>
-    </author>
-    <author>
-      <name>David</name>
-    </author>
-    <author>
-      <name>George</name>
-    </author>
-    <author>
-      <name>Rachel</name>
-    </author>
-    <category term="technology" />
-    <category term="development" />
-    <category term="emerging-markets" />
-    <summary>AI's development dividend for low- and middle-income countries is not automatic, and capital is concentrating outside the development system. Donors, development banks, the UN, NGOs, tech firms and philanthropists should back government-led national transformation plans for integrating AI into development.</summary>
-  </entry>
-  <entry>
-    <title>‘Skinny deals’ are the path forward for the US–Mexico economic relationship — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship" />
-    <id>tag:thinktanktracker.github.io,2026:6fa0e688f077e3e9</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Roy Blunt and Rogelio Ramirez de la O</name>
-    </author>
-    <category term="trade" />
-    <category term="geopolitics" />
-    <category term="china" />
-    <summary>With the 2026 USMCA review unresolved, US-Mexico negotiations stalled after three rounds, and talks with Canada stalled, three interim deals could be unveiled at the G20. They would phase out Section 232 steel and aluminum tariffs, cut headline auto tariffs, and carve out Section 301 tariffs, in exchange for verifiable commitments on Chinese investment, transshipment and overcapacity.</summary>
-  </entry>
-  <entry>
-    <title>Shape Change, Don’t React to It — Hudson Institute</title>
-    <link href="https://www.hudson.org/foreign-policy/shape-change-dont-react-it-nadia-schadlow" />
-    <id>tag:thinktanktracker.github.io,2026:25ea3b6611797944</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Nadia Schadlow</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <summary>Entering 2027, Russia-China-Iran-North Korea alignment, faster-changing warfare driven by AI and drones, renegotiated alliances, and institutions lagging technological change are systemic shifts rather than passing disruptions. The US should build a coordinated strategy against the adversary axis, accelerate acquisition reform, and experiment with new organizational forms.</summary>
-  </entry>
-  <entry>
-    <title>Winging It — Hudson Institute</title>
-    <link href="https://www.hudson.org/national-security-defense/winging-it-gil-guerra" />
-    <id>tag:thinktanktracker.github.io,2026:20ed53214527a9ab</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Gil Guerra</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <summary>A Canadian amateur pilot's 15-minute leaflet flyover of Havana drew almost no response from Cuba's air force, exposing gaps in its air defenses after a year of setbacks. His erratic behavior and Canadian citizenship make a credible US response to any shootdown harder, while roughly 1,000 Cuban-American pilots in South Florida could mount copycat flights that push Havana toward building anti-aircraft capacity.</summary>
-  </entry>
-  <entry>
-    <title>Armenia-Azerbaijan Peace Agreement: The Constitutional Challenge — Hudson Institute</title>
-    <link href="https://www.hudson.org/foreign-policy/armenia-azerbaijan-peace-agreement-constitutional-challenge-luke-coffey" />
-    <id>tag:thinktanktracker.github.io,2026:5e2d327b12257a39</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Luke Coffey</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <summary>Azerbaijan insists Armenia remove implicit territorial claims from its constitution before signing a peace treaty, and the preamble's reference to the 1990 independence declaration is the sticking point. Armenia's Constitutional Court has barred amending the preamble, so a wholly new constitution, drafted by Pashinyan and published November 23, is the likeliest route. It needs a two-thirds parliamentary vote, at least six opposition votes, and a referendum open to Russian and Iranian interference.</summary>
-  </entry>
-  <entry>
-    <title>Ukraine Military Situation Report | December 9 — Hudson Institute</title>
-    <link href="https://www.hudson.org/national-security-defense/ukraine-military-situation-report-december-9-can-kasapoglu" />
-    <id>tag:thinktanktracker.github.io,2026:f3ea88e1d4c634a5</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Can Kasapoğlu</name>
-    </author>
-    <category term="security" />
-    <category term="geopolitics" />
-    <summary>Front lines were largely static despite higher tempo, as Russia's cheap jet-powered drone-missile hybrids and Ukraine's shortage of F-16 air-to-air missiles strain its air defense. Ukraine has authorized the Triton amphibious ground robot, among several new designs, to sustain frontline logistics across water. Sweden's Patriot deployment to Poland could add Russia-NATO friction.</summary>
-  </entry>
-  <entry>
-    <title>Prevalence of Problematic Media Use Patterns Among US Adolescents and Young Adults — RAND</title>
-    <link href="https://www.rand.org/pubs/external_publications/EP71484.html" />
-    <id>tag:thinktanktracker.github.io,2026:d6b771998ffcb11c</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Jonathan H. Cantor</name>
-    </author>
-    <author>
-      <name>Ryan K. McBain</name>
-    </author>
-    <author>
-      <name>Melissa Kay Diliberti</name>
-    </author>
-    <author>
-      <name>Fang Zhang</name>
-    </author>
-    <author>
-      <name>Joshua Breslau</name>
-    </author>
-    <author>
-      <name>Alyssa Burnett</name>
-    </author>
-    <author>
-      <name>Heather Bianchi</name>
-    </author>
-    <author>
-      <name>Jason M. Nagata</name>
-    </author>
-    <author>
-      <name>Ateev Mehrotra</name>
-    </author>
-    <author>
-      <name>Bradley D. Stein</name>
-    </author>
-    <author>
-      <name>Dimitri A. Christakis</name>
-    </author>
-    <author>
-      <name>Lauren Hale</name>
-    </author>
-    <author>
-      <name>Hao Yu</name>
-    </author>
-    <category term="other" />
-    <summary>A national survey of US adolescents and young adults measures the prevalence of five problematic media use patterns, from binge and heavy use to possible media use disorder, and compares them across demographic groups.</summary>
-  </entry>
-  <entry>
-    <title>Modi’s Canada Detour Reflects Diplomatic U-Turn — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/09/modi-canada-visit-carney-g20-diplomacy-trade" />
-    <id>tag:thinktanktracker.github.io,2026:a2a76e66cb034753</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Michael Kugelman</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="trade" />
-    <summary>Modi's December 11-12 visit to Canada, his first bilateral trip since 2015, ahead of the G-20 marks a sharp reversal after years of strained relations. Ties with Carney's government have been repaired quickly, with trade and diplomacy at the center.</summary>
-  </entry>
-  <entry>
-    <title>Iran Declares Nationwide Shutdown Over Fuel Shortages, Flu Outbreak — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast" />
-    <id>tag:thinktanktracker.github.io,2026:1a5190c2efd7dee6</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Alexandra Sharp</name>
-    </author>
-    <category term="energy-climate" />
-    <category term="sanctions" />
-    <category term="geopolitics" />
-    <summary>Iran declared a one-day nationwide shutdown over fuel shortages and a flu outbreak, less than 24 hours after new US sanctions on its oil industry, pointing to a hard winter for its economy. The newsletter also covers the Fed's rate hike and new EU protective trade measures.</summary>
-  </entry>
-  <entry>
-    <title>What About Myanmar’s Digital Genocide? — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/09/myanmar-digital-genocide-facebook-rohingya" />
-    <id>tag:thinktanktracker.github.io,2026:5051e01ba4d71d36</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Uma Fox and Richard A. Wilson</name>
-    </author>
-    <category term="other" />
-    <summary>The ICJ's ruling that Myanmar committed genocide against the Rohingya was a first for a state, but it declined to find that military officials incited genocide through Facebook and other online speech. That left the Genocide Convention's incitement offense undefined for the digital era.</summary>
-  </entry>
-  <entry>
-    <title>The Death of German Exceptionalism — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/09/afd-germany-saxony-anhalt-exceptionalism" />
-    <id>tag:thinktanktracker.github.io,2026:58e07d0bd0e0f860</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Paul Hockenos</name>
-    </author>
-    <category term="europe" />
-    <category term="other" />
-    <summary>The far-right AfD won the Saxony-Anhalt state premiership on December 8 with 44 of 83 votes, five from outside the party, after taking 44 percent in September. The result breaches the mainstream firewall against the far right for the first time since the Nazi era.</summary>
-  </entry>
-  <entry>
-    <title>Can the U.S.-Africa Business Summit Mend Economic Ties? — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/09/us-africa-business-summit-mauritius-trade-economic-ties" />
-    <id>tag:thinktanktracker.github.io,2026:50e5f66e95e4a2d8</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Nosmot Gbadamosi</name>
-    </author>
-    <category term="trade" />
-    <category term="development" />
-    <summary>The 18th US-Africa Business Summit in Mauritius, held at an awkward moment in US-Africa relations, has countries seeking trade deals and generating real optimism. US firms such as KoBold Metals are pursuing mineral projects across the continent.</summary>
-  </entry>
-  <entry>
-    <title>Fed Hikes Rates—and Signals More to Come — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/09/federal-reserve-raises-interest-rates-trump-kevin-warsh-inflation" />
-    <id>tag:thinktanktracker.github.io,2026:9beefcb37a240c2a</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Keith Johnson</name>
-    </author>
-    <category term="monetary" />
-    <category term="us-politics" />
-    <summary>The Fed voted unanimously to raise rates by a quarter point despite White House pressure, the second hike under Chair Kevin Warsh. Inflation is near 4 percent, driven by the Iran war and energy prices, tariffs, an AI buildout and broad price increases, and the Fed signals further hikes next year.</summary>
-  </entry>
-  <entry>
-    <title>Georgia’s Pro-Russian Government Is Banning Opposition Parties — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/09/georgia-opposition-ban-parties-protests" />
-    <id>tag:thinktanktracker.github.io,2026:e0c672a9e2e4b14c</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Ani Chkhikvadze</name>
-    </author>
-    <category term="geopolitics" />
-    <summary>Georgia's ruling Georgian Dream party is seeking a Constitutional Court ban on five opposition parties ahead of the 2028 elections, under an article allowing bans on parties that threaten the constitutional order. A court stacked with loyalists is hearing the case, which would end multiparty democracy even though most Georgians favor closer ties with the West.</summary>
-  </entry>
-  <entry>
-    <title>The Dangerous Mirage of AI Dominance — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/09/artificial-intelligence-ai-mirage-danger-united-states-china" />
-    <id>tag:thinktanktracker.github.io,2026:ba581b64ce2b87dd</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Michael J. Mazarr</name>
-    </author>
-    <category term="china" />
-    <category term="technology" />
-    <category term="geopolitics" />
-    <summary>Washington's belief that beating China to superintelligence guarantees decisive power is a mirage, and the Jensen Huang saga shows it spans critics and defenders alike. Pursuing AI dominance at all costs risks lasting damage without delivering a durable geopolitical advantage.</summary>
-  </entry>
-  <entry>
-    <title>Turning up: Australia at the Colombo Security Conclave — Lowy Institute</title>
-    <link href="https://www.lowyinstitute.org/the-interpreter/turning-up-australia-at-the-colombo-security-conclave" />
-    <id>tag:thinktanktracker.github.io,2026:68fac7ca443ec915</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Lisa Singh</name>
-    </author>
-    <author>
-      <name>Tushar Joshi</name>
-    </author>
-    <category term="security" />
-    <category term="geopolitics" />
-    <summary>Australia sent a senior DFAT official as a guest to the eighth Colombo Security Conclave meeting in the Maldives, alongside Malaysia. The attendance carries no formal standing but signals Canberra is turning Indian Ocean rhetoric into engagement with the newly institutionalized grouping, and a possible future observer role.</summary>
-  </entry>
-  <entry>
-    <title>Australia will need new AUKUS champions in a reshuffled US Congress — Lowy Institute</title>
-    <link href="https://www.lowyinstitute.org/the-interpreter/australia-will-need-new-aukus-champions-in-a-reshuffled-us-congress" />
-    <id>tag:thinktanktracker.github.io,2026:d8d3b0154c29bca9</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Tom Corben</name>
-    </author>
-    <category term="security" />
-    <category term="us-politics" />
-    <summary>After Republican losses in the November midterms, committee leadership will mostly swap between Republican chairs and Democratic ranking members, preserving working relationships. But heavy turnover, including half of House Foreign Affairs' Republicans leaving, means Canberra must build new AUKUS champions in Congress.</summary>
-  </entry>
-  <entry>
-    <title>New energy vehicles + Pharmaceutical innovation + SMEs — MERICS</title>
-    <link href="https://merics.org/en/merics-briefs/new-energy-vehicles-pharmaceutical-innovation-smes" />
-    <id>tag:thinktanktracker.github.io,2026:fcfa56d2d620abdc</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Andreas Mischer</name>
-    </author>
-    <author>
-      <name>Sophia Pradels</name>
-    </author>
-    <author>
-      <name>Esther Goreichy</name>
-    </author>
-    <category term="china" />
-    <category term="industrial-policy" />
-    <category term="technology" />
-    <category term="europe" />
-    <summary>China's new five-year sector plans target a 70% NEV share of new passenger car sales and large-scale highly autonomous driving by 2030, a pharma sector with 25% of global first-in-class drugs, 22,000 'little giant' SMEs, deeper self-reliance in industrial foundations, and next-generation batteries with 15,000-cycle lifespans. MERICS judges several goals (autonomous driving, five $1 billion drugs) ambitious, and warns that European carmakers and suppliers face growing dependence on Chinese tech and that EU pharmaceutical-ingredient dependencies will deepen. The brief also logs Q4 policy and corporate news, including DeepSeek's CNY 105.5 billion round and YMTC's planned Star board listing.</summary>
-  </entry>
-  <entry>
-    <title>China’s Economy in 2027: What to Watch at the Central Economic Work Conference — Asia Society Policy Institute</title>
-    <link href="https://asiasociety.org/policy-institute/chinas-economy-2027-what-watch-central-economic-work-conference" />
-    <id>tag:thinktanktracker.github.io,2026:40673ee33e88d098</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-09T12:00:00Z</published>
-    <author>
-      <name>Asia Society Policy Institute</name>
-    </author>
-    <category term="china" />
-    <category term="fiscal" />
-    <category term="finance" />
-    <summary>The December 7 Politburo meeting signaled broad continuity: macro policy stays 'basically stable' but fiscal policy is to be 'more proactive and effective', and employment-first now sits alongside domestic demand expansion as a top priority amid labor-market strain. It also called for better mechanisms to stabilize capital markets after the recent sell-off. Ahead of the Central Economic Work Conference, Beijing must balance growth, jobs, market stability and technological ambitions while deferring the deeper reforms needed to rebalance the economy.</summary>
-  </entry>
-  <entry>
-    <title>Blue States’ Economic Agenda Can’t Hide Their Deadly New Policy Move — Heritage Foundation</title>
-    <link href="https://www.heritage.org/life/commentary/blue-states-economic-agenda-cant-hide-their-deadly-new-policy-move" />
-    <id>tag:thinktanktracker.github.io,2026:c8992441b06fcd6b</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-08T12:00:00Z</published>
-    <author>
-      <name>Liana Graham</name>
-    </author>
-    <category term="us-politics" />
-    <category term="other" />
-    <summary>After Democrats won six new state trifectas in the midterms, assisted-suicide legislation is likely to advance in states such as Minnesota, Wisconsin, Nevada, Arizona, Michigan and Pennsylvania, potentially lifting the number of permitting states from 13 plus DC to 19. The author contends it corrupts medicine, raises overall suicide rates and increasingly coerces religious providers, citing Canada's rise from about 1,000 to over 16,000 assisted deaths a year.</summary>
-  </entry>
-  <entry>
-    <title>Spain Just Tore Down Europe’s Firewall Against the Populist Right — Heritage Foundation</title>
-    <link href="https://www.heritage.org/europe/commentary/spain-just-tore-down-europes-firewall-against-the-populist-right" />
-    <id>tag:thinktanktracker.github.io,2026:c105db99d9315386</id>
-    <updated>2026-12-10T14:44:03Z</updated>
-    <published>2026-12-08T12:00:00Z</published>
-    <author>
-      <name>Mike Gonzalez</name>
-    </author>
-    <category term="europe" />
-    <category term="geopolitics" />
-    <summary>Spain's center-right Partido Popular and Vox won the election (PP 133 seats, Vox 52), ousting Sanchez, and a national PP-Vox coalition would be the first to break Europe's 'cordon sanitaire' against the populist right. The author argues this will ease immigration, tax and regulatory burdens, remove a thorn in Trump's side, shift Spain's Latin America ties, and pressure Germany's CDU over its refusal to work with the AfD.</summary>
-  </entry>
-  <entry>
-    <title>Beijing’s proposed export controls are as much about tech leadership as national security — MERICS</title>
-    <link href="https://merics.org/en/comment/beijings-proposed-export-controls-are-much-about-tech-leadership-national-security" />
-    <id>tag:thinktanktracker.github.io,2026:5a38608ce32446bd</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-08T12:00:00Z</published>
-    <author>
-      <name>Niklas Hintermayer</name>
-    </author>
-    <category term="china" />
-    <category term="technology" />
-    <category term="industrial-policy" />
-    <category term="trade" />
-    <summary>Beijing proposes adding 40 items to its Catalogue of Technologies Prohibited and Restricted for Export, lifting the total to 172 entries and covering AI, solar PV and biotech. Though framed as national security, the controls also serve industrial policy and geopolitics by keeping model weights, source code, chip designs and know-how in China, and could catch corporate acquisitions and overseas operations. For Europe, already hit by raw-material controls, China's more surgical targeting of entities and frontier technologies complicates supply chain diversification and could leave users of Chinese open-weight models on older versions.</summary>
-  </entry>
-  <entry>
-    <title>China and US tighten biotech industry controls, but keep licensing deals flowing — MERICS</title>
-    <link href="https://merics.org/en/comment/china-and-us-tighten-biotech-industry-controls-keep-licensing-deals-flowing" />
-    <id>tag:thinktanktracker.github.io,2026:8f3ce4ff74de9836</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-08T12:00:00Z</published>
-    <author>
-      <name>MERICS</name>
-    </author>
-    <category term="china" />
-    <category term="technology" />
-    <category term="trade" />
-    <summary>China proposed banning ownership transfer of cell and gene therapy and siRNA drug platforms and requiring licenses for target-discovery technologies, while the US Treasury proposed barring US investment in key Chinese biotech segments. Both sides have left licensing of individual drugs untouched, a 'control the roots, not the fruit' consensus that protects platforms while keeping out-licensing, Chinese biotech's main funding source, flowing. Near-term effects on Europe look modest, but pending US legislation could extend scrutiny to licensing.</summary>
-  </entry>
-  <entry>
-    <title>Solar PV controls could make it even harder for competitors to catch up with China — MERICS</title>
-    <link href="https://merics.org/en/comment/solar-pv-controls-could-make-it-even-harder-competitors-catch-china" />
-    <id>tag:thinktanktracker.github.io,2026:3ce3ff6218eecafe</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-08T12:00:00Z</published>
-    <author>
-      <name>Johanna Krebs</name>
-    </author>
-    <category term="china" />
-    <category term="energy-climate" />
-    <category term="industrial-policy" />
-    <category term="trade" />
-    <summary>Beijing's proposed export controls on 12 solar PV manufacturing technologies, justified by national security, would mainly hinder foreign competitors such as India while leaving panel exports untouched. They come as Chinese producers face overcapacity and consolidation, and as the US war against Iran lifts global demand for clean energy. For Europe the controls would hamper efforts to find alternatives to Chinese PV suppliers.</summary>
-  </entry>
-  <entry>
-    <title>China expands its toolbox for controlling AI technology — MERICS</title>
-    <link href="https://merics.org/en/comment/china-expands-its-toolbox-controlling-ai-technology" />
-    <id>tag:thinktanktracker.github.io,2026:c5e2659225bb05bd</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-08T12:00:00Z</published>
-    <author>
-      <name>Elizabeth Ru-Tung Sun</name>
-    </author>
-    <category term="china" />
-    <category term="technology" />
-    <category term="industrial-policy" />
-    <summary>China's draft export rules put 23 AI technologies among 40 items slated for prohibition or licensing, including frontier models ranking in the top 10 in 'mainstream evaluations' and advanced AI agents, with vague criteria that give authorities wide discretion. Existing open-weight models are exempt and new ones may use a 'file-and-go' procedure, so near-term impact is limited. The longer-term risk is that Beijing withholds weights of its best models, undermining the independence and low cost that make them attractive to European users.</summary>
-  </entry>
-  <entry>
-    <title>ICE Wants to Become the Social Media Speech Police — Cato Institute</title>
-    <link href="https://www.cato.org/commentary/ice-wants-become-social-media-speech-police" />
-    <id>tag:thinktanktracker.github.io,2026:750ec3265069382f</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Mike Fox</name>
-    </author>
-    <category term="us-politics" />
-    <category term="security" />
-    <summary>If DHS can surveil critics of its mass deportation regime, it can as easily surveil gun owners, anti-abortion activists or religious groups. The piece warns that ICE's push to monitor social media speech threatens First Amendment protections for everyone.</summary>
-  </entry>
-  <entry>
-    <title>India’s Industrial Bet on America — Heritage Foundation</title>
-    <link href="https://www.heritage.org/trade/commentary/indias-industrial-bet-america" />
-    <id>tag:thinktanktracker.github.io,2026:88fd47289e77b2a7</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Kriti Upadhyaya</name>
-    </author>
-    <category term="trade" />
-    <category term="emerging-markets" />
-    <summary>Indian companies are investing in US industry: Novelis's $5 billion Alabama aluminum plant and Mesabi Metallics' Minnesota iron-ore mine started production this year, and Indian direct investment stock reached $18.8 billion, supporting 74,200 US jobs. Access to customers, deep US capital markets and global credibility drive the investments. They give US-India ties a durable commercial constituency beyond goods trade and add upstream capacity in aluminum and steel.</summary>
-  </entry>
-  <entry>
-    <title>Nidal Hasan Flew Terror Red Flags for Years Before Fort Hood Attack — Heritage Foundation</title>
-    <link href="https://www.heritage.org/crime-and-justice/commentary/nidal-hasan-flew-terror-red-flags-years-fort-hood-attack" />
-    <id>tag:thinktanktracker.github.io,2026:165667e3cfb1b42a</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Simon Hankinson</name>
-    </author>
-    <category term="security" />
-    <category term="us-politics" />
-    <summary>Recounting Nidal Hasan's path to the 2009 Fort Hood shooting, the author argues that supervisors and the Army ignored years of red flags, including radical presentations and poor performance, and that the Pentagon initially labeled the attack workplace violence. The lesson is that failed assimilation warning signs must not be ignored.</summary>
-  </entry>
-  <entry>
-    <title>What To Do if Navy Shipbuilding Cannot Deliver — Heritage Foundation</title>
-    <link href="https://www.heritage.org/defense/commentary/what-do-if-navy-shipbuilding-cannot-deliver" />
-    <id>tag:thinktanktracker.github.io,2026:796930290b41cc7b</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Brent Sadler</name>
-    </author>
-    <category term="security" />
-    <category term="geopolitics" />
-    <category term="industrial-policy" />
-    <summary>With US naval shipbuilding plagued by delays and the fleet reaching at best 299 warships by 2030, a China preparing for a Taiwan showdown as soon as 2027 may outpace deterrence. The author recommends a backup plan: shipbuilding partnerships with Japan and South Korea, more Army and Marine deployments to the first island chain, expanded Central Pacific basing, new operational concepts, and a coherent shipbuilding industrial plan.</summary>
-  </entry>
-  <entry>
-    <title>Why Alabama Should Fear the National Popular Vote Compact — Heritage Foundation</title>
-    <link href="https://www.heritage.org/election-integrity/commentary/why-alabama-should-fear-the-national-popular-vote-compact" />
-    <id>tag:thinktanktracker.github.io,2026:468902b711440cb5</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Allen Mendenhall</name>
-    </author>
-    <author>
-      <name>PhD</name>
-    </author>
-    <category term="us-politics" />
-    <summary>After Democrats won unified control of Arizona, Michigan, Nevada, Pennsylvania and Wisconsin, the National Popular Vote Compact, now at 222 electoral votes, could reach 283 and activate, bypassing a constitutional amendment. The author argues this would hollow out the Electoral College, raises unresolved Compact Clause questions, and would leave states like Alabama politically irrelevant to presidential campaigns.</summary>
-  </entry>
-  <entry>
-    <title>From Whom Do Blessings Flow? — Heritage Foundation</title>
-    <link href="https://www.heritage.org/conservatism/commentary/whom-do-blessings-flow" />
-    <id>tag:thinktanktracker.github.io,2026:870585e281825d14</id>
-    <updated>2026-12-10T14:44:04Z</updated>
-    <published>2026-12-07T12:00:00Z</published>
-    <author>
-      <name>Pavlos Papadopoulos</name>
-    </author>
-    <category term="us-politics" />
-    <category term="other" />
-    <summary>Presidential Thanksgiving proclamations reveal a shift from giving thanks to God (Washington, Lincoln, Reagan) to giving thanks to one another (Obama, Biden), with Ford's 1975 proclamation the first to omit God. The author argues Trump's 2026 proclamation restores the traditional Christian framing, and links to a new report on the stakes.</summary>
   </entry>
 </feed>
