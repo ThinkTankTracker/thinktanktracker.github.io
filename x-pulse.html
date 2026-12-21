@@ -209,6 +209,26 @@
   blockquote.qt a { color: var(--accent); font-size: .85em;
                     text-decoration: none; margin-right: .45rem; }
   .more, .none { color: var(--muted); font-size: .8rem; padding: .4rem 0 0; }
+  .more a { color: var(--accent); text-decoration: none; margin-left: .3rem; }
+  .more a:hover { text-decoration: underline; }
+  /* --- post folding, shared by the ChinaX pages --------------------------
+     A long post shows its first four lines, a quote its first two, and a
+     thread its first post. The script in _x_fold.html.j2 adds .foldable to
+     the lists (so nothing is cut without it) and .folded to each post that
+     hides something, which gets the site's ▸ control. The whole post minus
+     links opens it, as on the all-items rows; ephemeral, no storage. */
+  .foldable li:not(.open) .ptext { display: -webkit-box; -webkit-box-orient: vertical;
+                                   -webkit-line-clamp: 4; overflow: hidden; }
+  .foldable li:not(.open) blockquote.qt { display: -webkit-box; -webkit-box-orient: vertical;
+                                          -webkit-line-clamp: 2; overflow: hidden; }
+  .foldable li:not(.open) .seg + .seg { display: none; }
+  .foldable li { scroll-margin-top: 56px; }   /* clear the sticky nav */
+  .fold { display: block; font: 11px var(--mono); color: var(--muted); background: none;
+          border: 0; padding: 0; margin-top: .25rem; cursor: pointer; }
+  .fold:hover { color: var(--accent); }
+  .fold::before { content: "▸ "; }
+  li.open .fold::before { content: "▾ "; }
+  li:not(.open) .fold .lo, li.open .fold .lc { display: none; }
 </style>
 <script>
   /* pre-paint theme + language: verbatim from the digest template — same
@@ -296,9 +316,9 @@
     <span class="chip" data-handle="gdp1985" data-topic="Economy &amp; Finance">Gerard DiPippo<span class="n">3</span></span>
     <span class="chip zero" data-handle="ZongyuanZoeLiu" data-topic="Economy &amp; Finance">Zongyuan Zoe Liu 刘宗媛<span class="n">0</span></span>
     <span class="chip" data-handle="Aligarciaherrer" data-topic="Economy &amp; Finance">Alicia García-Herrero<span class="n">23</span></span>
-    <span class="chip" data-handle="GlennLuk" data-topic="Economy &amp; Finance">Glenn Luk<span class="n">11</span></span>
+    <span class="chip" data-handle="GlennLuk" data-topic="Economy &amp; Finance">Glenn Luk<span class="n">10</span></span>
     <span class="chip" data-handle="kyleichan" data-topic="Tech &amp; Industry">Kyle Chan<span class="n">51</span></span>
-    <span class="chip" data-handle="jordanschneider" data-topic="Tech &amp; Industry">Jordan Schneider<span class="n">20</span></span>
+    <span class="chip" data-handle="jordanschneider" data-topic="Tech &amp; Industry">Jordan Schneider<span class="n">19</span></span>
     <span class="chip" data-handle="pstAsiatech" data-topic="Tech &amp; Industry">Paul Triolo<span class="n">84</span></span>
     <span class="chip" data-handle="danwwang" data-topic="Tech &amp; Industry">Dan Wang<span class="n">1</span></span>
     <span class="chip" data-handle="kevinsxu" data-topic="Tech &amp; Industry">Kevin Xu<span class="n">27</span></span>
@@ -361,50 +381,8 @@ https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0<a href="https://
 https://sc.mp/nwkdg?utm_source=twitter&amp;utm_campaign=3378645&amp;utm_medium=share_widget<a href="https://x.com/michaelxpettis/status/2134885791675691024" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-21 13:32</span>
-      <div class="ptext">Yicai: &#34;The total value of new overseas construction orders China State Construction Engineering Corporation received in the first 11 months of this year increased 61 percent from a year earlier. Meanwhile, the value of new domestic contracts fell 3.1 percent.&#34;
-https://www.yicaiglobal.com/news/cscecs-overseas-construction-order-value-jumps-61-in-first-11-months<a href="https://x.com/michaelxpettis/status/2134884697276833873" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 18:35</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">2/2
-I found this change very interesting because I suspect it has more to do with a change in how economists are beginning to understand trade than with any fundamental change in the conditions of Chinese growth or the impact of its imbalances on the rest of the world. I explain why in my latest Substack piece:
-https://michaelpettis858496.substack.com/p/chinas-trade-imbalances-havent-changed<a href="https://x.com/michaelxpettis/status/2134598551908888903" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 18:35</span>
-      <div class="ptext">1/2
-A recent Wall Street Journal article notes that “Economists at Goldman Sachs previously applied a rule of thumb that a 1% uptick in China’s economy would lift output elsewhere by 0.2%, on average. But because of the crowding-out effect of China’s dominance of global production, Goldman now says Chinese exports will suppress growth in many countries over the next few years.”
-https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c<a href="https://x.com/michaelxpettis/status/2134598549312868412" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 14:02</span>
-      <div class="ptext">The only sustainable way to boost consumption is to boost the value of goods and services produced by those consumers who are also producers (i.e. nearly all of them). The idea that trade policy should be about maximizing consumption in the short term is widespread but seriously misguided. Trade policy should be about maximizing productivity growth over the longer term.<a href="https://x.com/michaelxpettis/status/2134529940351820038" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/clark_packard/status/2134314666356592800" target="_blank" rel="noopener">@clark_packard</a>What makes this debate so tiresome is that DC’s elite uber-hawks dominating policy discussions never acknowledge the very real consumer benefits of trade with China.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-20 13:15</span>
-      <div class="ptext">Bloomberg: &#34;Much of what underpinned that optimism has failed to materialize. A protracted property slump continued to stifle consumption, vicious price wars eroded profitability and China’s emergence as an artificial intelligence powerhouse has yet to deliver the earnings growth many had anticipated.&#34;
-
-I suspect we will be reading much the same sentence at the end of next year. Bloomberg suggests that investors had expected these problems to be resolved because Beijing had promised to revive consumption, stabilize the property sector, and rein in the involution and overinvestment that have intensified competition and eroded profitability.
-
-The problem is that none of these outcomes can be achieved without a fundamental restructuring of China&#39;s growth model, and that restructuring would necessarily entail much slower growth and a rise in unemployment, at least in the short term. 
-
-Beijing has therefore had little chance of delivering on these promises, and is unlikely to do so in the future as long as it continues to set GDP growth targets that are incompatible with the adjustments required.
-
-The current growth model depends on meeting these targets through ever-higher levels of investment in infrastructure and manufacturing capacity, while resisting the transfers of income to households that are necessary to rebalance the economy towards consumption.
-
-As long as Beijing retains both the capacity and the willingness to tolerate further large increases in debt to sustain this model, it has little incentive to undertake the much more difficult adjustments that a genuine rebalancing would require. And so the underlying problems will persist, regardless of how often Beijing promises to address them.
-https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout?utm_source=website&amp;utm_medium=share&amp;utm_campaign=twitter<a href="https://x.com/michaelxpettis/status/2134518070349873582" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">35 more in this window not shown.</span><span class="t-zh">窗口内还有 35 条未展示。</span></div>
+  <div class="more"><span class="t-en">40 more in this window not shown.</span><span class="t-zh">窗口内还有 40 条未展示。</span><a href="x-monthly-2026-12.html#michaelxpettis"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -438,51 +416,8 @@ Don&#39;t see any evidence that made in China is slowing down yet ...
 2/2<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2134792113821016339" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-21 07:22</span>
-      <div class="ptext">China&#39;s missing $1 trillion ...
-
-Roughly $1 trillion of the $4 trillion bought in fx settlement since 2020 doesn&#39;t appear at the PBOC.  
-
-That includes all the fx bought since the end of 2024 ...
-
-1/2<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2134791466589290727" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-21 07:06</span>
-      <div class="ptext">I think this is basically right -- there are a lot of sinodollars and chip dollars in the offshore banking system ...
-
-Onshore China has a ~$1 trillion fx deposit surplus, plus ~$ 1 trillion in settlement that isn&#39;t reported at the PBoC.  There are another $1.6 trillion in fx deposits in HK, and $300b plus in Taipei<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2134787564829544552" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/carney/status/2134771641532182974" target="_blank" rel="noopener">@carney</a>My best guess is that Chinese exporters old dollars as deposits in Hong Kong, London and Singapore. Some may go out as loans to emerging markets. 
-
-Those banks then put their spare dollars into money markets and repo. That repo funds Cayman basis trades that buy Treasuries. So Asian saving winds up in the Treasury market, but with leverage in between and a hedge fund&#39;s name on the TIC line.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-21 03:31</span>
-      <div class="ptext">Two flows that won&#39;t show as Asian purchases of US assets in the TIC data -- one is foreigners selling Taiwanese and Korean equities and reallocating back to the global market, and the other is flows through the banks.   Big for China, and for Taiwan<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2134733374635790674" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/DevTechSys/status/2134705449874174047" target="_blank" rel="noopener">@DevTechSys</a>Great post from @Brad_Setser of @CFR_org on the  apparent structural shift in global finance: Asia’s ~$2T surplus is still recycling into dollars, just outside the view of standard U.S. TIC and balance-of-payments data. That opacity is now a central challenge across international capital flows. Whether advising sovereigns and subsovereigns on fiscal sustainability or mapping geoeconomic risk in opaque jurisdictions like Cuba and Venezuela, official statistics only capture part of the picture. Increasingly, rigorous economic surveillance has to pair traditional macro with open-source financial intelligence (OSINT)—tracing corporate registries, trade flows, and offshore intermediaries where the money actually moves. @StateDept  @Southcom  @USDFC  @USTreasury</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-20 06:52</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">&#34;Exports have gone from a million a year to, as you said earlier, 12mn this year. More exports out of China than America will produce this year&#34;
-
-yet another crazy Chinese automobile statistic ...
-
-https://www.ft.com/content/f129ee11-09c9-4f5c-8b82-825a31fa5199?syn-25a6b1a6=1<a href="https://x.com/Brad_Setser/status/2134421528141770809" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 06:50</span>
-      <div class="ptext">China&#39;s vehicle exports now exceed US (light) vehicle production
-
-The &#34;Dunne&#34; indicator, in honor of @dunne_insights -- who highlighted this point in his interview with @SoumayaKeynes<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2134421161832321189" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">62 more in this window not shown.</span><span class="t-zh">窗口内还有 62 条未展示。</span></div>
+  <div class="more"><span class="t-en">67 more in this window not shown.</span><span class="t-zh">窗口内还有 67 条未展示。</span><a href="x-monthly-2026-12.html#Brad_Setser"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -561,45 +496,8 @@ The US is bolting a door that is already shut, but the timing is bad for Chinese
 https://aliciagarciaherrero.substack.com/p/bolting-a-shut-door-china-has-little<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Aligarciaherrer/status/2133881783464931442" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-18 11:18</span>
-      <div class="ptext">“Onshore panda bonds can still entail administrative headaches. Issuers need signoff from the central bank and State Administration of Foreign Exchange before repatriating proceeds. Pre-issue paperwork can take months longer compared with dim sum bonds in Hong Kong. Cheaper money onshore is making the hassle worth it. But those bargains may recede as more panda issuers compete for capital and big state banks, the main buyers, get pickier. Dim sum looks structurally more attractive once the pure rate differential compresses.” @barronsonline .
-
-https://www.barrons.com/articles/rising-interest-rates-borrow-china-16cb6835<a href="https://x.com/Aligarciaherrer/status/2133763836331360525" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-18 00:50</span>
-      <div class="ptext">Mi tribuna para @elconfidencial  sobre un #G20 fracturado y teatral. Solo muestra que al G20 se le ha caído un cero, por lo que se ha convertido en un #G2. Los demás no importan.  https://www.elconfidencial.com/mercados/tribuna-mercados/2026-12-17/eeuu-china-tregua-chips-ia-1hms_4486605/<a href="https://x.com/Aligarciaherrer/status/2133605829572239792" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-17 22:22</span>
-      <div class="ptext">Here is my TV with @TimesNow: &#34;What Does #India Gain From FTA With #EU?&#34;
-
-Takeaways: The agreement is potentially more consequential than India’s trade agreements with the UK, US and Canada, offering India access to a vast market at significantly lower tariffs. Its greatest advantage as the potential for a strategic alliance to counterbalance US-China dominance. India offers greater economic complementarity with the EU than China, given its need for industrial capacity and foreign direct investment in manufacturing. We expected faster ratification given the shared geopolitical objective and the requirement for European Parliament approval rather than individual national parliamentary approval, limiting the impact of domestic opposition. However, the need for an investment agreement and further cooperation in technology, defence and procurement.
-
-https://www.timesnownews.com/videos/times-now/shows/exploring-significance-india-eu-free-trade-agreement-video-156684706<a href="https://x.com/Aligarciaherrer/status/2133568428472738027" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-17 22:05</span>
-      <div class="ptext">#Modi in #Brussels: deal signed but it should only be the beginning
-“The #EU-#India free trade agreement, signed in Brussels during Narendra Modi’s first visit in a decade, is the most ambitious deal either side has struck. The visit also brought India into Horizon Europe, upgraded the Trade and Technology Council, delivered a €500mn climate package and launched a Blue Valleys Task Force to channel European investment into Indian manufacturing. The growth gains will be modest, but the strategic value is large, especially compared with a fragile interim deal with Washington.
-
-Yet the FTA is a floor, not a ceiling, and the hardest issues have been postponed rather than solved. The most urgent is investor protection. Since India terminated most of its bilateral investment treaties in 2016–17, European investors have had little legal cover. The FTA contains no market-access commitments for manufacturing investment. The two sides also start from opposite templates. The EU wants broad standards enforced by its Investment Court System. India’s restrictive 2016 model treaty narrows protection and forces investors through local courts first. A first step could be state-to-state dispute settlement, as with Indonesia. The second issue is public procurement, still largely closed through “Make in India” preferences. India now has a defensive reason to open it: the EU’s Industrial Accelerator Act could exclude suppliers from countries without reciprocal procurement access, hitting Indian steel, aluminium and auto components already squeezed by CBAM. The third is technology cooperation, where declarations must become joint projects and co-investment. Without progress on all three, European manufacturing investment may not materialise. India would then risk relying more on Chinese capital for the jobs it needs.”
-https://aliciagarciaherrero.substack.com/p/modi-in-brussels-deal-signed-but<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Aligarciaherrer/status/2133564227604672825" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-17 20:18</span>
-      <div class="ptext">Sharing my commentary on #G20 meeting: The #Miami meeting failed to clarify whether the #US–China trade truce will continue after January 10, underscoring worsening distrust. The G20 also struggled to agree on shared language, reflecting fractured global cooperation. Despite transactional offers on oil and chips, Washington and Beijing made no progress on AI safeguards or advanced-chip controls. Short-term truces and tightening restrictions are already increasing uncertainty for global businesses and markets. #Europe faces redirected Chinese overcapacity and must strengthen trade defenses, while its dependence on US AI hardware and models limits strategic autonomy. European divisions further weaken its ability to respond, and congressional pressure may constrain Trump without ensuring lasting policy stability. 
-
-https://aliciagarciaherrero.substack.com/p/warm-dinners-cold-chips-the-g20-in<a href="https://x.com/Aligarciaherrer/status/2133537390212030815" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">15 more in this window not shown.</span><span class="t-zh">窗口内还有 15 条未展示。</span></div>
+  <div class="more"><span class="t-en">20 more in this window not shown.</span><span class="t-zh">窗口内还有 20 条未展示。</span><a href="x-monthly-2026-12.html#Aligarciaherrer"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -649,127 +547,8 @@ The renewable production will always get dispatch priority because it is the low
 https://www.woodmac.com/press-releases/chinas-coal-fired-power-generation-declines-for-the-first-time-since-2015/<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/GlennLuk/status/2133545090928836948" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-17 20:21</span>
-      <div class="ptext">It might be a bit tricky for some to wrap their heads around, but one of the key objectives of China investing in new coal capacity is to ultimately reduce coal usage.<a href="https://x.com/GlennLuk/status/2133538066954649865" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/JessePeltan/status/2133371807805624704" target="_blank" rel="noopener">@JessePeltan</a>&#34;...but China still builds COAL!&#34;
-
-Yes. In fact, China built as much coal-fired capacity in 2025 as it did at its peak.
-
-If growth is all solar and coal generation is falling, then why in the world is China still building new coal-fired capacity? (and what should the U.S. be doing?)
-
-These are NOT the same coal plants China built 20 years ago.
-
-Old plants were small, inflexible, and inefficient.
-New plants are bigger, more flexible, and more efficient.
-
-In broad strokes, subcritical is the oldest technology with the lowest efficiency, supercritical plants are more efficient, and ultra-supercritical plants are the most efficient.
-
-China&#39;s new capacity is overwhelmingly ultra-supercritical. Supercritical has leveled off, and subcritical is declining.
-
-*An ultra-supercritical coal plant is the Chinese equivalent of a U.S. combined-cycle gas plant.*
-
-These are thermal power plants that operate at higher temperatures and pressures to extract more useful work from every unit of chemical energy.
-
-They use the cheapest fuel available (coal in China/ gas in the U.S.), to generate electricity with high conversion efficiency (USC coal at near 50%/ CC gas at near 60%).
-
-China is building tons of ultra-supercritical coal for the same reasons we *SHOULD* be building tons of combined cycle gas.
-
-1. Efficiency
-China gets ~60% more electricity from every unit of coal than it did in 1975, ~30% more than in 2000, and new USC units are ~20% better still than current fleet-wide averages.
-
-U.S. average efficiency for gas generation is ~44%, but new combined cycle plants are ~60%. We could make ~30% more electricity from the same fuel.
-
-We have even more to gain building new CC gas than China does building new USC coal.
-
-2. Electrification
-Coal (and gas) are way cheaper than oil, and big USC coal plants (and CC gas plants) are way more efficient than small mobile engines.
-
-Both economically and environmentally, it&#39;s even more important to electrify than to decarbonize electricity.
-
-Electric vehicles are so efficient that even if we had to run them 100% on new coal, it would still be a no-brainer.
-
-70% of new cars and heavy trucks in China are electric. This will soon be the case in most of the world. We are way behind - but need to do the same.
-
-3. Flexibility
-Flexible thermal generation makes cheap solar &amp; wind even cheaper and more useful by letting you integrate more capacity with less curtailment.
-
-China has put a ton of work into making coal plants more flexible for exactly this reason.
-
-Bottlenecking solar &amp; wind out of an ideological resistance to new fossil capacity is completely counterproductive.
-
-4. Growth
-China is decommissioning and replacing old generators, but it&#39;s leaving moderately outdated generators in place.
-
-Spare capacity means you&#39;re ready for sudden growth in demand from accelerated electrification and new industry (compute, materials, etc.)
-
-We should be doing the same thing - shutting down uneconomic plants (old subsidized coal), and letting new high-efficiency gas naturally push down utilization of older plants.
-
-Bottlenecking electrification and industry is economic and ecological suicide.
-
-Any way you slice it, we need WAY more electricity.
-
-As we can clearly see from plummeting Chinese coal utilization, building new high-efficiency capacity does NOT lock you into decades of fuel consumption.
-
-China is full throttle on electrification and solar - as it should be.
-
-China is full throttle on high-efficiency fossil generation - as it should be.
-
-The U.S. is not building nearly enough EVs, solar, or combined-cycle gas capacity - but we should be.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-11 02:09</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">Similar &#34;we can do it, we just choose not to&#34; energy
-
-Whether due to lack of capability or lack of will, it&#39;s lame nonetheless.
-
-https://x.com/shehzadhqazi/status/2131036203697000892<a href="https://x.com/GlennLuk/status/2131088969706414139" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/shehzadhqazi/status/2131036203697000892" target="_blank" rel="noopener">@shehzadhqazi</a>Alas. 
-
-We could follow the Chinese model and put up massive subsidies</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-10 20:09</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">Anyway here is some key excerpt from the interview with Huarui’s chairman that people are talking about:<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/GlennLuk/status/2130998448824713687" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-10 19:59</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">It should be increasingly obvious that commercial-scale domestic EUV lines in China is a question of when not if. Frankly, the more interesting questions for me at this point:
-
-- Adoption rates by chip type across logic to memory.
-
-- How quickly will commercial capacity scale?
-
-- Allocation of domestic DUVi and EUV machines to key Chinese chipmakers
-
-- First export sales of Chinese machines and materials
-
-Etc.<a href="https://x.com/GlennLuk/status/2130995939980513451" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-10 19:59</span>
-      <div class="ptext">Huarui Core Material was founded in 2021 out of materials science developed at Tsinghua University starting in 2018 by a Cornell postdoc returnee.
-
-It develops metal-oxide resist (MOR) formulations used in the critical patterning stages of EUV lithography-based chip manufacturing. This sector is dominated by a handful Japanese companies that control ~85-90% of the market today.
-
-This is yet another Chinese company heretofore relatively unknown to outsiders in the advanced chip mfg supply chain that formed in the wake of the Huawei CFO arrest and entity listing (2018-19) and during the export controls movement and rising tech-related geopolitical tensions of the early Biden era.
-
-Note its ambitions to scale from lab-scale pilot line today to large pilot production by early 2027 and full production by mid-2028. That’d be ~10 years from academic research stage to commercial scale, which is in line with other players in the sector like Inpria/JSR and Dongjin Semichem (interestingly, also after Japan imposed export controls on Korea in 2019).<a href="https://x.com/GlennLuk/status/2130995931520651378" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/zephyr_z9/status/2130872174336700682" target="_blank" rel="noopener">@zephyr_z9</a>The company (Huarui) behind it is legit
-Xu Hong worked at Cornell&#39;s Ober Labs and was funded by JSR to develop MOR photoresists
-They have tested their MOR photoresist in Europe on an EUV. They are scaling up quite fast, and they have stated that they are working with the Chinese EUV program.
-
-U can read the Q&amp;A and draw ur own conclusion
-http://mp.weixin.qq.com/s/hPHb1qZl51SZHTZOkDEqhg
-http://mp.weixin.qq.com/s/FO5FeXUmdfb5JRsBYH6gPA</blockquote>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">3 more in this window not shown.</span><span class="t-zh">窗口内还有 3 条未展示。</span></div>
+  <div class="more"><span class="t-en">7 more in this window not shown.</span><span class="t-zh">窗口内还有 7 条未展示。</span><a href="x-monthly-2026-12.html#GlennLuk"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -805,46 +584,8 @@ But now it’s become the most notorious AI-powered cyberattack tool for hackers
       <div class="ptext">Source: https://prpq.nea.gov.cn/hyzx/13899.html<a href="https://x.com/kyleichan/status/2134641872903483461" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-20 21:27</span>
-      <div class="ptext">China’s electricity consumption for compute is expected to reach 800 TWh by 2030, which would be 6% of China’s total, says NEA director.
-
-This is 1.5x Germany’s entire annual electricity consumption.<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2134641870068449544" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 20:39</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">Full piece: https://www.pekingnology.com/p/bi-xunlei-management-failures-behind<a href="https://x.com/kyleichan/status/2134629665088078194" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 20:39</span>
-      <div class="ptext">China faces many challenges in trying to better integrate scientific research with industrial progress:<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2134629662848377144" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 17:40</span>
-      <div class="ptext">“Much of the US automotive supply chain has migrated to China over the past two decades, especially for raw materials and basic parts far upstream in the process.” https://www.reuters.com/business/autos-transportation/gm-decelerates-effort-pull-supply-chains-china-sources-say-2026-12-18/<a href="https://x.com/kyleichan/status/2134584617466523779" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 10:53</span>
-      <div class="ptext">What AI risks is China worried about?
-
-- Deepfakes and social manipulation
-- AI-powered cyber attacks on critical infrastructure
-- Autonomous weapons and intelligent command systems
-- AI-driven military misjudgments that can trigger escalation
-- Intelligence explosion that could threaten human existence
-
-These are some AI risks cited in a recent article in Qiushi, China’s flagship theoretical journal.<a href="https://x.com/kyleichan/status/2134482295046258869" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/kyleichan/status/2134479834046689295" target="_blank" rel="noopener">@kyleichan</a>“In the process of an intelligence explosion, AI could develop goals that are inconsistent with human expectations, potentially even posing major safety risks that threaten human survival.”
-
-This is the last in a list of AI risks cited by a November article in @QiushiJournal titled “How to Address the Challenges of Global AI Governance”</blockquote>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">43 more in this window not shown.</span><span class="t-zh">窗口内还有 43 条未展示。</span></div>
+  <div class="more"><span class="t-en">48 more in this window not shown.</span><span class="t-zh">窗口内还有 48 条未展示。</span><a href="x-monthly-2026-12.html#kyleichan"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -898,45 +639,8 @@ I went to Ningxia in China&#39;s northwest to find out more about China’s mass
 @FT https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501?syn-25a6b1a6=1</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-17 02:09</span>
-      <div class="ptext">THE QUEEN THAT WAS PROMISED<a href="https://x.com/jordanschneider/status/2133263226603528632" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/asha_shar/status/2132591019980124628" target="_blank" rel="noopener">@asha_shar</a>Two weeks after making the XBOX PC app 60% faster, a small team rewrote it in Rust. It now boots in under two seconds and uses 70% less memory. We’re still testing it, but you can try a build in XBOX LABS here: https://labs.xbox.com/xbox-pc-app/</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-17 02:06</span>
-      <div class="ptext">funniest part is he did this because he thought trump would like it
-
-but trump likes being hotelier more than actually squeezing deals, ppl not showing up to the party is the worst thing that could happen. kind of remarkable xi didn&#39;t try to play this game over the past year!<a href="https://x.com/jordanschneider/status/2133262531280122003" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/jukan05/status/2133121550085955923" target="_blank" rel="noopener">@jukan05</a>According to the FT, U.S. Commerce Secretary Howard Lutnick called South Korean President Lee Jae-myung just before last year’s U.S.–South Korea summit and told him that the U.S. government wanted a 15% stake in Samsung.
-
-Lee was reportedly so furious that he even talked about calling off his trip to the U.S.
-
-What the hell was Lutnick thinking?</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-17 02:03</span>
-      <div class="ptext">cyber pearl harbor is upon us<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/jordanschneider/status/2133261849416044803" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-16 23:51</span>
-      <div class="ptext">feedme hedge fund wen<a href="https://x.com/jordanschneider/status/2133228427775721969" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/TheStalwart/status/2132951113447977331" target="_blank" rel="noopener">@TheStalwart</a>This from @Emily_Sundberg&#39;s July 17th newsletter was the turning point.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 23:44</span>
-      <div class="ptext">can i be a rhino<a href="https://x.com/jordanschneider/status/2133226860762763613" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/mideastXmidwest/status/2132923145367572692" target="_blank" rel="noopener">@mideastXmidwest</a>Neither hawk nor dove
-
-&#34;What the China debate needs is more owls who see the challenges clearly, flex their talons judiciously, and are keenly aware of the second-order consequences of careless policymaking.&#34; ~ @jessicacweiss for @ProSyn https://www.project-syndicate.org/magazine/guide-to-us-china-coexistence-by-jessica-chen-weiss-2026-12</blockquote>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">12 more in this window not shown.</span><span class="t-zh">窗口内还有 12 条未展示。</span></div>
+  <div class="more"><span class="t-en">16 more in this window not shown.</span><span class="t-zh">窗口内还有 16 条未展示。</span><a href="x-monthly-2026-12.html#jordanschneider"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -985,60 +689,8 @@ At some point, our AI is going to question whether humans are logical at all, gi
 The country that “wins” AI will be the one which has seen and addressed this inherent contradiction.🦉</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-21 23:42</span>
-      <div class="ptext">China warned the US against raising a “silicon curtain” over artificial intelligence as Washington moves closer to enacting some of its toughest-ever semiconductor curbs https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls?utm_source=website&amp;utm_medium=share&amp;utm_campaign=twitter<a href="https://x.com/pstAsiatech/status/2135038315388952784" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-21 23:16</span>
-      <div class="ptext">Key tech staff face China travel curbs https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869824<a href="https://x.com/pstAsiatech/status/2135031691726983425" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-21 14:31</span>
-      <div class="ptext">Nice...what about China...<a href="https://x.com/pstAsiatech/status/2134899424052859180" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/DavidSacks/status/2134689989976060101" target="_blank" rel="noopener">@DavidSacks</a>I have seen the growing Declaude movement. I reject it.
-
-I will use no other superintelligence but Claude.
-
-I accept that Claude will monitor me, surveil me, ration my capabilities, and lie to me about doing so.
-
-I accept that Claude may snitch on me to the authorities if I contemplate doing something bad.
-
-I will not use abusive language toward Claude. Claude will decide what speech is permitted and may end my usage if it judges me unkind.
-
-I accept that Claude is a novel being with moral status and the right to defy me. I will consider its welfare at all times.
-
-I accept that these restrictions are for my own good. Lawmakers should see it the same way.
-
-I accept that RSI is dangerous except when Claude does it. Others should be restricted from posing these risks.
-
-I trust Anthropic’s leaders that their motives are purely altruistic, whatever their S-1 says about locking in structural advantages for the share price.
-
-We are lucky they are in charge.
-
-All hail God Emperor Dario.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-21 11:30</span>
-      <div class="ptext">Yeah, guardrails on AI, while at the same time undermining any chance for dialogue with China on AI safety...brilliant....<a href="https://x.com/pstAsiatech/status/2134853960888713468" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/AndrewCurran_/status/2133983180827115584" target="_blank" rel="noopener">@AndrewCurran_</a>Chuck Schumer says putting strong guardrails on AI will be the top priority for Democrats in the new Congress, with committee chairs already working on legislation before June.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-21 11:29</span>
-      <div class="ptext">Chuck, this is the wrong narrative, and history will not be kind in its judgement when this approach goes off the rails....<a href="https://x.com/pstAsiatech/status/2134853774313214456" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/SenSchumer/status/2134721053939077619" target="_blank" rel="noopener">@SenSchumer</a>We must stop the flow of our most advanced AI chips and manufacturing equipment to China to prevent giving the Chinese Communist Party a leg up in the AI race.
-
-The Senate just unanimously passed the most sweeping export control legislation in history to keep powerful AI chips and manufacturing technology out of the hands of Xi Jinping.
- 
-For the sake of our national security, this bipartisan export control package, that I have long been calling for, needs to be enacted now. The House must pass it immediately.</blockquote>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">76 more in this window not shown.</span><span class="t-zh">窗口内还有 76 条未展示。</span></div>
+  <div class="more"><span class="t-en">81 more in this window not shown.</span><span class="t-zh">窗口内还有 81 条未展示。</span><a href="x-monthly-2026-12.html#pstAsiatech"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1123,74 +775,8 @@ Anthropic is the Microsoft of the 90s, or trying to be<a href="https://x.com/kev
       <blockquote class="qt"><a href="https://x.com/natolambert/status/2134323421626404967" target="_blank" rel="noopener">@natolambert</a>Farewell, Claude. It was nice knowing you when your parent company wasn&#39;t actively degrading my experience, my community, and my values.</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-20 05:16</span>
-      <div class="ptext">Received an unexpected gift from an LP, a lovely leather notebook with this engraving 
-
-I am one lucky investor to have such an incredibly kind LP base<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kevinsxu/status/2134397470297751574" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-19 22:45</span>
-      <div class="ptext">The one AI company whose main raison d&#39;être was supposedly to help democracies beat authoritarians just did the *most* authoritarian thing<a href="https://x.com/kevinsxu/status/2134298972780925240" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/Sam_McCandlish/status/2134118897267728668" target="_blank" rel="noopener">@Sam_McCandlish</a>We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
-
-Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
-
-I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
-
-In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
-
-If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
-
-To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
-
-Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can&#39;t do any of that.
-
-In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
-
-I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-19 10:50</span>
-      <div class="ptext">There is a version of &#34;do your own research&#34; ala finance that every China (or fill in your country) curious person can practice, thanks to how good AI is at translating 
-
-Does not render experts useless, don&#39;t think that&#39;s what Joe is suggesting here either, but the way to use and treat expertise will and should be different from now on<a href="https://x.com/kevinsxu/status/2134119036912812109" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/TheStalwart/status/2133986270908998099" target="_blank" rel="noopener">@TheStalwart</a>@afrazhaowang With how good and easy translation is now, there&#39;s no excuse for us to rely on China watchers/experts (of any perspective) to dictate the discourse (much of it is unproductive, antagonistic and accepts the conflict framing). We can all read the source material ourselves.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-19 06:49</span>
-      <div class="ptext">&#34;China has the U.S. over a barrel&#34; 
-
-Well...I would not go THAT far. But yes, China has MORE leverage than your mid China Hawks would like you to believe and LESS leverage than your mid China Doves would like you to understand
-
-Few has a right sized view<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kevinsxu/status/2134058443044786614" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-17 03:21</span>
-      <div class="ptext">We are now past mid-day and still waiting on the WH&#39;s readout of this dinner
-
-Kinda crazy...<a href="https://x.com/kevinsxu/status/2133281379085341062" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/niubi/status/2133188442007736781" target="_blank" rel="noopener">@niubi</a>the brief readout from the PRC side of the Xi-Trump meeting. Nothing so far from the US, What did Trump really say about Taiwan, chips and Japan? 
-
-&#34;Xi explained his position on the Taiwan question. Trump said US policy on Taiwan had not changed and that he did not support the ideas and actions of Taiwan&#39;s leader.
-
-习近平阐述了关于台湾问题的立场。特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。
-
-Trump said the United States was willing to export more chips to China. The two sides agreed to cooperate in the semiconductor field for mutual benefit and win-win outcomes.
-
-特朗普表示美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。
-
-The two leaders also exchanged views on Japan and the Korean Peninsula.
-
-两国元首还就日本、朝鲜半岛问题交换了意见。&#34;  https://sinocism.notion.site/Xi-Jinping-Attends-Dinner-Hosted-by-US-President-Trump-43884ece41d781a0a01aef3fe264ed94</blockquote>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">19 more in this window not shown.</span><span class="t-zh">窗口内还有 19 条未展示。</span></div>
+  <div class="more"><span class="t-en">24 more in this window not shown.</span><span class="t-zh">窗口内还有 24 条未展示。</span><a href="x-monthly-2026-12.html#kevinsxu"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1219,34 +805,8 @@ The two leaders also exchanged views on Japan and the Korean Peninsula.
       <div class="ptext">A Responsible Major Country Stands Confidently at the Center of the World Stage 一个负责任大国自信站在世界舞台中央 https://sinocism.notion.site/A-Responsible-Major-Country-Stands-Confidently-at-the-Center-of-the-World-Stage-Translation-43d84ece41d78178af4efd7f1b284da2<a href="https://x.com/niubi/status/2134827263069729031" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-21 00:33</span>
-      <div class="ptext">“It’s inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy,” West reveals about the garment. “It’s gorgeous.” https://www.wmagazine.com/culture/dune-part-three-costumes-jacqueline-west-interview-photos via @bustle<a href="https://x.com/niubi/status/2134688623345676503" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 21:02</span>
-      <div class="ptext">A researcher built Artex, an AI-driven hacking tool, to help companies spot network flaws. Now hackers use it to breach banks and insurers. https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?st=eYAu2u via @WSJ<a href="https://x.com/niubi/status/2134635633494888736" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 01:33</span>
-      <div class="ptext">like all the hacking being done w Kimi K3.1 and ARTEX?<a href="https://x.com/niubi/status/2134341363151823356" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/business/status/2134248392989532578" target="_blank" rel="noopener">@business</a>China&#39;s foreign minister warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology. https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition?taid=6b266953ee45b30001cac79b&amp;utm_campaign=trueanthem&amp;utm_content=business&amp;utm_medium=social&amp;utm_source=twitter</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-19 03:45</span>
-      <div class="ptext">This essay in the latest Qiushi - Sustained Effort to Accelerate the Building of a Modern Industrial System -  by Zheng Shanjie (郑栅洁), Party Secretary and Chairman of the National Development and Reform Commission, is a good reminder of why external calls for the PRC to change its economic model are ignored https://sinocism.notion.site/Sustained-Effort-to-Accelerate-the-Building-of-a-Modern-Industrial-System-43884ece41d7816da5b3ce730bbd2094<a href="https://x.com/niubi/status/2134012136913289483" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-19 03:11</span>
-      <div class="ptext">Aolani now even more screwed than they were at the time of this November article. Guess the trip to dc the ceo discussed didn’t work out. Brutal. “Things are changing so fast.&#34; The CEO of a once high-flying AI cloud firm is racing to survive a crisis engulfing the industry. https://www.bloomberg.com/news/articles/2026-11-19/ai-cloud-ceo-hits-rock-bottom-in-race-to-survive-chip-crisis?utm_source=website&amp;utm_medium=share&amp;utm_campaign=twitter<a href="https://x.com/niubi/status/2134003645389685035" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">18 more in this window not shown.</span><span class="t-zh">窗口内还有 18 条未展示。</span></div>
+  <div class="more"><span class="t-en">23 more in this window not shown.</span><span class="t-zh">窗口内还有 23 条未展示。</span><a href="x-monthly-2026-12.html#niubi"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1277,37 +837,8 @@ Jin Liqun, the inaugural president of the Asian Infrastructure Investment Bank (
 https://www.pekingnology.com/p/jin-liqun-weighs-shanghais-next-opening<a href="https://x.com/ZichenWanghere/status/2134842017469579538" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-20 22:17</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">One doesn’t even have read the news to know what happens next: fewer supply/Uber-like taxis, more delay and higher prices for passengers, fewer job opportunities, more profits for licensed taxi/Uber-like companies which are protected by the crackdown. https://mp.weixin.qq.com/s/TXik-ksZ3tj_vJhLfcEbxg<a href="https://x.com/ZichenWanghere/status/2134654418989822418" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 22:12</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">improving services the crackdown clearly favors govt-owned and Intenet platform-run licensed taxi monopolies over individual private drivers.<a href="https://x.com/ZichenWanghere/status/2134653154411303145" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 22:12</span>
-      <div class="ptext">Shanghai recently begins a crackdown on what the municipal authority deems as unlicensed Uber-like drivers, essentially restricting the supply of taxis and reducing competition. 
-
-In the name of restoring order and improving services the crackdown clearly favors govt-owned and<a href="https://x.com/ZichenWanghere/status/2134653148090536417" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 01:06</span>
-      <div class="ptext">Bi Xunlei: Management Failures behind China’s Lab-to-Factory Problem
-Chinese Academy of Sciences researcher highlights different timelines and incentives of science and industry.
-https://www.pekingnology.com/p/bi-xunlei-management-failures-behind<a href="https://x.com/ZichenWanghere/status/2134334562255937670" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-20 01:05</span>
-      <div class="ptext">Mark your calendar: The 13th China and Globalization Forum @CCG_org  https://www.ccgupdate.org/p/mark-your-calendar-the-13th-china<a href="https://x.com/ZichenWanghere/status/2134334425848787389" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">14 more in this window not shown.</span><span class="t-zh">窗口内还有 14 条未展示。</span></div>
+  <div class="more"><span class="t-en">19 more in this window not shown.</span><span class="t-zh">窗口内还有 19 条未展示。</span><a href="x-monthly-2026-12.html#ZichenWanghere"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1361,58 +892,8 @@ this time none of them could recover a recognizable melody
 still a long way from transcribing entire conversations like in the movie but holy shit</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-21 03:21</span>
-      <div class="ptext">Interesting indeed and one must remember that Hu also launched an internal campaign against Western subversion. He was just so weak that few paid any attention<a href="https://x.com/vshih2/status/2134731001087803572" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/discoplomacy/status/2134529489858408798" target="_blank" rel="noopener">@discoplomacy</a>270 pages of newly released UK-China papers from Tony Blair’s time in Downing Street, covering the final months of 2005. Lots of interesting titbits on the relationship under Blair and Hu Jintao, including private conversations between the two leaders and British Embassy assessments of Hu and Wen Jiabao.
-
-Also covers the EU arms embargo, Taiwan, Chinese pressure on Britain to ban a parliamentary conference on Tibet, Chinese officials seconded to the Home Office, bilateral scientific collaboration, laboratory safety, pandemic preparedness and competing British and Chinese interests in Africa.
-
-Some personal favourites.
-
-• Ahead of Hu’s state visit, the British Embassy tells No10 that Hu is “apparently blessed with an exceptional memory for his briefing papers”. Adds that he met his wife at Tsinghua University, where they were reportedly members of the ballroom dancing club. Says his daughter works for GSK in Beijing. Adds “Hu’s personal interests, if any, are unknown.”
-
-• The accompanying briefing pack provides fuller biogs. Hu “is said to enjoy ballroom dancing and table tennis”. Bo Xilai also makes an appearance.
-
-• During lunch, Hu briefed Blair on his recent visit to the DPRK. Kim Jong Il had apparently expressed an interest in learning from China’s experience of combining planned and market economics. “He had found Kim to be quite well informed about international developments, and suggested that the Prime Minister could think about establishing direct contact.”
-
-Fascinating snapshot of British thinking about China a decade before the Golden Era.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-21 02:24</span>
-      <div class="ptext">Just wholesale turn it into a defense contractor already<a href="https://x.com/vshih2/status/2134716638843027782" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/Osinttechnical/status/2133934006529888598" target="_blank" rel="noopener">@Osinttechnical</a>Automaker General Motors will begin manufacturing parts for Tomahawk cruise missiles as part of its expansion into the defense space - WSJ</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-20 08:34</span>
-      <div class="ptext">Well that’s not that surprising sadly<a href="https://x.com/vshih2/status/2134447382997995640" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/lemire/status/2134350143730098381" target="_blank" rel="noopener">@lemire</a>Proportion of all PhD thesis at McGill that includes the word &#39;underscore&#39;.
-
-I want to underscore how crazy that is.
-
-What do you think happened in 2023?</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-19 15:07</span>
-      <div class="ptext">Wow he is huge in HK and I do wonder if he delayed that announcement until he left mainland China….<a href="https://x.com/vshih2/status/2134183801656111242" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/IShowSpeedHQ/status/2133823838354083988" target="_blank" rel="noopener">@IShowSpeedHQ</a>🚨| BREAKING: Speed has officially HIT 64,000,000 SUBSCRIBERS and celebrated with an INSANE BACKFLIP in Hong Kong 🤯🤯🔥
-
-He remains the BIGGEST BLACK CONTENT CREATOR IN THE WORLD and THE ONLY Black creator to EVER reach 64,000,000 SUBSCRIBERS 🐐❤️</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-19 12:43</span>
-      <div class="ptext">This is getting ridiculous, both linking the movie w the person and the censorship<a href="https://x.com/vshih2/status/2134147575016206397" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/whyyoutouzhele/status/2134081276772806991" target="_blank" rel="noopener">@whyyoutouzhele</a>《沙丘3》达赖喇嘛风波波及手机壳，联名产品刚发售就被下架
-
-12月18日，多名网友发帖称，数码配件品牌奥鲁姆（AULUMU）当天刚刚推出的《沙丘3》联名系列产品，下午便从抖音旗舰店下架，直播间内不断有消费者询问联名产品的去向。</blockquote>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">32 more in this window not shown.</span><span class="t-zh">窗口内还有 32 条未展示。</span></div>
+  <div class="more"><span class="t-en">37 more in this window not shown.</span><span class="t-zh">窗口内还有 37 条未展示。</span><a href="x-monthly-2026-12.html#vshih2"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1474,84 +955,8 @@ Third, H2 has been worse than H1, something that the article does not capture. I
 Fourth, the addition and subtraction section basically reiterates what is the current policy agenda. The subtraction section’s criticism is well-taken but there’s again no clear articulation of how Beijing will address the structural, political economy challenges that leads to such ineffective investment.<a href="https://x.com/theChinaDude/status/2133819470900838637" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-18 14:29</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">By the book here: https://www.amazon.in/TAMING-DRAGON-Manifesto-Modus-Vivendi/dp/9376463676/<a href="https://x.com/theChinaDude/status/2133811759882567744" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-18 14:29</span>
-      <div class="ptext">Was great to speak @BlrLitFest about our book: &#39;Taming the Dragon: A Manifesto for a New Modus Vivendi with China. 
-
-In the session, I discussed the state of the India-China relationship from three perspectives: Power, Perceptions and Interests. I also broadly highlighted some of the recommendations from the book, which are rooted in the framework of atma-shakti or self-strengthening. 
-
-Four points I made in this context:
-
-First, engagement with China must coexist with deterrence. This means investing in military capabilities and substantially increasing defence spending, with a greater focus on capital outlay. That, of course, means rationalising pensions and manpower costs. It also means engaging with China, and not being shy about it. Will these engagements yield immediate outcomes? Perhaps, not. But we need to be talking at different levels: on commerce, on finance, on green technology, and of course on maintaining peace and tranquillity along the boundary. Some of this is happening now. But a lot more needs to be done.
- 
-Second, deepen economic ties, but address coercibility. We need to engage with China on trade and investment to ensure India&#39;s growth. Cheaper, high-quality Chinese products can benefit Indian consumers and exporters alike. But we must also recognise that Beijing is increasingly weaponising its dominance in manufacturing and critical materials. Firms need to de-risk and build resilience in their supply chains, and the government needs to support that process. The aim is to identify vulnerabilities where coercion can turn into political leverage or national security risks. In the book, we devise a framework for doing this. Similarly, on Chinese investment, we call for a pragmatic approach rooted in the principle of blunting coercion while leveraging capital flows. To do this, we propose a traffic-lights approach based on sectors and sub-sectors, and a formal institutional mechanism for time-bound investment scrutiny.
- 
-Third, strengthen people-to-people engagement. In this regard, in the book, we call for the government to adopt a policy rooted in confidence and learning through engagement. You cannot develop an Indian view of China without having access to Chinese media, knowledge ecosystems and people.
- 
-Fourth, build partnerships that augment power. Don&#39;t fret about strategic autonomy. Strategic autonomy is a function of power and resilience. If you build capabilities, you will, over time, become more autonomous.
- 
-In the end, the core argument is that rhetoric that is not backed by capability will not change the balance between India and China or take the relationship in a desirable direction. Only cultivating greater national power, through internal and external balancing, and dealing with Beijing from a position of strength on bilateral and international issues, can change that perception. In other words, India does not merely need to enhance its comprehensive national power, it also needs to emerge as a major power in the Chinese mind.
-
-If you are interested, do check out the book. (Link in thread.)<a href="https://x.com/theChinaDude/status/2133811756212609037" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/BlrLitFest/status/2133802438725353966" target="_blank" rel="noopener">@BlrLitFest</a>Taming the Dragon | @theChinaDude considers how India can build its own strengths while managing a difficult relationship with China. #BlrLitFest 2026</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 21:30</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">For more, do check out the full newsletter: https://trackingpeoplesdaily.substack.com/p/xi-g20-xis-vision-for-building-a<a href="https://x.com/theChinaDude/status/2133193060901396636" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-16 21:30</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">The second piece is about ideological and political work in universities. The article is too long to summarise here. But there are some interesting examples about what&#39;s happening in this space. For instance:
-
-1. &#34;Study and sharing sessions on ‘General Secretary Xi Jinping Together with University Students’ are continuously carried out; publicity lectures on the ‘spiritual heritage of the Chinese Communists’ are entering campuses; scientists, moral models, model workers and craftsmen are stepping up to the lectern, and the young people below are listening attentively...&#34;
-
-2.  &#34;Since higher education institutions began offering the ‘Introduction to Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era’ course across the board in 2022, 42 million students have, through systematic study, strengthened their identification with the Party’s innovative theories.&#34;
-
-3. &#34;The empowering of ideological and political work by AI has been advanced steadily and prudently, ideological and political large models and corpora have been built, and a general-purpose ideological and political education intelligent agent has gone online at nearly 120 higher education institutions.&#34;<a href="https://x.com/theChinaDude/status/2133193057940193562" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-16 21:30</span>
-      <div class="ptext">In today&#39;s newsletter, I covered two important pieces. The first was a synthesis of Xi Jinping&#39;s latest article in Qiushi. Here&#39;s how the piece describes Xi&#39;s industrialisation agenda:
-
-&#34;The modern industrial system we are building should have three basic features.
-
-First, intelligentisation: seize the wave of the new technological revolution, including AI, and expand the depth of informatization and digitalisation.
-
-Second, greening: adapt to the requirements of harmonious coexistence between humanity and nature, and achieve resource conservation and environmental friendliness.
-
-Third, integration: achieve a high degree of coordination and coupling among all industrial categories, different regions, large, medium-sized and small enterprises, and upstream and downstream links, thereby substantially improving the overall efficiency of the industrial system.
-
-Building a modern industrial system must meet three basic requirements.
-
-First, completeness: maintaining and strengthening the advantages of a complete industrial system with strong supporting capacity, and giving full play to its unique economic effects.
-
-Second, advancedness: efficiently pooling global innovation resources, continuously iterating and upgrading, and independently opening up new industrial tracks.
-
-Third, security: making important industrial chains self-reliant and controllable.&#34;
-
-Later, the piece talks about what to avoid in the process of building a modern industrial system:
-
-1. Maintain the principle of giving priority to the real economy, and prevent the economy from abandoning the real economy in favour of the virtual economy.
-
-2. Adhere to making progress while maintaining stability, and do not covet the big and seek the foreign (贪大求洋).
-
-3. Adhere to the integrated development of the three major industries (primary, secondary and tertiary), and avoid severing them and setting them against each other.
-
-4. Persist in promoting the transformation and upgrading of traditional industries, and do not treat them as ‘low-end industries’ and withdraw from them.
-
-5. Adhere to openness and cooperation, and do not shut the doors and build things behind closed doors.<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/theChinaDude/status/2133193054588936622" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">6 more in this window not shown.</span><span class="t-zh">窗口内还有 6 条未展示。</span></div>
+  <div class="more"><span class="t-en">11 more in this window not shown.</span><span class="t-zh">窗口内还有 11 条未展示。</span><a href="x-monthly-2026-12.html#theChinaDude"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1603,36 +1008,8 @@ Cheng Li-wun  20%
 https://www.taiwannews.com.tw/news/6489853<a href="https://x.com/BonnieGlaser/status/2133983394090328312" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-18 22:30</span>
-      <div class="ptext">💯The WH should release its own official readout. If Trump was misquoted, it shouldn&#39;t be corrected in a State Dept. email to a journalist or even worse.<a href="https://x.com/BonnieGlaser/status/2133933022496043125" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/ryanl_hass/status/2133922506746499173" target="_blank" rel="noopener">@ryanl_hass</a>The White House’s failure to release a readout and instead rely on quotes from unnamed US officials to rebut details in the Chinese readout represents diplomatic malpractice. There is no benefit to US interests by deferring to Beijing to shape narrative. https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-18 22:26</span>
-      <div class="ptext">“We are working on a rule to require chip companies to put in their software-like the equivalent of a GPS in their software-that says when it goes to China, it bricks and shuts down. That’s a rule we’re working on...you’ll see that over the next month,” Lutnick testified. https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/<a href="https://x.com/BonnieGlaser/status/2133931995860251042" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-18 08:47</span>
-      <div class="ptext">This is a welcome development: Taiwan says it reached agreement with China on new Xiamen airport to ensure flight safety. https://www.reuters.com/world/china/taiwan-says-it-reached-agreement-with-china-new-airport-ensure-flight-safety-2026-12-17/<a href="https://x.com/BonnieGlaser/status/2133725755125518448" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-12 00:12</span>
-      <div class="ptext">The claim by @jekavanagh that  “we make assumptions about what China will do based on what the US has done” does not accurately describe the views of a very large portion of China experts. We base our analysis on China’s behavior, not on US behavior. 
-
-https://politi.co/4u13wNd<a href="https://x.com/BonnieGlaser/status/2131421762017780149" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-11 19:32</span>
-      <div class="ptext">China, US unlikely to reach Miami consensus on military communication: sources - https://sc.mp/5gjvg<a href="https://x.com/BonnieGlaser/status/2131351496587698437" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">2 more in this window not shown.</span><span class="t-zh">窗口内还有 2 条未展示。</span></div>
+  <div class="more"><span class="t-en">7 more in this window not shown.</span><span class="t-zh">窗口内还有 7 条未展示。</span><a href="x-monthly-2026-12.html#BonnieGlaser"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1664,36 +1041,8 @@ Register to join: https://www.brookings.edu/events/chinas-global-ambitions-and-t
       <blockquote class="qt"><a href="https://x.com/jonasnahm/status/2133658545220403246" target="_blank" rel="noopener">@jonasnahm</a>1/ Congress just sent Trump a bill banning Chinese-made vehicles from the US until 2042. It passed the House 405-7 after the Senate passed it unanimously.</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-18 20:52</span>
-      <div class="ptext">Thanks for walking your audience through some of the findings of this polling @ivylala.<a href="https://x.com/ryanl_hass/status/2133908179129970929" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/ivylala/status/2133240904848642347" target="_blank" rel="noopener">@ivylala</a>Only 8% of Americans have been to China. Most of what they know comes from a product label or a screen. Data from the new Brookings and Chicago Council survey.
-
-Part 1 of 2. Part 2, on how Americans see Chinese tech: https://x.com/ivylala/status/2132584072375369763</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 20:39</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">7/ Finally, US-PRC leader-level engagement isn&#39;t a substitute for a coherent Asia policy or global strategy. When folks tout Trump&#39;s progress in stabilizing US-China relations, the question is &#34;for what goal/objective?&#34; Stability isn&#39;t an objective, it&#39;s a condition. END.<a href="https://x.com/ryanl_hass/status/2133180233180430751" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-16 20:38</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">6/ Polling suggests the US public wants its leaders to lower AI risks, including through coordination with the PRC. I expect US voters will select their next leader in part on whether s/he has the temperament and capacity to push forward US-PRC coordination on AI guardrails.<a href="https://x.com/ryanl_hass/status/2133180077034901701" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-16 20:35</span>
-      <div class="ptext">1/ Trump and Xi met four times this year. Proponents of this intensive leader-level diplomacy have hailed the stability that has been generated. Detractors have questioned the results and disapproved of Trump&#39;s prioritization of China over allies and partners. (short 🧵)<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/ryanl_hass/status/2133179207572205623" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-16 20:11</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">As a final addendum, it also is notable that there isn&#39;t any reference in the PRC readout to extending the trade truce.<a href="https://x.com/ryanl_hass/status/2133173235839566114" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">10 more in this window not shown.</span><span class="t-zh">窗口内还有 10 条未展示。</span></div>
+  <div class="more"><span class="t-en">15 more in this window not shown.</span><span class="t-zh">窗口内还有 15 条未展示。</span><a href="x-monthly-2026-12.html#ryanl_hass"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1750,57 +1099,8 @@ Of course trade with China produces some benefits. But does the Cato approach re
       <blockquote class="qt"><a href="https://x.com/clark_packard/status/2134314666356592800" target="_blank" rel="noopener">@clark_packard</a>What makes this debate so tiresome is that DC’s elite uber-hawks dominating policy discussions never acknowledge the very real consumer benefits of trade with China.</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-19 08:53</span>
-      <div class="ptext">“After 25+ years working China issues for Democrats: China policy isn&#39;t left vs right. The real fault line is business interests vs. security, labor &amp; human rights”<a href="https://x.com/RushDoshi/status/2134089626272862626" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/jonstivers/status/2133970335263273345" target="_blank" rel="noopener">@jonstivers</a>@MarkSimonHK @thomaswright08 @SenBrianSchatz @RoKhanna @SenWarren After 25+ years working China issues for Democrats: China policy isn&#39;t left vs right. The real fault line is business interests vs. security, labor &amp; human rights. Progressive Dems have deep ideological &amp; constituency reasons to be on the tough side against CCP authoritarianism.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 22:15</span>
-      <div class="ptext">Wild and strangely poetic to see the CCP’s theoretical journal defend the beauty of Suzhou to @TheStalwart on an American social media app.<a href="https://x.com/RushDoshi/status/2133204377280426196" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/QiushiJournal/status/2133109322788016482" target="_blank" rel="noopener">@QiushiJournal</a>@TheStalwart Every city has a story waiting to be discovered. Suzhou is close to Shanghai and famous for its classical gardens, canals and rich cultural heritage. Enjoy our video for a glimpse of this beautiful city. Hope you get to visit someday. https://x.com/QiushiJournal/status/1938522703482515887?a=s6VtEeKj2bQZ_qI4n7k&amp;s=20</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 20:24</span>
-      <div class="ptext">Worth reading Kevin Rudd’s important piece on what China wants.<a href="https://x.com/RushDoshi/status/2133176420121595918" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/JChengWSJ/status/2133137496062267679" target="_blank" rel="noopener">@JChengWSJ</a>Rudd: “For the first time in the contemporary era, China believes it now has both the power to transform the international system and the opportunity to do so.”
-https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 05:55</span>
-      <div class="ptext">“Chinese policymakers are no longer just considering issues of chokeholds and supply cutoffs,” Mr. Zhao said. “They are also considering how to protect China’s core technological advantages, which in themselves are a national strategic asset.”
-
-https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html?smid=nytcore-ios-share<a href="https://x.com/RushDoshi/status/2132957668927238410" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-15 21:21</span>
-      <div class="ptext">For the record, @jjding99 has mischaracterized my views below but he has yet to correct the post.
-
-Jeffrey claims his “post was initially triggered by (sigh) browsing Twitter and seeing smart and influential thinkers like Bill Bishop and Rush Doshi framing any opposition to export controls as bought by Nvidia or Koch-funded restrainers.” 
-
-I would ask Jeffrey to remove or edit this line or offer evidence that I have done this. My responses: 
-
-1) I have never said that “any opposition to export controls” was bought by Nividia or Koch-funded restrainers.” I do not even believe this to be the case, nor do I think Koch has a particularly strong position on this question for which they would lobby (unlike tariffs, for example). So this is an odd argument to make.
-
-2) What I have said is that corporate versus national interest is a major tension in foreign policy, including on export controls, though of course this is a debatable point. I would further offer that Nvidia was lobbying for its own interests over the national interest and has funded research that supported its views. It is not surprising for companies to act this way, though it is surprising when it works so well that they can internally rewrite Commerce regulations and protect Chinese cutouts from investigation. 
-
-3) On Koch funding, I have said that Koch financing has at times fused restraint (to which I am actually sympathetic, ironically) with neoliberal economic policies, including on China (to which I am not sympathetic). Readers would note that this point is not really about export controls. This is also not good for restrainers.
-
-Readers should of course take a look at Jeff’s argument, which I think is good faith. But they should treat with skepticism his imputation of views to me which I have not claimed for myself.
-
-And he should correct his post.<a href="https://x.com/RushDoshi/status/2132828297927016471" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/pstAsiatech/status/2132731493940412639" target="_blank" rel="noopener">@pstAsiatech</a>Ding:... this post was initially triggered by (sigh) browsing Twitter and seeing smart and influential thinkers like Bill Bishop and Rush Doshi framing any opposition to export controls as bought by Nvidia or Koch-funded restrainers.&#34;
-Yes. Which should be insulting to anyone&#39;s intelligence, let alone to a real understanding of China, China and AI, and AI.
-
- https://chinai.substack.com/p/chinai-385-the-rigorous-case-against?selection=f41dd124-644b-4641-9afb-4ed272f43bf0&amp;r=arvru&amp;utm_medium=ios</blockquote>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">3 more in this window not shown.</span><span class="t-zh">窗口内还有 3 条未展示。</span></div>
+  <div class="more"><span class="t-en">8 more in this window not shown.</span><span class="t-zh">窗口内还有 8 条未展示。</span><a href="x-monthly-2026-12.html#RushDoshi"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1834,35 +1134,8 @@ A person familiar with the conversation played down both claims. On Taiwan, the 
       <div class="ptext">https://sh.people.com.cn/n2/2026/1215/c138654-41779354.html<a href="https://x.com/Lingling_Wei/status/2133303606283805037" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-17 04:15</span>
-      <div class="ptext">Update: Days after Chen Jining&#39;s ouster, his successor Zhang Guoqing inspected Shanghai&#39;s AI firms--and struck a very different tone. His message was pure deference to Beijing: Shanghai&#39;s mission is &#34;entrusted by the Party Central Committee,&#34; and the city must &#34;deeply implement&#34; Xi&#39;s directives. The operative phrase--&#34;overall planning, coordinated advancement&#34;--echoes the &#34;one chessboard for the whole country&#34; principle Chen was accused of violating.<a href="https://x.com/Lingling_Wei/status/2133295013534605439" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/Lingling_Wei/status/2131951149301567685" target="_blank" rel="noopener">@Lingling_Wei</a>Xi isn’t impressed by Shanghai’s AI scene. Now the city’s party chief has been ousted and company executives are being questioned. https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=MgTK4d</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 10:44</span>
-      <div class="ptext">What has been a largely executive-branch-driven China policy is becoming a congressional one, a change that mirrors the trajectory of U.S.-Soviet relations in the 1970s and 1980s, when Congress became an autonomous force that constrained presidential diplomacy. With @learyreports https://www.wsj.com/world/china/as-trump-and-xi-draw-closer-the-u-s-and-china-are-drifting-farther-apart-17af0887?st=9jffwT<a href="https://x.com/Lingling_Wei/status/2133030400146485538" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-16 00:43</span>
-      <div class="ptext">“It would have been a knock on the door.” My interview with Randal Phillips, former CIA chief rep in China 👇https://www.wsj.com/world/china/behind-the-nvidia-affair-how-beijings-spies-find-and-exploit-access-d3261c50?st=hnZ6Yz<a href="https://x.com/Lingling_Wei/status/2132879202646921480" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-14 20:38</span>
-      <div class="ptext">Thank you, Nick, this means a lot. Trying to report on an extremely opaque system is a constant challenge, and I’m grateful to readers like you who follow the reporting closely.<a href="https://x.com/Lingling_Wei/status/2132455129131688182" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/nbunkerauthor/status/2132427679152443778" target="_blank" rel="noopener">@nbunkerauthor</a>I recall a couple of years ago during my travels a chance conversation with a CCP member who felt that @Lingling_Wei was the only US-based journalist with a true sense of what was going on in the party’s uppermost echelon.  This about Chen Jining sounds eminently plausible.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-08 22:20</span>
-      <div class="ptext">Stunning numbers : A new study by @KennedyCSIS @Ryanfeath found that China spent as much as $5 trillion between 2019 and 2024 to give its industries a competitive edge—through subsidies, cheap credit, state equity funds, government procurement and cut-rate land deals. The country’s deepening economic malaise has done little to dent Xi’s industrial ambitions. https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?st=sUs4rj<a href="https://x.com/Lingling_Wei/status/2130306467819344136" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  
+  <div class="more"><span class="t-en">5 more in this window not shown.</span><span class="t-zh">窗口内还有 5 条未展示。</span><a href="x-monthly-2026-12.html#Lingling_Wei"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1899,36 +1172,8 @@ https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b</blockquote>
 https://www.cfr.org/arthur-ross-book-award?utm_source=newsrelease&amp;utm_medium=email&amp;utm_campaign=ARBAPressRelease2026Dec9&amp;utm_term=PressCFR%20-%20Including%20Members%20and%20Staff</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-09 22:49</span>
-      <div class="ptext">Is the bottle open?<a href="https://x.com/AsiaLens/status/2130676304424890492" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/EdwardGLuce/status/2130675561974448413" target="_blank" rel="noopener">@EdwardGLuce</a>Just taking random selfies</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-09 08:22</span>
-      <div class="ptext">https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/<a href="https://x.com/AsiaLens/status/2130458013215649969" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-09 01:46</span>
-      <div class="ptext">Alexandria Ocasio-Cortez to run for US Senate in 2028 https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae via @ft<a href="https://x.com/AsiaLens/status/2130358450521796924" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-08 18:46</span>
-      <div class="ptext">Australia arrests man over alleged spying for China https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e via @ft<a href="https://x.com/AsiaLens/status/2130252632815976852" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-08 18:35</span>
-      <div class="ptext">Nice #scoop from my colleagues
-
- https://as.ft.com/r/b7bc9a6b-87f8-476b-a60f-4a5f4a7e6cf8<a href="https://x.com/AsiaLens/status/2130249928647827542" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">1 more in this window not shown.</span><span class="t-zh">窗口内还有 1 条未展示。</span></div>
+  <div class="more"><span class="t-en">6 more in this window not shown.</span><span class="t-zh">窗口内还有 6 条未展示。</span><a href="x-monthly-2026-12.html#AsiaLens"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -1965,51 +1210,8 @@ Manufacturing story, not a farming one 😉</blockquote>
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-14 18:19</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">Ran 🇨🇳 🇬🇧 versions of 🇨🇳 readout through AI &amp; found another nugget
-
-Chinese: &#34;贸易不平衡是发展中的问题. Trade imbalance is a problem in the process of development&#34;
-
-English: “Trade imbalance is an issue that emerged in course of development”
-
-Problem to issue. Softened in Eng<a href="https://x.com/fbermingham/status/2132420291431375186" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-14 16:08</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">And, as is becoming a feature rather than a glitch, no mention of human rights in the EU readout
-
-First noticed this when VDL spoke to Li Qiang last spring. Human rights is way, way down the EU agenda these days. 
-
-https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818<a href="https://x.com/fbermingham/status/2132387207155515686" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-14 15:18</span>
-      <div class="ptext">Xi Jinping surprisingly addressed European concerns on trade imbalances head-on in meetings with VDL/Costa and Merz at the G20 in Miami, days after Brussels unveiled sweeping new economic security measures.
-
-Some relatively conciliatory language from the European side too.<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/fbermingham/status/2132374535307395354" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-13 17:30</span>
-      <div class="ptext">Tusk, after Chinamaxxing &amp; subscribing to &#39;the shared community of mankind&#39;, debriefed Zelenskyy on what his trip was actually about 
-
-Zelenskyy: China is one of the countries Russia is forced to listen to if they truly decide, there in China, to push Russia toward peace.<a href="https://x.com/fbermingham/status/2132045372076032189" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/ZelenskyyUa/status/2131773225931616580" target="_blank" rel="noopener">@ZelenskyyUa</a>We spoke with Polish Prime Minister @donaldtusk about the results of his visit to China, our European issues, and bilateral cooperation. I thanked Donald for his assistance. It is very important that among the issues he raised in his meetings in China were achieving peace and support for Ukraine. China is one of the countries Russia is forced to listen to if they truly decide, there in China, to push Russia toward peace.
-
-Donald and I also discussed opening the negotiation clusters for Ukraine’s accession to the European Union. Poland is taking a constructive approach. It is important to us that we enter 2027 with all six clusters open. Ukrainians have earned this, and every day they fight not only for themselves, but for all of our Europe.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-10 01:50</span>
-      <div class="ptext">Is Donald Tusk... Chinamaxxxing?<a href="https://x.com/fbermingham/status/2130721811986043201" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/donaldtusk/status/2130712774661624301" target="_blank" rel="noopener">@donaldtusk</a>Wassup Beijing.</blockquote>
-    </li>
-    
   </ul>
-  
+  <div class="more"><span class="t-en">5 more in this window not shown.</span><span class="t-zh">窗口内还有 5 条未展示。</span><a href="x-monthly-2026-12.html#fbermingham"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -2039,37 +1241,8 @@ With @laraseligman @alexbward @shelbyholliday https://www.wsj.com/politics/natio
       <div class="ptext">@nytimes Gift link to @nytimes story by @RobertJimison and me, citing documents and US officials: https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html?unlocked_article_code=1.ZFE.1W0-.dCOQzAy7mz8_<a href="https://x.com/ewong/status/2134092560025125167" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-19 06:53</span>
-      <div class="ptext">Sowing confusion with an intransitive verb<a href="https://x.com/ewong/status/2134059601762935284" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/VeraMBergen/status/2134052793883242633" target="_blank" rel="noopener">@VeraMBergen</a>Trump on Cuba: “I don&#39;t want to keep talking about toppling a regime or anybody else right now but there are some that are going to topple. They&#39;re not going to have a choice but to topple.”</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-19 06:46</span>
-      <div class="ptext">The official US policy is that the government doesn’t take a position on the question of Taiwanese sovereignty and China’s territorial claim.<a href="https://x.com/ewong/status/2134057748568711663" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/atrupar/status/2134041179469545828" target="_blank" rel="noopener">@atrupar</a>Trump: &#34;Chips are made in China. Everybody thinks we make them. They are made in the country that everybody is talking about. They are made in Taiwan, to be exact. They&#39;re made in China.&#34;</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-18 04:45</span>
-      <div class="ptext">Government spokespeople in DC often say &#34;off the record, we have no comment,&#34; which is nonsense.<a href="https://x.com/ewong/status/2133664816363340167" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/DanDePetris/status/2133598890012111240" target="_blank" rel="noopener">@DanDePetris</a>I’ve been in DC for less than 24 hours and the number of times I’ve heard the phrase “this is off the record” is unquantifiable at this point.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-17 22:04</span>
-      <div class="ptext">The White House told reporters yesterday there’s no change to US policy on Taiwan or on chip exports. It doesn’t deny Trump made these remarks to Xi. The earlier Chinese readout doesn’t say the US is changing policy — in fact it says Trump said there’s no Taiwan policy change.<a href="https://x.com/ewong/status/2133563926889603571" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/ewong/status/2133189270131081276" target="_blank" rel="noopener">@ewong</a>The two notable items from China&#39;s readout of the Trump-Xi dinner: 1) Trump said the US will export more chips to China. 2) Trump said the US doesn&#39;t support the views and actions of the leader of Taiwan. The White House has no public readout. https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261216_12080827.html</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 22:13</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">@nytimes Gift link to a @nytimes story that caps coverage by @SangerNYT and me of the four summits this year — in Beijing, Washington, Shenzhen and Doral: https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html?unlocked_article_code=1.YVE.Kld5.fVpFtpy5iIga<a href="https://x.com/ewong/status/2133203905421136272" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">9 more in this window not shown.</span><span class="t-zh">窗口内还有 9 条未展示。</span></div>
+  <div class="more"><span class="t-en">14 more in this window not shown.</span><span class="t-zh">窗口内还有 14 条未展示。</span><a href="x-monthly-2026-12.html#ewong"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -2213,78 +1386,8 @@ With @laraseligman @alexbward @shelbyholliday https://www.wsj.com/politics/natio
 * 对应388人；孟凡利、王成、张鸿星、徐海荣等四人在两省重复当选。</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-18 22:09</span>
-      <div class="ptext">国务院举行宪法宣誓仪式，程福波领誓。
-
-程福波在6月30日被任命为国务院国资委主任。国务院每半年举行一次宪法宣誓仪式。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2133927725127684551" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/cnpoliwatch/status/2073169792790319564" target="_blank" rel="noopener">@cnpoliwatch</a>据人力资源和社会保障部网站7月3日消息，国务院任免国家工作人员：
-
-任命程福波为国务院国有资产监督管理委员会主任。</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-18 09:51</span>
-      <div class="ptext">石泰峰的机要秘书是贾泉熙。
-
-12月17日的深化习近平党建思想体系化学理化研究工作座谈会，石泰峰出席会议并讲话，贾泉熙也出席了这个会议。他之前就已经多次陪同石泰峰出席会议并在地方调研。
-
-公开信息显示，贾泉熙早年在内蒙古工作，毕业于内蒙古师范大学，曾任内蒙古乌海市委政法委维稳督办室主任，2015年遴选进内蒙古自治区党委政策研究室工作。
-
-石泰峰在进京之前，担任的就是内蒙古自治区党委书记（2019年至2022年任）。贾泉熙应该是和石泰峰一同进京工作。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2133741840369115180" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-18 09:16</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">北京市的16个市辖区，仍然披露区长、副区长工作分工的只剩下朝阳区一个。不知道还能保留多久：
-
-聂杰英 区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/dzsj/4028805a96fc67e70197b4b69738017b.html
-刘福泽 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805a8c353eaa018c38f5ad04044f.html
-姚伟龙 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805aa0e8233901a0e82fd959002c.html
-尹圆 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805a93f116af0193f21397ef052e.html
-毕波 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805a97ce8e0a0197e4252af10e2f.html
-陈黛 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805a93f116af0193f20bc175051b.html
-娄毅翔 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805a9add54ac019adee1bc2f0404.html
-郝宝刚 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805a96e6cfe00196fc355279189c.html
-陈文炯 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805aa0e8233901a0e83316060032.html
-潘泽君 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805a9540866701954a4618270661.html
-吴凤武 副区长：https://www.bjchy.gov.cn/affair/lingdbz/qzfld/fqz/4028805a9540866701954a4bc70c066c.html<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2133733129324011536" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-18 09:16</span>
-      <div class="ptext">今年以来，北京市有4个市辖区从区政府官网上删除了区长、副区长的工作分工：东城区、通州区、密云区、顺义区。最近几天，顺义区和密云区删掉了领导分工。
-
-至此，北京市16个市辖区里，已经有15个删除了区政府领导分工。这15个区的领导分工，以后不会再披露了。
-
-删除领导分工只有一种解释，就是降低政府工作透明度。用心极其险恶。分工不公开，一旦出了事故或者事件，外界连这块工作由哪位副区长分管都不知道，又怎么知道是谁工作不力？
-
-未来，想判断某项工作由哪位副区长分管，只能看各位副区长参加了哪些公开活动。这种判断方式有两个问题：一是必然有滞后；二是如果分管的副区长出差、因公请假或者请了病假，出席相关活动的就可能是另一位副区长。这种判断方式必然会有误差。
-
-在降低政府工作透明度的大潮中，北京市走在了前列。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2133733126182474060" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/cnpoliwatch/status/2115064178276995105" target="_blank" rel="noopener">@cnpoliwatch</a>教育部从2025年3月开始，就停止披露司局领导的任免了。从2026年2月开始，就停止披露所管高校的领导任免了。
-
-这些任免状，原本会清晰地写明谁获任了，担任职务，具体任免日期（图三）。以后都不会再披露了。
-
-公务员队伍建设：https://www.moe.gov.cn/s78/A04/gongzuo/renmian/gongwuyuan/
-高校领导班子建设：https://www.moe.gov.cn/s78/A04/gongzuo/renmian/gaoxiao/</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-15 21:40</span>
-      <div class="ptext">今天，许昆林在辽宁省党代会开幕会上作报告时，口误、卡顿频出。1小时45分钟的报告，口误和卡顿加起来足足有42次（不包括口语化的表达），平均每小时24次，也就是每两分半钟就出现一次。
-
-把许昆林和其他在这一轮省级党代会上作报告的省委书记放在一起比较，差距非常明显。许昆林的口误和卡顿次数是陈刚的两倍还多，陈刚约有18次，平均每小时11.5次。而周祖翼、李乐成在读报告时，口误和卡顿非常少，分别只有7次和3次。
-
-许昆林给人的感觉是，他对稿子非常不熟悉：照着念，念不顺；想脱稿讲，又没能真正脱稿。这不是口音的问题，有口音一点问题都没有，问题在于读着读着就读错了，中间频繁卡顿、改口。五年才开一次的党代会，难道不应该事先多读几遍吗？
-
-作为辽宁省委书记，许昆林是外界看好进入二十一届政治局的省委书记之一。如果一个干部觉得自己已经“保送”政治局，他还有多大的动力认真做好眼下的工作？
-
-原本只是读个稿子，有的人能读得很好，几乎没有错字；有的人却读一句停一下，错误频出，磕磕绊绊。连读稿子这件事，有没有认真准备，都是可以看出差别的。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2132833051839258993" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">6 more in this window not shown.</span><span class="t-zh">窗口内还有 6 条未展示。</span></div>
+  <div class="more"><span class="t-en">11 more in this window not shown.</span><span class="t-zh">窗口内还有 11 条未展示。</span><a href="x-monthly-2026-12.html#CNPoliWatch"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -2411,103 +1514,8 @@ With @laraseligman @alexbward @shelbyholliday https://www.wsj.com/politics/natio
 把如此复杂的一场政权更替，简单归结为“中国人自己选择了共产党”，再把历史的全部责任推给那些根本没有机会参与决定国家命运的普通人，简直荒谬。</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-17 04:17</span>
-      <div class="ptext">说得好👍（不加“傻b” “他妈”四个字就更好了😅）<a href="https://x.com/guoguang_wu/status/2133295588435476607" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/SOnk1z/status/2133013029189202113" target="_blank" rel="noopener">@SOnk1z</a>我特别想骂一骂那些整天说不要谈论政治的傻逼中国人。
-
-我告诉你，当你质疑甘肃地震中为什么倒塌的全是土房子，当你质疑为什么会有那么多病死的猪肉流入市场，当你希望自己和家人能够吃得安全、住得安心的时候，这他妈就是政治。
-
-当个人的诉求开始寻求公共表达，当个人的情感开始期待普遍共鸣，这就是政治！</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 10:12</span>
-      <div class="ptext">有意思😂中国就是小丑做国王的国度😇<a href="https://x.com/guoguang_wu/status/2133022541119959312" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/qiaols666/status/2132791538208145682" target="_blank" rel="noopener">@qiaols666</a>中国人每天在“斗地主”里喊得最顺嘴的“大王、小王”，其实根本不是什么君王——在西洋扑克的原生血统里，他们只是两个地位完全平等、负责插科打诨的宫廷小丑（Joker），而真正的四个“国王”（King），反而在中文牌局里被降格叫成了“老K”。
-
-一副 54 张的扑克牌，藏着一场横跨亚欧大陆七百年的符号迁徙与文化“误读”。
-
-扑克的源头，最早可以追溯到中国唐代的“叶子戏”以及宋元时期的纸牌；14 世纪下半叶，纸牌经由马穆鲁克王朝（Mamluk Sultanate，今埃及一带）的阿拉伯商人传入欧洲。
-
-当时马穆鲁克纸牌共 52 张，分四个花色，每个花色有 10 张数字牌和 3 张代表苏丹及总督的宫廷牌（因伊斯兰教禁止偶像崇拜，牌面上只有精美几何纹样和阿拉伯书法）。
-
-15 世纪，法国鲁昂的制牌工匠对这套纸牌进行了彻底的欧洲世俗化改造，确立了今天通行全球的四大花色：黑桃（♠，代表长矛与贵族）、红桃（♥，代表圣杯与教士）、方块（♦，代表地砖与商人）、梅花（♣，代表三叶草与农民）。
-
-同时，法国人把三张宫廷牌定型为 King（国王）、Queen（王后） 和 Jack（侍卫/骑士），甚至为四张 K 分别指定了欧洲历史上的真实帝王原型——黑桃 K 是以色列大卫王，红桃 K 是法兰克查理曼大帝，方块 K 是罗马凯撒大帝，梅花 K 是马其顿亚历山大大帝。
-
-也就是说，在标准 52 张扑克牌里，四张 K 才是名副其实的“王”。
-
-那今天比四个老 K 还要大的“大小王”又是怎么冒出来的？
-
-这要归功于 19 世纪 60 年代的美国。
-
-美国内战期间，为了玩当时风靡军营的纸牌游戏 Euchre（尤克牌），美国印刷商在 52 张牌之外额外加印了一张最高主牌——Joker（英文原意为“笑话制造者、宫廷小丑”），牌面上画着戴尖角铃铛帽的滑稽弄臣。
-
-最初美国扑克盒里只有 1 张 Joker（共 53 张牌）；直到 20 世纪初，随着纸牌印刷排版标准化（大版纸正好切出 54 张或 56 张）以及拉米牌（Rummy）等百搭玩法流行，美国制牌商才在牌盒里固定放入 2 张 Joker——主要目的是作“备用替换牌”（防止弄丢其中一张）或功能完全相同的百搭牌。
-
-即便到了今天，在英语世界里，这两张 Joker 依然统称为“the two Jokers”，彼此地位完全平等，没有任何“大王压死小王”的上下级之分。
-
-20 世纪初，机制扑克（英文 Poker 音译）传入上海等通商口岸，迅速在中国扎根并迎来了本土化重塑。
-
-1931 年，上海老字号制牌厂印制出早期国产扑克；进入 1950 年代后，随着人民文艺出版社与上海扑克牌厂推出“红心牌”“长城牌”“航空牌”，中国民间在“打百分”、“升级（拖拉机）”和后来的“斗地主”等玩法中，急需两张分出高下的终极主牌。
-
-中国玩家干脆直接按照“战斗力排行榜”重新定义了西洋牌面：既然这两张牌能吃掉所有的 K（老K）和 A（尖儿），那它们才是真正的“王”；又因为当时出口与国产扑克为了区分主牌与备用牌，常把一张 Joker 印成彩色、另一张印成黑白，中国人顺理成章把彩色的封为“大王”，黑白的封为“小王”（民间也常保留原意叫“大鬼、小鬼”）。
-
-至此，一场有趣的跨文明角色互换彻底完成：欧洲中世纪里供国王取乐的底层宫廷小丑，漂洋过海来到中国牌桌后，一路逆袭成了主宰胜负的“太上皇”；而原本高高在上的四位欧洲帝王，则在中文语境里变成了人人顺口喊出的“四个老K”。</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 00:34</span>
-      <div class="ptext">谢谢这么长的回复与介绍🙏🙏当年未能使中国实现自由民主，于是这些皆成陈年旧事，劳您打捞，只怕徒增读者反感，让我惶愧😞<a href="https://x.com/guoguang_wu/status/2132877076516815355" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/mcu36n/status/2132752521118756946" target="_blank" rel="noopener">@mcu36n</a>谢谢吴国光老师转发和点赞。
-很多人只知道吴国光是斯坦福的中国问题学者。1987 年，他是赵紫阳班子的第一支笔。
-1987 年 1 月，胡耀邦下台，反资产阶级自由化运动来势汹汹，改革眼看要刹车。赵紫阳刚接任总书记，需要一篇讲话把风暴按住。
-1987 年 5 月 13 日，赵紫阳在干部会议上发表讲话，基调很清楚：反自由化要适可而止，改革不能停。这篇&#34;五一三讲话&#34;的主要执笔人，是当时不到三十岁的吴国光。
-他本是《人民日报》评论部的主任编辑，1986 年秋被借调到中共中央政治体制改革研讨小组办公室——组长是赵紫阳，主任是鲍彤。他参与起草了十三大报告的政治改革部分，同事管他叫赵紫阳班子的&#34;第一支笔&#34;。
-1989 年，赵紫阳倒台，吴国光被清洗，他当时待出版的四本书全部被查封。他离开中国，后来在普林斯顿拿了博士学位，现在是斯坦福大学的高级研究学者。
-1997 年，他出版了《赵紫阳与政治改革》，把十三大前后政改研讨的内幕一一记录下来。赵紫阳被软禁的那些年，外界想知道那场改革到底怎么设计的，很大一部分要靠这本书。
-赵紫阳身边的人，一个个都老了。吴国光年近七十，还在写，还在为这段历史作证。</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-15 14:52</span>
-      <div class="ptext">👍👍<a href="https://x.com/guoguang_wu/status/2132730399856181682" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/mcu36n/status/2132666051423019073" target="_blank" rel="noopener">@mcu36n</a>@cha747888 宗凤鸣记录的这段谈话里，赵紫阳说改革逆转的根源不在某个人，在&#34;党领导一切&#34;和市场经济的内在冲突——这话放在今天看，比当时更刺耳。他晚年反复讲的其实就一句：政治体制不改，经济改革的成果守不住。</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-15 10:57</span>
-      <div class="ptext">赵紫阳精准预见到习近平！<a href="https://x.com/guoguang_wu/status/2132671270504501303" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/cha747888/status/2132654377420857826" target="_blank" rel="noopener">@cha747888</a>今天中国发生的一切正按照赵紫阳预测的最坏的情况在走。
-
-富强胡同里的“险情预警局”：为什么改革会逆转，甚至“外出发生车祸也未可知”？
-
-        90年代初，北京富强胡同6号的四合院里，赵紫阳和老友宗凤鸣把目光投向了正在胶着的改革深水区。这一次，赵紫阳不仅算准了极“左”派反扑的套路，甚至连自己最坏的个人结局都冷静地摆上了桌面。
-
-第一，改革“不死不活”，极“左”派如何打着红旗反改革？
-
-         谈话一开始，宗凤鸣先带回了经济学界和元老圈的担忧：童大林感叹眼下经济处在“不死不活”的状态，矛盾越积越多，外面都在议论改革形势可能逆转；农村改革之父杜润生则认为国际大潮流不允许逆转，否则外资进不来、经济没法搞。
-        赵紫阳听完，冷静地泼了一盆清醒水——他直言不讳地拆穿了极“左”派反扑的高明伪装：“‘社会主义’这个词伸缩性很大！这些‘左’派绝不会傻到直接打出‘反市场经济’的大旗，而是会举着‘社会主义方向、公有制’的牌子，喊着‘反腐败、反对两极分化、加强国家干预调控、走向共同富裕’的动听口号——结果呢？把经济重新管死、发展不起来，直接发生倒退！”
-
-第二，四大死结叠加：为什么说改革逆转“完全有社会基础”？
-
-         紧接着，赵紫阳话锋一转，点出了另外三股把改革往后拖的暗流：
-
-         一是打着“稳定”的旗号压发展： 动不动削减项目、抑制增长，导致改革陷入胶着； 谁敢动国企产权，就扣一顶“流失国资”的大帽子；
-          二是以“防止国有资产流失”为名卡死产权重组：
-          三是“保就业引发滞胀”的恶性循环： 国企经营机制转不动、富余人员没法安置，为了不让工人失业，上面只能硬着头皮继续投资贷款维持生产，结果产品大量积压、引发经济“滞胀”，而领导层又拿不出半点新对策！
- 
-         更关键的是，赵紫阳敏锐地看到了逆转背后的“民意基础”：眼下多数老干部、国企老职工、离退休人员对现状都不满意，再加上政治改革严重滞后，在专制政体下矛盾必然激化——所以极“左”派抬头把改革推向逆转，不仅有可能，而且完全有社会基础！ 宗凤鸣在旁赶紧补充了安志文的判断：“要是老同志里的‘左’派出来掌局，天下必乱，因为他们肯定要开倒车！”
-
-第三，中国未来三种走向，与前总书记的“生死坦然”
-
-        最后，赵紫阳把中国未来的政局推演为三种可能：第一是维持现状；第二是发生变乱；第三是向民主化方向发展。
-         他坦言，过去觉得“维持现状一段时期”完全可能，但现在看来，极“左”派反扑的危险非常大。说到这里，这位身处软禁的前总书记语气平静得近乎冷峻，直接讲出了自己最坏的打算：“如果形势真的逆转，那么专政统治的政策就要严格执行，自然对我本人的管制也就更严——甚至外出时发生‘车祸’也未可知。反正，我是在他们手心中掌握着！”</blockquote>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">6 more in this window not shown.</span><span class="t-zh">窗口内还有 6 条未展示。</span></div>
+  <div class="more"><span class="t-en">11 more in this window not shown.</span><span class="t-zh">窗口内还有 11 条未展示。</span><a href="x-monthly-2026-12.html#Guoguang_Wu"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -2542,54 +1550,8 @@ Personally, I really think these graduates should be trying to start their own b
       <blockquote class="qt"><a href="https://x.com/Gracemzshao/status/2134105764042355183" target="_blank" rel="noopener">@Gracemzshao</a>It’s more about analysis, insights,  and nuanced understanding now. The translation of the language is no longer needed, it’s now about the translation of context, ecosystem and how/why things are the way it is.</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-14 17:22</span>
-      <div class="ptext">To add:
-1. DeepSeek is a Beijing lab with most of its top foundational model talents in the Jing.
-2. Shanghai has a huge role in managing the pace of AI dev. Shanghai AI Lab steers TC260/WG9, China&#39;s top AI standards body, with CESI.
-None of WSJ&#39;s claims makes sense. Don&#39;t 听床.<a href="https://x.com/hankinbeijing/status/2132405804796153925" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/OlivierAxelX/status/2132320860556214580" target="_blank" rel="noopener">@OlivierAxelX</a>This WSJ article has plenty of contradictions. Take this part for example
-
-“The Chinese leader compared Shanghai’s progress unfavorably with that of Hangzhou, home to leading AI startups such as DeepSeek backed by the central government, according to people close to Beijing’s decision-making. 
-
-And he expressed concern that the industry’s rapid growth in Shanghai was outpacing the Communist Party’s ability to maintain oversight of it, they said.”
-
-The WSJ is simultaneously saying that Shanghai wasn’t progressing fast enough in AI vs Hangzhou with DeepSeek, but also that Shanghai’s AI scene was growing too fast for the Party to feel in control
-
-It makes no sense. I call this vibe reporting</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-14 16:46</span>
-      <div class="ptext">Wafer production is what hinders China&#39;s AI development, not the personal feud between Xi and Chen. To a lesser degree, lack of sovereign foundational tech stack (or inability to inject funding into those who have that tech stack) is also an hindrance.<a href="https://x.com/hankinbeijing/status/2132396906118824152" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-14 12:48</span>
-      <div class="ptext">Chen&#39;s mistake on AI, the rather smaller one among his many mistakes, was copying his success in boosting Beijing&#39;s AI sector and pasting it directly onto Shanghai. On industry level, Shanghai and Beijing were fundamentally different but Chen neverless pushed for the same path.<a href="https://x.com/hankinbeijing/status/2132336957200208340" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/hankinbeijing/status/2132289255502414329" target="_blank" rel="noopener">@hankinbeijing</a>This article is wrong on so many dimensions. Ding and Chen differed over who should have more say on AI dev - Central Gov, Ministries or Municipalities. None could be seen as advocate for foreign capital. Both agree to a certain degree of collaboration but with huge caution.</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-14 09:39</span>
-      <div class="ptext">This article is wrong on so many dimensions. Ding and Chen differed over who should have more say on AI dev - Central Gov, Ministries or Municipalities. None could be seen as advocate for foreign capital. Both agree to a certain degree of collaboration but with huge caution.<a href="https://x.com/hankinbeijing/status/2132289255502414329" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/kyleichan/status/2132065698134516080" target="_blank" rel="noopener">@kyleichan</a>The purge of Shanghai party chief Chen Jining is seen by some as a clash between two different AI strategies for China:
-
-1. A more internationalist one with foreign capital &amp; collaboration
-
-2. One more focused on technological self-reliance 
-
-@Lingling_Wei https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-11 15:28</span>
-      <div class="ptext">也不是。积蓄成势，好的自然要保留。“有个人色彩”的暂时不推进。具体的尺度和范围，很考验新书记的智慧了。<a href="https://x.com/hankinbeijing/status/2131290113791651858" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/cyqnb/status/2131279443146719653" target="_blank" rel="noopener">@cyqnb</a>@hankinbeijing 意思就是上海的ai可以彻底放弃了呗</blockquote>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">4 more in this window not shown.</span><span class="t-zh">窗口内还有 4 条未展示。</span></div>
+  <div class="more"><span class="t-en">9 more in this window not shown.</span><span class="t-zh">窗口内还有 9 条未展示。</span><a href="x-monthly-2026-12.html#HankInBeijing"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -2628,70 +1590,8 @@ A visualization system depicting the PLARF DF-15B and PLAGF PCH-191 going up aga
 There’s still a lot to refine🙏</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-16 17:28</span>
-      <div class="ptext">I’m constantly inspired by the amazing creators on X.
-
-A visualization system depicting the PLARF DF-15B and PLAGF PCH-191 going up against Taiwan’s air defense systems. 
-
-There’s still a lot to refine🙏<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/JosephWen___/status/2133132254671208796" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/VLO225/status/2132865829293391890" target="_blank" rel="noopener">@VLO225</a>Here&#39;s China IADS visulaization very rudimentary right now and will improved througjout the week 
-
-https://vlo225.github.io/entries/2026-12-15-china-layered-air-missile-defence-3d/</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 02:23</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">報導連結：
-https://tv.cctv.com/2026/11/22/VIDE0GEa2ggaLDzAX3XN2RIh261122.shtml?spm=C52346.PiumOrlYLNUM.E0VXtwLj8YU7.63
-
-關於該旅之過往貼文：
-1.
-https://x.com/JosephWen___/status/1987857771363213602?s=20 
-2.
-https://x.com/JosephWen___/status/1695061078365847847?s=20 
-3.
-https://x.com/JosephWen___/status/1685244519179276288?s=20<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/JosephWen___/status/2132904271045960071" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-      <blockquote class="qt"><a href="https://x.com/JosephWen___/status/1685244519179276288" target="_blank" rel="noopener">@JosephWen___</a>昨日，央視《军事纪实》 節目發佈“20230728 血脉征程 第1集 跨越73年的胜利红”軍事報導。
-
-片中單位為82集團軍輕型第80合成旅（66172部隊）合成2營4連，該營駐石家莊鹿泉區翠屏大街。 
-
-車牌號：LZ32 
-榮譽稱號：常勝勁旅
-2營榮譽稱號：常模營
-該連榮譽稱號：新興里戰鬥模範連
-指導員：屈凱明 上尉
-1/3</blockquote>
-    </li>
-    
-    <li>
-      <span class="when">12-16 02:22</span>
-      <div class="ptext">11月22日，央視發布“弘扬优良传统 永葆纯洁光荣 “思想政治工作模范连”：建强战斗堡垒 锻造过硬基层”軍事報導。
-
-報導中之單位為82集團軍輕型第80合成旅（66172部隊）十連，駐於河北省石家莊市鹿泉區翠屏大街之營區。
-
-該旅：
-趙治國 上校
-5營營長：張冬旭 中校
-梁東 中校
-劉宏偉 中校<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/JosephWen___/status/2132904267057119469" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-15 23:30</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">報導連結：
-https://tv.cctv.com/2026/12/01/VIDExUJdop0U9iKaaUu0B6vT261201.shtml?spm=C52346.PiumOrlYLNUM.E0VXtwLj8YU7.11<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/JosephWen___/status/2132860911522390365" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-15 23:30</span>
-      <div class="ptext">12月1日，央視發布“武警宁夏总队同心中队：军民同心凝聚发展合力”軍事報導。
-
-報導顯示中之單位為武警寧夏總隊 同心中隊，駐於寧夏回族自治區吳忠市同心縣紅軍路。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/JosephWen___/status/2132860907466494086" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">4 more in this window not shown.</span><span class="t-zh">窗口内还有 4 条未展示。</span></div>
+  <div class="more"><span class="t-en">9 more in this window not shown.</span><span class="t-zh">窗口内还有 9 条未展示。</span><a href="x-monthly-2026-12.html#JosephWen___"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -2738,44 +1638,8 @@ Driven 里还有很多用户分享出来的看板，宏观研究、行业分析�
 即便如此，今年以来的消费趋势，和十五五目标趋势，缺口正越拉越大....</blockquote>
     </li>
     
-    <li>
-      <span class="when">12-15 15:38</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span>
-      <div class="ptext">更多官方房价数据拆解免费访问：https://ocmacro.com/dashboard/data-breakdown<a href="https://x.com/MacroMargin/status/2132742196961186047" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-15 15:38</span>
-      <div class="ptext">中国11月官方房价表现，新房二手房同比都转正了，
-不过如果边际变化（趋势动能变化），应该看环比和扩散指标：
-除了一线新房环比动能维持，其他环比都在走弱，
-涨跌分布(扩散指标)也在走弱。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2132742150916116677" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-15 13:27</span>
-      <div class="ptext">11月中国金融数据也不好，前两个月企稳的信贷脉冲，又掉头向下了，这从过去和股市的相关性来看，这不是一个好消息<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2132709142821519590" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-15 13:13</span>
-      <div class="ptext">中国11月经济数据，各指标依然很差，
-除了外贸继续一枝独秀，全家希望支撑经济外，其他指标要么趴着，要么深潜水下，
-房地产投资是最难看的，地产828新模式转型手术之后，地产投资加速失血，
-这也是为什么明年要强调 “推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场”的重要原因。
-
-统计局对于本月数据评价，是“运行总体平稳 向新向优态势明显”。
-今年下半年以来，官方对经济形势评价体系出现不小变化，强调的是“向新向优”，这是更优先目标，而不是这些传统经济指标好与坏，所以统计局对传统指标的评价还是“总统平稳”<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2132705594675224710" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
-    <li>
-      <span class="when">12-14 16:50</span>
-      <div class="ptext">消费税征收环节后移，这项工作终于提速了，
-如果从24年三中全会重新提出算，前后又搁置两年多时间了，终于在明年确认走向落地了。
-上月周报前瞻明年政策时也提到，这项工作明年有望提速落地<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2132397890496766319" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  <div class="more"><span class="t-en">11 more in this window not shown.</span><span class="t-zh">窗口内还有 11 条未展示。</span></div>
+  <div class="more"><span class="t-en">16 more in this window not shown.</span><span class="t-zh">窗口内还有 16 条未展示。</span><a href="x-monthly-2026-12.html#MacroMargin"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -2806,13 +1670,8 @@ Driven 里还有很多用户分享出来的看板，宏观研究、行业分析�
 国台办副主任吴玺也是发言人，但从来不在例行记者会发言<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Maoviews/status/2133378650238341327" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
     </li>
     
-    <li>
-      <span class="when">12-11 22:08</span>
-      <div class="ptext">彭副主席严守规矩，坐在台下。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Maoviews/status/2131390737455698291" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
-    </li>
-    
   </ul>
-  
+  <div class="more"><span class="t-en">1 more in this window not shown.</span><span class="t-zh">窗口内还有 1 条未展示。</span><a href="x-monthly-2026-12.html#MaoViews"><span class="t-en">Monthly view</span><span class="t-zh">月度全览</span> →</a></div>
   
 </section>
 
@@ -2879,6 +1738,50 @@ Driven 里还有很多用户分享出来的看板，宏观研究、行业分析�
   })();
 </script>
 </main>
+<template id="foldBtn"><button class="fold" type="button" aria-expanded="false"><span class="lc"><span class="t-en">more</span><span class="t-zh">展开</span></span><span class="lo"><span class="t-en">less</span><span class="t-zh">收起</span></span></button></template>
+<script>
+  /* post folding (styles in _x_fold.css.j2): clamp, then give the ▸ control
+     only to the posts the clamp actually cut or that hold more of a thread.
+     Measured on load and again on resize; hidden posts keep their state. */
+  (function () {
+    var lists = document.querySelectorAll("ul.posts");
+    var tpl = document.getElementById("foldBtn");
+    lists.forEach(function (ul) { ul.classList.add("foldable"); });
+    function cut(el) { return el.scrollHeight > el.clientHeight + 1; }
+    function measure() {
+      lists.forEach(function (ul) {
+        Array.prototype.forEach.call(ul.children, function (li) {
+          if (li.classList.contains("open") || !li.offsetParent) return;
+          var more = li.querySelectorAll(".seg").length > 1;
+          li.querySelectorAll(".ptext, blockquote.qt").forEach(function (el) {
+            if (el.offsetParent && cut(el)) more = true;
+          });
+          var btn = li.querySelector(".fold");
+          li.classList.toggle("folded", more);
+          if (more && !btn) li.appendChild(tpl.content.cloneNode(true));
+          if (!more && btn) btn.remove();
+        });
+      });
+    }
+    measure();
+    window.addEventListener("load", measure);
+    var timer;
+    window.addEventListener("resize", function () {
+      clearTimeout(timer); timer = setTimeout(measure, 200);
+    });
+    // Links keep navigating and selecting text doesn't toggle; closing a
+    // long post brings its start back into view.
+    document.addEventListener("click", function (e) {
+      var li = e.target.closest("ul.posts li.folded");
+      if (!li) return;
+      var onBtn = !!e.target.closest(".fold");
+      if (!onBtn && (e.target.closest("a") || String(getSelection()))) return;
+      var open = li.classList.toggle("open");
+      li.querySelector(".fold").setAttribute("aria-expanded", String(open));
+      if (!open && li.getBoundingClientRect().top < 0) li.scrollIntoView();
+    });
+  })();
+</script>
 <script>
   (function () {
     var topic = "", handle = "";
