@@ -4,57 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChinaX · 2026-09 (experimental)</title>
+<meta name="description" content="First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.">
+<link rel="canonical" href="https://thinktanktracker.github.io/x-monthly-2026-09.html">
+<meta property="og:url" content="https://thinktanktracker.github.io/x-monthly-2026-09.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Think Tank Tracker">
+<meta property="og:title" content="ChinaX · 2026-09">
+<meta property="og:description" content="First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.">
+<meta property="og:image" content="https://thinktanktracker.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Think Tank Tracker">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Think Tank Tracker" href="feed.xml">
 <style>
-  /* Informal identity, distinct from the digest's navy: this page is
-     individual chatter, not institutional research.
-     Theme and language share the MAIN SITE's contract and storage keys
-     (ttt-theme / ttt-lang) — see x_pulse.html.j2 for the full note.
-     --accent2 marks the topic_break world (键政圈): teal/orange is a
-     colorblind-safe pair, so color alone can carry the split. */
+  /* ChinaX sits inside the site's chrome (title, nav, footer, background
+     and ink — see _x_chrome.css.j2) but keeps its own content accent: teal,
+     with orange for the topic_break world (键政圈), a colorblind-safe pair,
+     so color alone can carry the split. That and the amber EXPERIMENTAL tag
+     mark it as the site's experiment: individual chatter, not institutional
+     research. Theme and language share the main site's contract and storage
+     keys (ttt-theme / ttt-lang). */
   :root { color-scheme: dark;
-          --accent: #2dd4bf; --muted: #94a3b8; --rule: #334155;
-          --bg: #0f172a; --fg: #e2e8f0; --chip-bg: #1e293b;
+          --bg: #0d1117; --panel: #161b22; --line: #21262d; --line-2: #30363d;
+          --ink: #e6edf3; --soft: #b7bfc7; --muted: #9198a1;
+          --site: #4cc9f0; --star: #f0b72f;
+          --accent: #2dd4bf; --accent2: #fb923c; --accent2-soft: #7c2d12;
           --seg-rule: #134e4a;
-          --accent2: #fb923c; --accent2-soft: #7c2d12; }
+          --fg: var(--ink); --rule: var(--line-2); --chip-bg: var(--panel);
+          --cjk: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei",
+                 "Noto Sans CJK SC", "Noto Sans SC";
+          --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New",
+                  var(--cjk), monospace;
+          --sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+                  var(--cjk), sans-serif; }
   :root[data-theme="light"] {
     color-scheme: light;
-    --accent: #0f766e; --muted: #6b7280; --rule: #e5e7eb;
-    --bg: #ffffff; --fg: #111827; --chip-bg: #ffffff;
-    --seg-rule: #99f6e4;
-    --accent2: #c2410c; --accent2-soft: #fed7aa; }
+    --bg: #f6f8fa; --panel: #ffffff; --line: #d8dee4; --line-2: #afb8c1;
+    --ink: #1f2328; --soft: #424a53; --muted: #656d76;
+    --site: #077799; --star: #9a6700;
+    --accent: #0f766e; --accent2: #c2410c; --accent2-soft: #fed7aa;
+    --seg-rule: #99f6e4; --rule: var(--line); }
   :root:not([data-lang="zh"]) .t-zh { display: none; }
   :root[data-lang="zh"] .t-en { display: none; }
+  /* --- site chrome, shared by the ChinaX pages --------------------------
+     The title, nav, footer and back-to-top are the main site's, copied from
+     archive.html.j2 (every page carries its own copy of the nav, so a nav
+     change touches each template). The chrome links wear the site's blue
+     (--site); the ChinaX content below keeps its own teal (--accent). */
   * { box-sizing: border-box; }
-  body { margin: 0 auto; max-width: 760px; padding: 2rem 1.25rem 4rem;
-         font-family: -apple-system, "Segoe UI", "PingFang SC",
-         "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-         background: var(--bg); color: var(--fg); line-height: 1.6; }
-  header { border-bottom: 2px solid var(--accent); padding-bottom: .75rem;
-           margin-bottom: 1rem; }
-  h1 { font-size: 1.4rem; margin: 0 0 .25rem; color: var(--accent); }
-  .exp { display: inline-block; vertical-align: middle; margin-left: .5rem;
-         font-size: .68rem; font-weight: 600; letter-spacing: .05em;
-         color: #92400e; background: #fef3c7; border: 1px solid #fcd34d;
-         border-radius: 3px; padding: .05rem .4rem; text-transform: uppercase; }
-  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
-  .crumbs { display: flex; justify-content: space-between; align-items: baseline;
-            gap: 1rem; font-size: .9rem; margin: 0 0 .7rem; }
-  .crumbs a { color: var(--muted); text-decoration: none; }
-  .crumbs a:hover { color: var(--accent); }
-  .langtoggle, .themetoggle { font: inherit; color: var(--muted);
-                 background: none; border: 0; cursor: pointer; padding: 0; }
-  .themetoggle { margin-left: .9rem; }
-  .langtoggle .lt-sep { color: var(--rule); margin: 0 4px; }
+  html { scrollbar-gutter: stable; }
+  body { margin: 0; font-family: var(--sans); font-size: 15px; line-height: 1.6;
+         color: var(--ink); background: var(--bg); overflow-x: clip; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 24px 80px; }
+  /* the posts read best in a narrower column than the site's lists */
+  .xbody { max-width: 760px; }
+  /* the title must sit exactly where it does on the other pages: their
+     body line-height (1.55) and the shared view-transition name, so the
+     title and nav hold still when the reader switches pages */
+  .wrap > h1 { font-size: 27px; font-weight: 650; line-height: 1.55; margin: 0 0 2px;
+               view-transition-name: ttt-title; }
+  .wrap > h1 a { color: inherit; text-decoration: none; }
+  .wrap > h1 a:hover { color: var(--site); }
+  .issue { font: 500 15px var(--mono); color: var(--soft); }
+  /* the one loud mark: this section is an experiment */
+  .exp { font: 600 10px var(--mono); letter-spacing: .12em; text-transform: uppercase;
+         color: var(--star); border: 1px solid color-mix(in srgb, var(--star) 50%, transparent);
+         border-radius: 3px; padding: 1px 6px; margin-left: 10px; vertical-align: 2px; }
+  .topnav { position: sticky; top: 0; z-index: 30; display: flex;
+            align-items: center; gap: 22px; margin: 10px 0 8px;
+            height: 44px; font: 13.5px var(--mono); letter-spacing: .05em;
+            background: var(--bg);
+            view-transition-name: ttt-nav;
+            transition: background-color .25s ease, border-color .25s ease,
+                        font-size .2s ease; }
+  .topnav a { color: var(--site); text-decoration: none; padding-bottom: 2px;
+              border-bottom: 1px solid transparent; }
+  .topnav a:hover { border-bottom-color: var(--site); }
+  .topnav .here { color: var(--ink); border-bottom: 1px solid var(--line-2);
+                  padding-bottom: 2px; }
+  .topnav .brand { display: none; font: 700 11.5px var(--mono);
+                   letter-spacing: .22em; color: var(--site);
+                   text-transform: uppercase; margin-right: auto;
+                   white-space: nowrap; padding-bottom: 0; border-bottom: none; }
+  .topnav.stuck { font-size: 14px;
+                  background: color-mix(in srgb, var(--bg) 90%, transparent);
+                  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+                  border-bottom: 1px solid var(--line);
+                  margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+                  padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+  .topnav.stuck .brand { display: inline; animation: brandin .28s ease; }
+  @media (max-width: 560px) { .topnav.stuck .brand { display: none; } }
+  @keyframes brandin { from { opacity: 0; transform: translateY(5px); } }
+  .langtoggle, .themetoggle { font: inherit; letter-spacing: inherit;
+                 color: var(--muted); background: none; border: 0;
+                 cursor: pointer; padding: 2px 0; }
+  .langtoggle { margin-left: auto; }
+  .langtoggle .lt-sep { color: var(--line-2); margin: 0 4px; }
   :root:not([data-lang="zh"]) .langtoggle .lt-en,
-  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--fg); }
+  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--ink); }
   :root:not([data-lang="zh"]) .langtoggle:hover .lt-zh,
-  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--accent); }
-  .themetoggle:hover { color: var(--accent); }
+  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--site); }
+  .themetoggle:hover { color: var(--site); }
   .themetoggle::before { content: "◐ "; }
   .themetoggle::after { content: "light"; }
   :root[data-theme="light"] .themetoggle::after { content: "dark"; }
   :root[data-lang="zh"] .themetoggle::after { content: "浅色"; }
   :root[data-lang="zh"][data-theme="light"] .themetoggle::after { content: "深色"; }
+  @media (max-width: 700px) { .themetoggle::after { display: none; } }
+  .navlinks { display: contents; }
+  @media (max-width: 960px) {
+    .topnav { white-space: nowrap; }
+    .navlinks { display: flex; align-items: center; gap: inherit; min-width: 0;
+                padding: 4px 16px 4px 0; overflow-x: auto;
+                overscroll-behavior-x: contain; scrollbar-width: none;
+                -webkit-mask-image: linear-gradient(to left, transparent, #000 16px);
+                mask-image: linear-gradient(to left, transparent, #000 16px); }
+    .navlinks::-webkit-scrollbar { display: none; }
+  }
+  @media (max-width: 560px) { .topnav { gap: 16px; } }
+  .xnote { color: var(--muted); font-size: 12.5px; margin: 3rem 0 0; }
+  footer.site { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 14px;
+                font: 11px var(--mono); color: var(--muted); display: flex; gap: 16px;
+                flex-wrap: wrap; }
+  footer.site a { color: var(--site); text-decoration: none; }
+  footer.site a:hover { text-decoration: underline; }
+  .totop { position: fixed; right: 18px; bottom: 18px; z-index: 25;
+           width: 36px; height: 36px; font: 15px var(--mono);
+           color: var(--muted); background: var(--panel);
+           border: 1px solid var(--line-2); border-radius: 6px; cursor: pointer;
+           opacity: 0; visibility: hidden; transform: translateY(6px);
+           transition: opacity .18s ease, transform .18s ease, visibility .18s,
+                       color .15s ease, border-color .15s ease; }
+  .totop.show { opacity: 1; visibility: visible; transform: none; }
+  .totop:hover { color: var(--site); border-color: var(--site); }
+  @view-transition { navigation: auto; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  .xhead { border-bottom: 2px solid var(--accent); padding: 14px 0 .75rem;
+           margin-bottom: 1.5rem; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .sub a { color: var(--accent); text-decoration: none; }
+  .sub a:hover { text-decoration: underline; }
   .chips { margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; }
   .chip { font-size: .78rem; border: 1px solid var(--rule); border-radius: 999px;
           padding: .1rem .6rem; cursor: pointer; background: var(--chip-bg);
@@ -71,7 +166,7 @@
   h2 { font-size: .95rem; margin: 1.8rem 0 .2rem; color: var(--accent);
        border-bottom: 1px solid var(--rule); padding-bottom: .2rem; }
   ul.posts { list-style: none; margin: 0; padding: 0; }
-  ul.posts li { border-top: 1px solid #f3f4f6; padding: .5rem 0; }
+  ul.posts li { border-top: 1px solid var(--line); padding: .5rem 0; }
   ul.posts li:first-child { border-top: 0; }
   .meta { font-size: .78rem; color: var(--muted); }
   .who { color: var(--accent); font-weight: 600; text-decoration: none; }
@@ -80,6 +175,7 @@
   .reply, .mbadge { font-size: .72rem; border: 1px solid var(--rule); border-radius: 3px;
            padding: 0 .25rem; margin-left: .3rem; }
   .ptext { margin: .1rem 0 0; white-space: pre-wrap; word-break: break-word; }
+  .atitle { font-weight: 600; }
   .ptext a { color: var(--accent); font-size: .8rem; text-decoration: none;
              margin-left: .4rem; white-space: nowrap; }
   blockquote.qt { border-left: 2px solid var(--rule); margin: .3rem 0 .1rem;
@@ -91,8 +187,6 @@
          border-radius: 3px; padding: 0 .3rem; margin-left: .3rem; }
   .seg + .seg { border-left: 2px solid var(--seg-rule); margin-top: .35rem;
                 padding-left: .6rem; }
-  footer { margin-top: 3rem; border-top: 1px solid var(--rule);
-           padding-top: .75rem; color: var(--muted); font-size: .78rem; }
 </style>
 <script>
   /* pre-paint theme + language: verbatim from the digest template — same
@@ -139,22 +233,35 @@
 <body>
 
 
-<header>
-  <nav class="crumbs">
-    <span><a href="index.html">← Think Tank Tracker</a> ·
-      <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></span>
-    <span><button type="button" class="langtoggle" id="langToggle"
-      aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button><button
-      type="button" class="themetoggle" id="themeToggle" aria-label="switch color theme"></button></span>
-  </nav>
-  <h1><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2026-09<span class="exp">experimental</span></h1>
+<main class="wrap">
+
+<h1><a href="index.html">Think Tank Tracker</a></h1>
+<div class="issue"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2026-09<span class="exp">experimental</span></div>
+<div id="navSentinel"></div>
+<nav class="topnav" id="topnav">
+  <a class="brand" href="index.html">Think Tank Tracker</a>
+  <div class="navlinks">
+    <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+    <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+    <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+    <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+    <a class="here" href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
+    <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  </div>
+  <button type="button" class="langtoggle" id="langToggle"
+          aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button>
+  <button type="button" class="themetoggle" id="themeToggle"
+          aria-label="switch color theme"></button>
+</nav>
+<div class="xbody">
+<header class="xhead">
   <p class="sub"><span class="t-en">First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.</span><span class="t-zh">X 上 China watcher 们的第一手发言——英文圈的经济、产业与政治,加上中文键政圈;即时、未经编辑。</span></p>
-  <p class="sub"><span class="t-en">2306 posts · 286 threads</span><span class="t-zh">2306 条帖子 · 286 组推文串</span> ·
-    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2026-10-01 (Beijing time)</span><span class="t-zh">更新于 2026-10-01(北京时间)</span></p>
+  <p class="sub"><span class="t-en">2318 posts · 286 threads</span><span class="t-zh">2318 条帖子 · 286 组推文串</span> ·
+    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2026-12-22 (Beijing time)</span><span class="t-zh">更新于 2026-12-22(北京时间)</span> · <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></p>
   <div class="chips" id="chips">
-    <span class="chip on" data-handle=""><span class="t-en">All</span><span class="t-zh">全部</span><span class="n">2306</span></span>
+    <span class="chip on" data-handle=""><span class="t-en">All</span><span class="t-zh">全部</span><span class="n">2318</span></span>
     
-    <span class="chip" data-handle="michaelxpettis">Michael Pettis<span class="n">122</span></span>
+    <span class="chip" data-handle="michaelxpettis">Michael Pettis<span class="n">123</span></span>
     
     <span class="chip" data-handle="Brad_Setser">Brad Setser<span class="n">189</span></span>
     
@@ -164,11 +271,11 @@
     
     <span class="chip" data-handle="Aligarciaherrer">Alicia García-Herrero<span class="n">39</span></span>
     
-    <span class="chip" data-handle="GlennLuk">Glenn Luk<span class="n">172</span></span>
+    <span class="chip" data-handle="GlennLuk">Glenn Luk<span class="n">173</span></span>
     
     <span class="chip" data-handle="kyleichan">Kyle Chan<span class="n">190</span></span>
     
-    <span class="chip" data-handle="jordanschneider">Jordan Schneider<span class="n">30</span></span>
+    <span class="chip" data-handle="jordanschneider">Jordan Schneider<span class="n">38</span></span>
     
     <span class="chip" data-handle="pstAsiatech">Paul Triolo<span class="n">484</span></span>
     
@@ -206,9 +313,9 @@
     
     <span class="chip alt" data-handle="CinnabarOcean">云青天<span class="n">2</span></span>
     
-    <span class="chip alt" data-handle="CNPoliWatch">中国人事观察<span class="n">59</span></span>
+    <span class="chip alt" data-handle="CNPoliWatch">中国人事观察<span class="n">60</span></span>
     
-    <span class="chip alt" data-handle="FollowCnRules">中规中矩<span class="n">28</span></span>
+    <span class="chip alt" data-handle="FollowCnRules">中规中矩<span class="n">29</span></span>
     
     <span class="chip alt" data-handle="Guoguang_Wu">吴国光<span class="n">1</span></span>
     
@@ -229,6 +336,20 @@
 <section class="day">
   <h2><span class="t-en">Thursday, October 1</span><span class="t-zh">10月1日 星期四</span></h2>
   <ul class="posts">
+    
+    <li data-handle="CNPoliWatch">
+      <div class="meta"><span>07:40</span> ·
+        <a class="who alt" href="https://x.com/CNPoliWatch" target="_blank"
+           rel="noopener">@CNPoliWatch</a> <span class="cn">中国人事观察</span></div>
+      
+      <div class="ptext seg">未来有一天，陈吉宁和朱忠明会成为中央政治局常委会里面的同事吗？<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2105442568557195745" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/cnpoliwatch/status/2105297850594988419" target="_blank" rel="noopener">@cnpoliwatch</a>9月30日，上海市十六届人大五次会议召开，朱忠明当选上海市市长。
+
+朱忠明与上海市委书记陈吉宁、原市长龚正握手，进行宪法宣誓。
+
+朱忠明（1972.04）是首位“70后”直辖市市长。</blockquote></div>
+      
+    </li>
     
     <li data-handle="kyleichan">
       <div class="meta"><span>06:59</span> ·
@@ -274,6 +395,53 @@ How I see it: the software gap is closing in public. The supply gap is not. The 
       
     </li>
     
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>05:47</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">GEO FUCKING THERMAL<a href="https://x.com/jordanschneider/status/2105414201154183414" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/AidanRMackenzie/status/2105344770335703483" target="_blank" rel="noopener">@AidanRMackenzie</a>🚨 WE HAVE A PERMITTING DEAL🚨  
+
+And it is easily the best permitting bill we&#39;ve ever gotten! 
+
+- The Bipartisan American Affordability and Jobs Act is HUGE (400+ pages) and both sides got a LOT. 
+
+- The bill is much bigger and better than either Manchin post-IRA in 2022 or Manchin-Barrasso in 2024. 
+
+Once I finish reading the text I&#39;ll publish an explainer. For now, here are a few high level takeaways. 
+
+1. Transmission: The bill is absolutely HUGE for transmission, going further than Manchin-Barrasso. Includes: interregional transmission, limited federal backstop authority, interconnection queue reforms, directives for advanced grid-enhancing tech, and oversight of utilities. It&#39;s absolutely AMAZING all of this got in. 
+
+2. NEPA: The bill has BIG changes to NEPA, including fixes for judicial review that underpins the law&#39;s costs. Still reading but this is even better than I expected! 
+
+3. Certainty: The bill includes strong provisions to push back on misuse of permitting, like we&#39;re seeing with the admin&#39;s abuses against offshore wind. 
+
+4. Historic Preservation: The bill includes changes to the NHPA 106 process, including changes to judicial review that will help right-size the process. 
+
+5. Clean Water: The bill fixes problems with section 401 by adding new requirements for states and makes section 404 nationwide permits easier to comply with. 
+
+6. Geothermal: The bill includes big wins for geothermal, including parity with oil and gas catexs. 
+
+7. Mining: The bill fixes the &#34;Rosemont decision&#34; 
+
+8. Endangered Species: The bill creates a new path for states to take on endangered species consultation. 
+
+9. Hydro: Fixes for certain hydroelectric projects
+
+10. Ratepayer protection: The bill adds protections for ratepayers from added data centers. Looks to be stronger than the House passed bill by quite a bit.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>05:45</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">Can someone tell @BrianCDeese  he should come on ChinaTalk?<a href="https://x.com/jordanschneider/status/2105413746814296519" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
     <li data-handle="kevinsxu">
       <div class="meta"><span>04:10</span> ·
         <a class="who" href="https://x.com/kevinsxu" target="_blank"
@@ -286,7 +454,9 @@ In particular, Xi gave Trump a rare tour of the mysterious Zhongnanhai, where Ch
 So when Xi landed at Andrews Air Force base last week, I wondered if these two old men would be doing more old men stuff.
 
 They did not disappoint! Here is my write-up all of the stuff they did together<a href="https://x.com/kevinsxu/status/2105389801348169991" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2105025445330616723" target="_blank" rel="noopener">@kevinsxu</a>https://x.com/i/article/2105021418702348290</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2105025445330616723" target="_blank" rel="noopener">@kevinsxu</a><span class="atitle">From Trees to Granite: the US-China Relations Super Bowl At Halftime</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+For a more video-rich version of the post, please read the Substack edition. (X publishing craps out after uploading more than two videos...)
+In May, when Trump visited Xi in Beijing, I compared it…</blockquote></div>
       
     </li>
     
@@ -301,6 +471,22 @@ They did not disappoint! Here is my write-up all of the stuff they did together<
 Calcalist, Israel’s leading financial newspaper, reports that Nebius is exploring the acquisition of an Israeli company in a deal valued at $100M-$150M.
 
 No other details were disclosed.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>03:56</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">Nuke the strait Newt!!!!!<a href="https://x.com/jordanschneider/status/2105386358709604754" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/FoxNews/status/2105382951173423361" target="_blank" rel="noopener">@FoxNews</a>BREAKING: Secretary Pete Hegseth announces that Elon Musk will co-lead a new War Department effort studying the future of warfare during his State of the Force address.
+
+Hegseth unveils Project Meridian, naming Musk, Palmer Luckey and Newt Gingrich to co-lead the effort under the department&#39;s Chief Technology Officer Emil Michael.
+
+&#34;An effort led by America&#39;s best minds to study the future of warfare.&#34;
+
+Follow the latest developments on this story with the Fox News app: https://foxnews.onelink.me/xLDS/z2jymmyl</blockquote></div>
       
     </li>
     
@@ -345,6 +531,25 @@ It is sad to sever a relationship with someone who has been a trusted advisor - 
 Competition is good. I respect and in many cases admire our competitors. San Francisco is a beautiful, singular place where the bold and ambitious go to defy the norms and precedents of the past. But certain principles that must remain. Violating ethics to seek advantage turns what should be positive-sum into zero-sum.
 
 We all love technology. And we all love to compete. But we must hold ourselves to a higher standard. The future of software engineering comes with abundance that will impact every person on Earth. Building that future comes with immense responsibility. We must build and compete with integrity.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>03:53</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">is this legal?<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/jordanschneider/status/2105385604712370551" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>03:45</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">is sacks the soviet spy?<a href="https://x.com/jordanschneider/status/2105383490883874868" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/DavidSacks/status/2105312446949085627" target="_blank" rel="noopener">@DavidSacks</a>The Bretton Woods of Super Intelligence</blockquote></div>
       
     </li>
     
@@ -465,6 +670,41 @@ The day this was announced was the day that Hassan Nasrallah was killed and ther
       
     </li>
     
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>22:37</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">appreciate the write-up!!<a href="https://x.com/jordanschneider/status/2105306028225298676" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/wildebees/status/2105302426769129600" target="_blank" rel="noopener">@wildebees</a>Logan Wright (Rhodium Group) on ChinaTalk — discussing Broken China — is the most narrative-altering conversation I&#39;ve heard on China in years. The growth story is over. Not slowing. Over.
+
+https://podcasts.apple.com/gb/podcast/chinatalk/id1289062927?i=1000792072918
+
+Rhodium projected 1–2.5% growth for 2026. China is now tracking below that, probably negative in Q2 and Q3. This is down from 7–10%. COVID is no longer the explanation.
+
+The root cause is the credit boom that followed the 2008 financial crisis — the largest single-country credit expansion in at least a century. Bank assets grew by a third of global GDP in eight years. Credit flowed into shadow banks, property, and local government infrastructure. Property was the trigger, not the cause. Construction is down roughly 80%, sales roughly 60%, and nothing has replaced what was once 20–25% of GDP. Credit growth ran at 18% a year in 2007–16, then 9%, and sits at around 5% now. Consumer lending is shrinking.
+
+Wright&#39;s answer to the always impressive @Brad_Setser
+ question — why no crash? Leaders chose slow decay over crisis, because in China &#34;the path to crisis is reform.&#34; 
+
+The Japan parallel holds, with one difference. China&#39;s binding constraint is fiscal, not monetary (interest rates). The government deficit already sits at roughly 9.5% of GDP. Pushing it higher adds little without fixing the system underneath.
+
+They make @michaelxpettis point: Weak domestic demand and the export surplus are one problem, not two. Industries that fed the housing boom now sell abroad at cut prices. The result is persistent deflation and a weaker real exchange rate. Calling it K-shaped misses the structural link.
+
+@jordanschneider, playing Xi: power means making everything the world needs and owning the key technologies, even if Chinese consumers pay for this. Wright answers: if most demand is abroad, China can only grow by taking others&#39; export share, &#34;fighting over a shrinking pie.&#34;
+
+The new strategic industries — EVs, AI, robotics — get enormous coverage but add up to roughly 6.3% of GDP and need capital, not workers. Youth unemployment passed 20% before Beijing stopped publishing the figures in 2023. Beijing appears to treat this as a cyclical problem. It isn&#39;t.
+
+AI won&#39;t close the gap even if its claimed Chinese leadership may think so. China&#39;s frontier AI models earn roughly $11bn combined. Its big tech spends roughly $135bn on AI infrastructure this year and roughly $160bn next — 15–20% of US spending — and that spending relies on high share prices. China is short of both chips and capital.
+
+Setser&#39;s pushback is the important counterweight: exports still grow at roughly 10% a year, twice world trade growth, and supply-chain control creates genuine leverage. Wright concedes this is the real threat — not China becoming number one, but locking in dependence. That distinction matters for how Europe should think about exposure.
+
+The conclusion Wright lands on: there is no longer a systemic economic rivalry. China will not outgrow the West. What remains are military and industrial threats — and leverage the West holds but isn&#39;t using. China needs Western markets more each year. That asymmetry is a policy tool, and it works better used collectively.
+
+One footnote worth flagging separately. Wright cites Kevin Rudd&#39;s claim that Beijing sees AI as the state&#39;s &#34;visible hand&#34;, able to outperform markets. I looked up Rudd&#39;s Chinese sources. None of them say that — all preserve a role for markets. Motivated reasoning, or something else? I&#39;ll post a fuller analysis of Rudd&#39;s framing later.</blockquote></div>
+      
+    </li>
+    
     <li data-handle="niubi">
       <div class="meta"><span>22:18</span> ·
         <a class="who" href="https://x.com/niubi" target="_blank"
@@ -481,6 +721,15 @@ The day this was announced was the day that Hassan Nasrallah was killed and ther
            rel="noopener">@niubi</a> <span class="cn">Bill Bishop 利明璋</span></div>
       
       <div class="ptext seg">Exclusive: Former PLA Officers Eavesdrop on South Korean, U.S. Military Bases https://www.chosun.com/english/national-en/2026/09/29/TWI7IQUWZ5CJZAKTQWWJIR2ACI/?utm_source=twitter&amp;utm_medium=share&amp;utm_campaign=news<a href="https://x.com/niubi/status/2105299406199177246" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>22:09</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">THIS<a href="https://x.com/jordanschneider/status/2105299029777359244" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -816,6 +1065,18 @@ https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html?smid=tw-sh
       
     </li>
     
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>18:55</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="ptext seg">Official  reserves no longer track “reserve-like” activity.<a href="https://x.com/michaelxpettis/status/2105250269017542865" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/Brad_Setser/status/2105025010817483036" target="_blank" rel="noopener">@Brad_Setser</a>Want to understand the impact of Chinese capital flows on the global economy? Don&#39;t start with China&#39;s formal reserves, which haven&#39;t changed in 10 years. Look at the over $3.5 trillion in cumulative outflows via the banks (the banks are the main buyers of foreign bonds)
+
+1/</blockquote></div>
+      
+    </li>
+    
     <li data-handle="GlennLuk">
       <div class="meta"><span>18:35</span> ·
         <a class="who" href="https://x.com/GlennLuk" target="_blank"
@@ -875,6 +1136,17 @@ https://www.cnbc.com/2026/09/29/ford-ceo-jim-farley-china-automakers.html<a href
       <div class="ptext seg">Gucci has begun selling new luxury sneaker models labelled &#34;Made in China&#34;, a ​break with its Italian manufacturing tradition that some industry watchers say could undermine the brand&#39;s high-end image as it races to win ‌back middle-class shoppers.
 
 https://www.reuters.com/business/retail-consumer/guccis-new-made-china-sneaker-models-break-with-italian-tradition-2026-09-24/<a href="https://x.com/fbermingham/status/2105237744410591732" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="FollowCnRules">
+      <div class="meta"><span>17:57</span> ·
+        <a class="who alt" href="https://x.com/FollowCnRules" target="_blank"
+           rel="noopener">@FollowCnRules</a> <span class="cn">中规中矩</span></div>
+      
+      <div class="ptext seg">国防大学纪检政法学院成立。院部设在西安。
+这是解放军历史上规格最高的纪检学府，
+可看做是军队纪委空前膨胀扩权的一个缩影。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/FollowCnRules/status/2105235681681567886" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -967,6 +1239,15 @@ https://www.pekingnology.com/p/zhu-tian-chinas-employment-problem<a href="https:
       
       <div class="ptext seg">这张图表能很好解释为什么只贴息，而不是贴房价，本质是想用最少的钱撬动最大的杠杆，鼓励加杠杆，阻断今年以来居民真正去杠杆的进程<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2105103270671008069" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
         <blockquote class="qt"><a href="https://x.com/liam196812/status/2105101509847400470" target="_blank" rel="noopener">@liam196812</a>@MacroMargin 为什么不直接补房价呢？为什么一定要贷款呢？这那是补贴是下套！</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>08:49</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">dario concerned re trump touch....<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/jordanschneider/status/2105097576387162483" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -1233,7 +1514,9 @@ Risks from increasingly powerful and autonomous AI systems are not just a U.S. p
 How are things going?
 
 Here&#39;s my unfiltered halftime &#34;analysis&#34; of the biggest game of our lifetime<a href="https://x.com/kevinsxu/status/2105025881890525229" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2105025445330616723" target="_blank" rel="noopener">@kevinsxu</a>https://x.com/i/article/2105021418702348290</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2105025445330616723" target="_blank" rel="noopener">@kevinsxu</a><span class="atitle">From Trees to Granite: the US-China Relations Super Bowl At Halftime</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+For a more video-rich version of the post, please read the Substack edition. (X publishing craps out after uploading more than two videos...)
+In May, when Trump visited Xi in Beijing, I compared it…</blockquote></div>
       
     </li>
     
@@ -1242,7 +1525,9 @@ Here&#39;s my unfiltered halftime &#34;analysis&#34; of the biggest game of our 
         <a class="who" href="https://x.com/kevinsxu" target="_blank"
            rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
       
-      <div class="ptext seg">https://x.com/i/article/2105021418702348290<a href="https://x.com/kevinsxu/status/2105025445330616723" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      <div class="ptext seg"><span class="atitle">From Trees to Granite: the US-China Relations Super Bowl At Halftime</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+For a more video-rich version of the post, please read the Substack edition. (X publishing craps out after uploading more than two videos...)
+In May, when Trump visited Xi in Beijing, I compared it…<a href="https://x.com/kevinsxu/status/2105025445330616723" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -1386,7 +1671,7 @@ https://truthsocial.com/@realDonaldTrump/117355137125519227<a href="https://x.co
     <li data-handle="GlennLuk">
       <div class="meta"><span>00:29</span> ·
         <a class="who" href="https://x.com/GlennLuk" target="_blank"
-           rel="noopener">@GlennLuk</a> <span class="cn">Glenn Luk</span><span class="thr"><span class="t-en">thread · 4 posts</span><span class="t-zh">推文串 · 4 条</span></span></div>
+           rel="noopener">@GlennLuk</a> <span class="cn">Glenn Luk</span><span class="thr"><span class="t-en">thread · 5 posts</span><span class="t-zh">推文串 · 5 条</span></span></div>
       
       <div class="ptext seg">Random Monday: 
 
@@ -1406,6 +1691,12 @@ https://x.com/GlennLuk/status/1646208564078297225<a href="https://x.com/GlennLuk
         <blockquote class="qt"><a href="https://x.com/GlennLuk/status/1646208564078297225" target="_blank" rel="noopener">@GlennLuk</a>.@liyuan6 in her recent NYT article focuses on Shangqiu 商丘 as part of a broader theme of over-investment &#34;splurge&#34; in HSR, among others.
 
 Shangqiu was connected to the HSR network as part of the expansion from &#34;4x4&#34; to &#34;8x8&#34;</blockquote></div>
+      
+      <div class="ptext seg">The ~318 km Harbin-Yichun line will now hold the distinction of being China&#39;s northernmost line, extending the network northeast from Harbin to within 150 km of the Russian border.
+
+This line mainly focuses on enabling tourism and winter sports. It cuts travel time from ~7 hours to &lt;2 hours, enabling day trips to Yichun to visit its forests in the summer or winter skiing.
+
+Initially operating at 19 train pairs, equivalent to ~20-25k passengers per day. This is a relatively low-volume line, and forecasts ~5-8 million passenger-trips per year (with seasonal spikes).<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/GlennLuk/status/2104978520732488036" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
       <div class="ptext seg">Connecting Ankang to Xi&#39;an may not have made sense 15 yrs ago w/ avg. per capita incomes at only $2-3k.
 
@@ -1752,7 +2043,9 @@ Import dependence for precision functional components exceeds 80%. Domestic line
 财政部出台房贷贴息政策，对首套刚需房贷，贴息1个百分点。
 
 对此，此前都完美预判。但这篇文章浏览量确不高...<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2104883668410106339" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2104575020630716480" target="_blank" rel="noopener">@MacroMargin</a>https://x.com/i/article/2104573695759093760</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2104575020630716480" target="_blank" rel="noopener">@MacroMargin</a><span class="atitle">国常会：即将出台哪些“增量政策”？</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+财政、货币、房地产的增量政策。
+今天召开了国常会，提出“推出一批务实管用的增量政策”。…</blockquote></div>
       
     </li>
     
@@ -2388,7 +2681,9 @@ https://www.ft.com/content/8ac777fc-882e-4781-826b-272d72d468a0 via @ft<a href="
            rel="noopener">@MacroMargin</a> <span class="cn">宏观边际</span></div>
       
       <div class="ptext seg">对国常会部署的“增量政策”的分析<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2104575375779197171" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2104575020630716480" target="_blank" rel="noopener">@MacroMargin</a>https://x.com/i/article/2104573695759093760</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2104575020630716480" target="_blank" rel="noopener">@MacroMargin</a><span class="atitle">国常会：即将出台哪些“增量政策”？</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+财政、货币、房地产的增量政策。
+今天召开了国常会，提出“推出一批务实管用的增量政策”。…</blockquote></div>
       
     </li>
     
@@ -2397,7 +2692,9 @@ https://www.ft.com/content/8ac777fc-882e-4781-826b-272d72d468a0 via @ft<a href="
         <a class="who alt" href="https://x.com/MacroMargin" target="_blank"
            rel="noopener">@MacroMargin</a> <span class="cn">宏观边际</span></div>
       
-      <div class="ptext seg">https://x.com/i/article/2104573695759093760<a href="https://x.com/MacroMargin/status/2104575020630716480" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      <div class="ptext seg"><span class="atitle">国常会：即将出台哪些“增量政策”？</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+财政、货币、房地产的增量政策。
+今天召开了国常会，提出“推出一批务实管用的增量政策”。…<a href="https://x.com/MacroMargin/status/2104575020630716480" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -4726,7 +5023,8 @@ Over the years, this study has been highly influential, even if you haven&#39;t 
 If you are curious about all the new big takeaways (China now produces almost 60% of the world&#39;s AI talent 😱 but the US attracts them more after they graduate 🦅), and my interpretation of them, please read on! 
 
 There is also a shoehorned Tolkien reference in the end, if that&#39;s your thing. We have too many dark Tolkien rebranding in tech, it&#39;s time for a wholesome one.<a href="https://x.com/kevinsxu/status/2103554679036604751" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2103127442512662626" target="_blank" rel="noopener">@kevinsxu</a>https://x.com/i/article/2103126112448524289</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2103127442512662626" target="_blank" rel="noopener">@kevinsxu</a><span class="atitle">There and Back Again: Tracking Global AI Talent Flow</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+Arguably the most often-uttered piece of factoid about the global AI landscape is that China produces 50% of the world’s AI talent. It is a number that Jensen Huang of NVIDIA is fond of repeating in…</blockquote></div>
       
     </li>
     
@@ -6373,7 +6671,9 @@ That is a problem.</blockquote></div>
            rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
       
       <div class="ptext seg">👇👇👇<a href="https://x.com/pstAsiatech/status/2103230403083477403" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/ClementDelangue/status/2103144463279276146" target="_blank" rel="noopener">@ClementDelangue</a>https://x.com/i/article/2103142246950305793</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/ClementDelangue/status/2103144463279276146" target="_blank" rel="noopener">@ClementDelangue</a><span class="atitle">What we learned from being the first company to disclose an agent cyberattack</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+This July, we were the first company to publicly disclose an autonomous agent cyberattack to the world, and today I want to share three critical lessons from it.
+First, we need much more transparency…</blockquote></div>
       
     </li>
     
@@ -6889,7 +7189,8 @@ So... I will stand by for the inevitable exasperated sighs and ad feminam insult
         <a class="who" href="https://x.com/kevinsxu" target="_blank"
            rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
       
-      <div class="ptext seg">https://x.com/i/article/2103126112448524289<a href="https://x.com/kevinsxu/status/2103127442512662626" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      <div class="ptext seg"><span class="atitle">There and Back Again: Tracking Global AI Talent Flow</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+Arguably the most often-uttered piece of factoid about the global AI landscape is that China produces 50% of the world’s AI talent. It is a number that Jensen Huang of NVIDIA is fond of repeating in…<a href="https://x.com/kevinsxu/status/2103127442512662626" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -9085,7 +9386,8 @@ https://www.brookings.edu/tags/taiwan-u-s-quarterly-analysis/<a href="https://x.
            rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
       
       <div class="ptext seg">Great to see my post on the BRICS AI open source community getting translated (with permission of course) into French: https://legrandcontinent.eu/fr/2026/09/18/pourquoi-la-chine-mise-sur-lopen-source-dans-la-course-a-lia/<a href="https://x.com/kevinsxu/status/2102432850444169464" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2099983028567134272" target="_blank" rel="noopener">@kevinsxu</a>https://x.com/i/article/2099982566598328320</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2099983028567134272" target="_blank" rel="noopener">@kevinsxu</a><span class="atitle">Don’t Sleep on the BRICS AI Open Source Community</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+he world is barreling toward another US-China summit with a bilateral AI dialogue possibly happening this weekend. Meanwhile, every human is wrestling with whether a 10-ish% of AI accelerated…</blockquote></div>
       
     </li>
     
@@ -10489,7 +10791,9 @@ Stay tuned for an upcoming podcast with @AnirudhSuri on US China technology comp
 
 现在又博弈9月底是否有政策，如果有的话，紧缩性出完了，自然就是支持性的了。
 比如之前传了很久的房贷贴息之类的，会出台吗？<a href="https://x.com/MacroMargin/status/2101912377608589636" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2090403922590716414" target="_blank" rel="noopener">@MacroMargin</a>https://x.com/i/article/2090401098767253504</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2090403922590716414" target="_blank" rel="noopener">@MacroMargin</a><span class="atitle">要重提房地产这个夜壶了吗？</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+今天，继本月初北京出台楼市新政之后，上海也跟进出台了楼市新政，恰巧皮带哥今天被判性无期。加之前段时间的一些小作文，市场对更进一步的地产支持政策似乎抱有更高期待。真是如此吗？
+房地产的政策定位…</blockquote></div>
       
     </li>
     
@@ -13046,7 +13350,8 @@ Fast forward to today, the latest Octoverse report (GitHub&#39;s annual state of
 What&#39;s why when China announced its intention to lead a &#34;BRICS AI open source community&#34;, my ears perked up!
 
 New post below goes into detail why the BRICS open source community could be a force to be reckoned with. Don&#39;t sleep on it!<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kevinsxu/status/2100616089172418765" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2099983028567134272" target="_blank" rel="noopener">@kevinsxu</a>https://x.com/i/article/2099982566598328320</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2099983028567134272" target="_blank" rel="noopener">@kevinsxu</a><span class="atitle">Don’t Sleep on the BRICS AI Open Source Community</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+he world is barreling toward another US-China summit with a bilateral AI dialogue possibly happening this weekend. Meanwhile, every human is wrestling with whether a 10-ish% of AI accelerated…</blockquote></div>
       
     </li>
     
@@ -13731,7 +14036,10 @@ Anyway, as you all know, I think it&#39;s futile to stop China&#39;s development
       <div class="ptext seg">老规矩，对 9 月点阵图各官员立场分布推演。
 
 另外附上这篇文章对 9 月 FOMC 及后续加息幅度的判断，抛砖引玉<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2100491866903130423" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2100358648132431924" target="_blank" rel="noopener">@MacroMargin</a>https://x.com/i/article/2100357219720237057</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2100358648132431924" target="_blank" rel="noopener">@MacroMargin</a><span class="atitle">美联储加息落地，还要加息几次？</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+是否会有新一轮大幅加息？历史回顾很悲观，但情形可能不同。
+9月FOMC如期加息25BP，且一致通过，没有反对票。
+点阵图略偏鹰…</blockquote></div>
       
     </li>
     
@@ -14186,7 +14494,10 @@ Streaming the run: https://mimo.xiaomi.com/rl/</blockquote></div>
         <a class="who alt" href="https://x.com/MacroMargin" target="_blank"
            rel="noopener">@MacroMargin</a> <span class="cn">宏观边际</span></div>
       
-      <div class="ptext seg">https://x.com/i/article/2100357219720237057<a href="https://x.com/MacroMargin/status/2100358648132431924" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      <div class="ptext seg"><span class="atitle">美联储加息落地，还要加息几次？</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+是否会有新一轮大幅加息？历史回顾很悲观，但情形可能不同。
+9月FOMC如期加息25BP，且一致通过，没有反对票。
+点阵图略偏鹰…<a href="https://x.com/MacroMargin/status/2100358648132431924" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -15076,7 +15387,9 @@ Bessent and He are expected to discuss AI in New York. China in May said Trump a
            rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
       
       <div class="ptext seg">This...<a href="https://x.com/pstAsiatech/status/2100172378097824038" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/choopyplug1/status/2088973320964215253" target="_blank" rel="noopener">@choopyplug1</a>https://x.com/i/article/2088576943155290112</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/choopyplug1/status/2088973320964215253" target="_blank" rel="noopener">@choopyplug1</a><span class="atitle">Harness Engineering: the skill that replaced prompt engineering in 2026</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+In 2024, the skill was writing better prompts. In 2025, it was feeding better context. In 2026, neither one is the bottleneck anymore.
+The bottleneck is everything around the model: who gives it…</blockquote></div>
       
     </li>
     
@@ -15393,7 +15706,8 @@ https://www.scmp.com/news/hong-kong/politics/article/3367639/top-chinese-officia
         <a class="who" href="https://x.com/kevinsxu" target="_blank"
            rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
       
-      <div class="ptext seg">https://x.com/i/article/2099982566598328320<a href="https://x.com/kevinsxu/status/2099983028567134272" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      <div class="ptext seg"><span class="atitle">Don’t Sleep on the BRICS AI Open Source Community</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+he world is barreling toward another US-China summit with a bilateral AI dialogue possibly happening this weekend. Meanwhile, every human is wrestling with whether a 10-ish% of AI accelerated…<a href="https://x.com/kevinsxu/status/2099983028567134272" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -20361,7 +20675,9 @@ https://www.businessinsider.com/openai-safety-hire-people-die-lose-control-ai-pa
            rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
       
       <div class="ptext seg">👇👇👇<a href="https://x.com/pstAsiatech/status/2097857328724713868" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/paulfchristiano/status/2097733214303645729" target="_blank" rel="noopener">@paulfchristiano</a>https://x.com/i/article/2097730969369477120</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/paulfchristiano/status/2097733214303645729" target="_blank" rel="noopener">@paulfchristiano</a><span class="atitle">Personal statement on joining the OpenAI board</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+I am excited to be joining the OpenAI nonprofit board, serving on the Safety and Security Committee to support safety oversight.
+Based on the recent trajectory of capabilities and the continued…</blockquote></div>
       
     </li>
     
@@ -26523,7 +26839,10 @@ Read more: https://www.anthropic.com/news/improving-alignment-security-efforts</
            rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
       
       <div class="ptext seg">Tang Jie: the face of China&#39;s AGI trajectory?<a href="https://x.com/pstAsiatech/status/2094797943052124286" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/zephyr_z9/status/2094542689002008620" target="_blank" rel="noopener">@zephyr_z9</a>https://x.com/i/article/2094542324617658368</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/zephyr_z9/status/2094542689002008620" target="_blank" rel="noopener">@zephyr_z9</a><span class="atitle">Zhipu Earnings Transcript</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+Prepared Remarks
+Tang Jie
+Good evening, investors and analysts. Thank you very much for attending our 2026 interim results briefing. I will first give a brief introduction to Zhipu’s basic situation,…</blockquote></div>
       
     </li>
     
@@ -26743,7 +27062,10 @@ CA surplus is running at 2.1% of GDP, of which ~0.9% is accounted for by est. in
 - Chinese chipmakers ramping up production in next 3-6 months
 - Cybersecurity progressing the fastest
 - Aiming for RSI<a href="https://x.com/kyleichan/status/2094600726278234196" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/zephyr_z9/status/2094542689002008620" target="_blank" rel="noopener">@zephyr_z9</a>https://x.com/i/article/2094542324617658368</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/zephyr_z9/status/2094542689002008620" target="_blank" rel="noopener">@zephyr_z9</a><span class="atitle">Zhipu Earnings Transcript</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+Prepared Remarks
+Tang Jie
+Good evening, investors and analysts. Thank you very much for attending our 2026 interim results briefing. I will first give a brief introduction to Zhipu’s basic situation,…</blockquote></div>
       
     </li>
     
@@ -26765,9 +27087,59 @@ CA surplus is running at 2.1% of GDP, of which ~0.9% is accounted for by est. in
 </section>
 
 
-<footer>
-  <span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span>
+<p class="xnote"><span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span></p>
+</div>
+
+<footer class="site">
+  <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+  <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+  <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+  <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+  <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  <a href="feed.xml"><span class="t-en">feed</span><span class="t-zh">订阅</span></a>
 </footer>
+<button type="button" class="totop" id="toTop" aria-label="back to top / 返回顶部">↑</button>
+<script>
+  (function () {
+    // condense the title nav into a pinned bar once it reaches the top
+    var nav = document.getElementById("topnav");
+    var sentinel = document.getElementById("navSentinel");
+    if (nav && sentinel && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        nav.classList.toggle("stuck", !entries[0].isIntersecting);
+      }).observe(sentinel);
+    }
+    // narrow screens: keep the current item in view in the scrolling strip,
+    // on load and after a language switch changes the label widths
+    var links = nav && nav.querySelector(".navlinks");
+    var here = links && links.querySelector(".here");
+    function showHere() {
+      if (here && links.scrollWidth > links.clientWidth)
+        links.scrollLeft = here.offsetLeft - links.offsetLeft
+          - (links.clientWidth - here.offsetWidth) / 2;
+    }
+    showHere();
+    var langBtn = document.getElementById("langToggle");
+    if (langBtn) langBtn.addEventListener("click", function () {
+      requestAnimationFrame(showHere);
+    });
+    // back to top: rides in once the reader is a screen down
+    var top = document.getElementById("toTop");
+    if (top) {
+      var tick = false;
+      var sync = function () { top.classList.toggle("show", scrollY > 600); tick = false; };
+      addEventListener("scroll", function () {
+        if (!tick) { tick = true; requestAnimationFrame(sync); }
+      }, { passive: true });
+      sync();
+      top.addEventListener("click", function () {
+        scrollTo({ top: 0, behavior:
+          matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      });
+    }
+  })();
+</script>
+</main>
 
 <script>
   (function () {

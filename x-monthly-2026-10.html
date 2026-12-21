@@ -4,57 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChinaX · 2026-10 (experimental)</title>
+<meta name="description" content="First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.">
+<link rel="canonical" href="https://thinktanktracker.github.io/x-monthly-2026-10.html">
+<meta property="og:url" content="https://thinktanktracker.github.io/x-monthly-2026-10.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Think Tank Tracker">
+<meta property="og:title" content="ChinaX · 2026-10">
+<meta property="og:description" content="First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.">
+<meta property="og:image" content="https://thinktanktracker.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Think Tank Tracker">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Think Tank Tracker" href="feed.xml">
 <style>
-  /* Informal identity, distinct from the digest's navy: this page is
-     individual chatter, not institutional research.
-     Theme and language share the MAIN SITE's contract and storage keys
-     (ttt-theme / ttt-lang) — see x_pulse.html.j2 for the full note.
-     --accent2 marks the topic_break world (键政圈): teal/orange is a
-     colorblind-safe pair, so color alone can carry the split. */
+  /* ChinaX sits inside the site's chrome (title, nav, footer, background
+     and ink — see _x_chrome.css.j2) but keeps its own content accent: teal,
+     with orange for the topic_break world (键政圈), a colorblind-safe pair,
+     so color alone can carry the split. That and the amber EXPERIMENTAL tag
+     mark it as the site's experiment: individual chatter, not institutional
+     research. Theme and language share the main site's contract and storage
+     keys (ttt-theme / ttt-lang). */
   :root { color-scheme: dark;
-          --accent: #2dd4bf; --muted: #94a3b8; --rule: #334155;
-          --bg: #0f172a; --fg: #e2e8f0; --chip-bg: #1e293b;
+          --bg: #0d1117; --panel: #161b22; --line: #21262d; --line-2: #30363d;
+          --ink: #e6edf3; --soft: #b7bfc7; --muted: #9198a1;
+          --site: #4cc9f0; --star: #f0b72f;
+          --accent: #2dd4bf; --accent2: #fb923c; --accent2-soft: #7c2d12;
           --seg-rule: #134e4a;
-          --accent2: #fb923c; --accent2-soft: #7c2d12; }
+          --fg: var(--ink); --rule: var(--line-2); --chip-bg: var(--panel);
+          --cjk: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei",
+                 "Noto Sans CJK SC", "Noto Sans SC";
+          --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New",
+                  var(--cjk), monospace;
+          --sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+                  var(--cjk), sans-serif; }
   :root[data-theme="light"] {
     color-scheme: light;
-    --accent: #0f766e; --muted: #6b7280; --rule: #e5e7eb;
-    --bg: #ffffff; --fg: #111827; --chip-bg: #ffffff;
-    --seg-rule: #99f6e4;
-    --accent2: #c2410c; --accent2-soft: #fed7aa; }
+    --bg: #f6f8fa; --panel: #ffffff; --line: #d8dee4; --line-2: #afb8c1;
+    --ink: #1f2328; --soft: #424a53; --muted: #656d76;
+    --site: #077799; --star: #9a6700;
+    --accent: #0f766e; --accent2: #c2410c; --accent2-soft: #fed7aa;
+    --seg-rule: #99f6e4; --rule: var(--line); }
   :root:not([data-lang="zh"]) .t-zh { display: none; }
   :root[data-lang="zh"] .t-en { display: none; }
+  /* --- site chrome, shared by the ChinaX pages --------------------------
+     The title, nav, footer and back-to-top are the main site's, copied from
+     archive.html.j2 (every page carries its own copy of the nav, so a nav
+     change touches each template). The chrome links wear the site's blue
+     (--site); the ChinaX content below keeps its own teal (--accent). */
   * { box-sizing: border-box; }
-  body { margin: 0 auto; max-width: 760px; padding: 2rem 1.25rem 4rem;
-         font-family: -apple-system, "Segoe UI", "PingFang SC",
-         "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-         background: var(--bg); color: var(--fg); line-height: 1.6; }
-  header { border-bottom: 2px solid var(--accent); padding-bottom: .75rem;
-           margin-bottom: 1rem; }
-  h1 { font-size: 1.4rem; margin: 0 0 .25rem; color: var(--accent); }
-  .exp { display: inline-block; vertical-align: middle; margin-left: .5rem;
-         font-size: .68rem; font-weight: 600; letter-spacing: .05em;
-         color: #92400e; background: #fef3c7; border: 1px solid #fcd34d;
-         border-radius: 3px; padding: .05rem .4rem; text-transform: uppercase; }
-  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
-  .crumbs { display: flex; justify-content: space-between; align-items: baseline;
-            gap: 1rem; font-size: .9rem; margin: 0 0 .7rem; }
-  .crumbs a { color: var(--muted); text-decoration: none; }
-  .crumbs a:hover { color: var(--accent); }
-  .langtoggle, .themetoggle { font: inherit; color: var(--muted);
-                 background: none; border: 0; cursor: pointer; padding: 0; }
-  .themetoggle { margin-left: .9rem; }
-  .langtoggle .lt-sep { color: var(--rule); margin: 0 4px; }
+  html { scrollbar-gutter: stable; }
+  body { margin: 0; font-family: var(--sans); font-size: 15px; line-height: 1.6;
+         color: var(--ink); background: var(--bg); overflow-x: clip; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 24px 80px; }
+  /* the posts read best in a narrower column than the site's lists */
+  .xbody { max-width: 760px; }
+  /* the title must sit exactly where it does on the other pages: their
+     body line-height (1.55) and the shared view-transition name, so the
+     title and nav hold still when the reader switches pages */
+  .wrap > h1 { font-size: 27px; font-weight: 650; line-height: 1.55; margin: 0 0 2px;
+               view-transition-name: ttt-title; }
+  .wrap > h1 a { color: inherit; text-decoration: none; }
+  .wrap > h1 a:hover { color: var(--site); }
+  .issue { font: 500 15px var(--mono); color: var(--soft); }
+  /* the one loud mark: this section is an experiment */
+  .exp { font: 600 10px var(--mono); letter-spacing: .12em; text-transform: uppercase;
+         color: var(--star); border: 1px solid color-mix(in srgb, var(--star) 50%, transparent);
+         border-radius: 3px; padding: 1px 6px; margin-left: 10px; vertical-align: 2px; }
+  .topnav { position: sticky; top: 0; z-index: 30; display: flex;
+            align-items: center; gap: 22px; margin: 10px 0 8px;
+            height: 44px; font: 13.5px var(--mono); letter-spacing: .05em;
+            background: var(--bg);
+            view-transition-name: ttt-nav;
+            transition: background-color .25s ease, border-color .25s ease,
+                        font-size .2s ease; }
+  .topnav a { color: var(--site); text-decoration: none; padding-bottom: 2px;
+              border-bottom: 1px solid transparent; }
+  .topnav a:hover { border-bottom-color: var(--site); }
+  .topnav .here { color: var(--ink); border-bottom: 1px solid var(--line-2);
+                  padding-bottom: 2px; }
+  .topnav .brand { display: none; font: 700 11.5px var(--mono);
+                   letter-spacing: .22em; color: var(--site);
+                   text-transform: uppercase; margin-right: auto;
+                   white-space: nowrap; padding-bottom: 0; border-bottom: none; }
+  .topnav.stuck { font-size: 14px;
+                  background: color-mix(in srgb, var(--bg) 90%, transparent);
+                  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+                  border-bottom: 1px solid var(--line);
+                  margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+                  padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+  .topnav.stuck .brand { display: inline; animation: brandin .28s ease; }
+  @media (max-width: 560px) { .topnav.stuck .brand { display: none; } }
+  @keyframes brandin { from { opacity: 0; transform: translateY(5px); } }
+  .langtoggle, .themetoggle { font: inherit; letter-spacing: inherit;
+                 color: var(--muted); background: none; border: 0;
+                 cursor: pointer; padding: 2px 0; }
+  .langtoggle { margin-left: auto; }
+  .langtoggle .lt-sep { color: var(--line-2); margin: 0 4px; }
   :root:not([data-lang="zh"]) .langtoggle .lt-en,
-  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--fg); }
+  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--ink); }
   :root:not([data-lang="zh"]) .langtoggle:hover .lt-zh,
-  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--accent); }
-  .themetoggle:hover { color: var(--accent); }
+  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--site); }
+  .themetoggle:hover { color: var(--site); }
   .themetoggle::before { content: "◐ "; }
   .themetoggle::after { content: "light"; }
   :root[data-theme="light"] .themetoggle::after { content: "dark"; }
   :root[data-lang="zh"] .themetoggle::after { content: "浅色"; }
   :root[data-lang="zh"][data-theme="light"] .themetoggle::after { content: "深色"; }
+  @media (max-width: 700px) { .themetoggle::after { display: none; } }
+  .navlinks { display: contents; }
+  @media (max-width: 960px) {
+    .topnav { white-space: nowrap; }
+    .navlinks { display: flex; align-items: center; gap: inherit; min-width: 0;
+                padding: 4px 16px 4px 0; overflow-x: auto;
+                overscroll-behavior-x: contain; scrollbar-width: none;
+                -webkit-mask-image: linear-gradient(to left, transparent, #000 16px);
+                mask-image: linear-gradient(to left, transparent, #000 16px); }
+    .navlinks::-webkit-scrollbar { display: none; }
+  }
+  @media (max-width: 560px) { .topnav { gap: 16px; } }
+  .xnote { color: var(--muted); font-size: 12.5px; margin: 3rem 0 0; }
+  footer.site { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 14px;
+                font: 11px var(--mono); color: var(--muted); display: flex; gap: 16px;
+                flex-wrap: wrap; }
+  footer.site a { color: var(--site); text-decoration: none; }
+  footer.site a:hover { text-decoration: underline; }
+  .totop { position: fixed; right: 18px; bottom: 18px; z-index: 25;
+           width: 36px; height: 36px; font: 15px var(--mono);
+           color: var(--muted); background: var(--panel);
+           border: 1px solid var(--line-2); border-radius: 6px; cursor: pointer;
+           opacity: 0; visibility: hidden; transform: translateY(6px);
+           transition: opacity .18s ease, transform .18s ease, visibility .18s,
+                       color .15s ease, border-color .15s ease; }
+  .totop.show { opacity: 1; visibility: visible; transform: none; }
+  .totop:hover { color: var(--site); border-color: var(--site); }
+  @view-transition { navigation: auto; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  .xhead { border-bottom: 2px solid var(--accent); padding: 14px 0 .75rem;
+           margin-bottom: 1.5rem; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .sub a { color: var(--accent); text-decoration: none; }
+  .sub a:hover { text-decoration: underline; }
   .chips { margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; }
   .chip { font-size: .78rem; border: 1px solid var(--rule); border-radius: 999px;
           padding: .1rem .6rem; cursor: pointer; background: var(--chip-bg);
@@ -71,7 +166,7 @@
   h2 { font-size: .95rem; margin: 1.8rem 0 .2rem; color: var(--accent);
        border-bottom: 1px solid var(--rule); padding-bottom: .2rem; }
   ul.posts { list-style: none; margin: 0; padding: 0; }
-  ul.posts li { border-top: 1px solid #f3f4f6; padding: .5rem 0; }
+  ul.posts li { border-top: 1px solid var(--line); padding: .5rem 0; }
   ul.posts li:first-child { border-top: 0; }
   .meta { font-size: .78rem; color: var(--muted); }
   .who { color: var(--accent); font-weight: 600; text-decoration: none; }
@@ -80,6 +175,7 @@
   .reply, .mbadge { font-size: .72rem; border: 1px solid var(--rule); border-radius: 3px;
            padding: 0 .25rem; margin-left: .3rem; }
   .ptext { margin: .1rem 0 0; white-space: pre-wrap; word-break: break-word; }
+  .atitle { font-weight: 600; }
   .ptext a { color: var(--accent); font-size: .8rem; text-decoration: none;
              margin-left: .4rem; white-space: nowrap; }
   blockquote.qt { border-left: 2px solid var(--rule); margin: .3rem 0 .1rem;
@@ -91,8 +187,6 @@
          border-radius: 3px; padding: 0 .3rem; margin-left: .3rem; }
   .seg + .seg { border-left: 2px solid var(--seg-rule); margin-top: .35rem;
                 padding-left: .6rem; }
-  footer { margin-top: 3rem; border-top: 1px solid var(--rule);
-           padding-top: .75rem; color: var(--muted); font-size: .78rem; }
 </style>
 <script>
   /* pre-paint theme + language: verbatim from the digest template — same
@@ -139,20 +233,33 @@
 <body>
 
 
-<header>
-  <nav class="crumbs">
-    <span><a href="index.html">← Think Tank Tracker</a> ·
-      <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></span>
-    <span><button type="button" class="langtoggle" id="langToggle"
-      aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button><button
-      type="button" class="themetoggle" id="themeToggle" aria-label="switch color theme"></button></span>
-  </nav>
-  <h1><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2026-10<span class="exp">experimental</span></h1>
+<main class="wrap">
+
+<h1><a href="index.html">Think Tank Tracker</a></h1>
+<div class="issue"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2026-10<span class="exp">experimental</span></div>
+<div id="navSentinel"></div>
+<nav class="topnav" id="topnav">
+  <a class="brand" href="index.html">Think Tank Tracker</a>
+  <div class="navlinks">
+    <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+    <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+    <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+    <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+    <a class="here" href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
+    <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  </div>
+  <button type="button" class="langtoggle" id="langToggle"
+          aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button>
+  <button type="button" class="themetoggle" id="themeToggle"
+          aria-label="switch color theme"></button>
+</nav>
+<div class="xbody">
+<header class="xhead">
   <p class="sub"><span class="t-en">First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.</span><span class="t-zh">X 上 China watcher 们的第一手发言——英文圈的经济、产业与政治,加上中文键政圈;即时、未经编辑。</span></p>
-  <p class="sub"><span class="t-en">1958 posts · 276 threads</span><span class="t-zh">1958 条帖子 · 276 组推文串</span> ·
-    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2026-11-01 (Beijing time)</span><span class="t-zh">更新于 2026-11-01(北京时间)</span></p>
+  <p class="sub"><span class="t-en">1967 posts · 278 threads</span><span class="t-zh">1967 条帖子 · 278 组推文串</span> ·
+    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2026-12-22 (Beijing time)</span><span class="t-zh">更新于 2026-12-22(北京时间)</span> · <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></p>
   <div class="chips" id="chips">
-    <span class="chip on" data-handle=""><span class="t-en">All</span><span class="t-zh">全部</span><span class="n">1958</span></span>
+    <span class="chip on" data-handle=""><span class="t-en">All</span><span class="t-zh">全部</span><span class="n">1967</span></span>
     
     <span class="chip" data-handle="michaelxpettis">Michael Pettis<span class="n">80</span></span>
     
@@ -166,7 +273,7 @@
     
     <span class="chip" data-handle="GlennLuk">Glenn Luk<span class="n">111</span></span>
     
-    <span class="chip" data-handle="kyleichan">Kyle Chan<span class="n">164</span></span>
+    <span class="chip" data-handle="kyleichan">Kyle Chan<span class="n">171</span></span>
     
     <span class="chip" data-handle="jordanschneider">Jordan Schneider<span class="n">73</span></span>
     
@@ -200,7 +307,7 @@
     
     <span class="chip" data-handle="ewong">Edward Wong 黄安伟<span class="n">45</span></span>
     
-    <span class="chip zero" data-handle="dakekang">Dake Kang 姜大翼<span class="n">0</span></span>
+    <span class="chip" data-handle="dakekang">Dake Kang 姜大翼<span class="n">1</span></span>
     <span class="tbrk"></span>
     <span class="chip alt" data-handle="CaoLei1">曹山石<span class="n">9</span></span>
     
@@ -210,7 +317,7 @@
     
     <span class="chip alt" data-handle="FollowCnRules">中规中矩<span class="n">26</span></span>
     
-    <span class="chip alt" data-handle="Guoguang_Wu">吴国光<span class="n">11</span></span>
+    <span class="chip alt" data-handle="Guoguang_Wu">吴国光<span class="n">12</span></span>
     
     <span class="chip alt" data-handle="HankInBeijing">HankInBeijing<span class="n">14</span></span>
     
@@ -337,6 +444,36 @@ https://internationalpolicy.org/publications/2026-midterm-watch/</blockquote></d
       
     </li>
     
+    <li data-handle="kyleichan">
+      <div class="meta"><span>21:12</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="ptext seg">The Huawei brake pedal controversy is a fascinating study in Chinese nationalism.
+
+The brake pedals on three high-end cars made by Huawei and JAC literally broke during safety testing by a Chinese company.
+
+Many said this was a serious quality problem. But there was also a wave of Chinese netizens who rushed to denounce the safety test itself.
+
+Later a People’s Daily article said auto safety must never be compromised. But then even the People’s Daily got blasted as being a “traitorous” outlet—the People’s Daily!
+
+This comes on the back of another “bamboo cicada” controversy where Huawei tried to get social media posts that made fun of the company taken down.
+
+Many people in China see Huawei as a national icon and defend Huawei with a patriotic zeal. But there are many others who criticize the company—and maybe implicitly Beijing.
+
+Two great pieces on the Huawei controversies:
+
+https://www.thinkchina.sg/society/huaweis-brake-gate-patriotism-drowning-out-rational-debate-china
+
+https://www.thinkchina.sg/society/how-toy-bamboo-cicada-stung-huaweis-public-image<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2116518553490776092" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">Important correction here. The trucks are recharged with solar power. But the mine itself has lots of coal power. https://x.com/kimmeelee2/status/2116521753468190902?a=JXPxayqqD8025SBWo7Q&amp;s=46<a href="https://x.com/kyleichan/status/2116524269496672260" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/KimmeeLee2/status/2116521753468190902" target="_blank" rel="noopener">@KimmeeLee2</a>@kyleichan Peter Landers of @wsj says the Chinese electric self-driving trucks charge off solar.
+
+https://www.youtube.com/shorts/CyCV9FxBz14</blockquote></div>
+      
+    </li>
+    
     <li data-handle="niubi">
       <div class="meta"><span>21:02</span> ·
         <a class="who" href="https://x.com/niubi" target="_blank"
@@ -353,6 +490,76 @@ https://internationalpolicy.org/publications/2026-midterm-watch/</blockquote></d
 “If comprehensively and strictly governing the Party has had an effect on economic and social development, then that effect has been positive, not negative. Because comprehensively and strictly governing the Party means upholding righteousness and driving out evil, clearing away silt and removing obstacles, correcting deviations and curing disorder, and resolutely rectifying all unhealthy tendencies and corruption; what it protects is a market environment of fair competition, what it stimulates is the positive energy to get things done and start enterprises, and what it prevents is harmful economic behavior that mixes in illicit gains and damages the fundamental interests of the people.”
 
 &#34;如果说全面从严治党对经济社会发展有影响，那么这种影响就是积极的而不是消极的。因为全面从严治党是扶正祛邪、清淤除障、纠偏治乱，坚决整治一切不正之风和腐败现象，保护的是公平竞争的市场环境，激发的是干事创业的正能量，阻止的是将不法利益掺杂其中、损害人民根本利益的有害经济行为。&#34;&#34; https://paper.people.com.cn/rmrb/pc/content/202610/31/content_30188614.html?utm<a href="https://x.com/niubi/status/2116516180097696203" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>20:04</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">Why is China so obsessed with holding on to traditional industries? Aren’t they focused on high-tech growth?
+
+Key reasons as laid out by NDRC:
+
+1. They’re the foundation of the “real economy” and enable new high-tech industries.
+
+2. Traditional industries may have started earlier but innovation and progress in them continues.
+
+3. Employment—they can provide high-quality jobs through industrial upgrading.
+
+Quote from a Q&amp;A with reporters:
+
+Reporter from Singapore’s Lianhe Zaobao:
+
+Amid the wave of high-tech development, how can China’s traditional industries transform themselves while continuing to create jobs?
+
+Fu Jiuling, Director-General of the Department of Industrial Development, National Development and Reform Commission (NDRC):
+
+The Outline of the 15th Five-Year Plan lays out a blueprint for industrial development over the next five years, and it has attracted a great deal of attention. When we talk about technological revolutions and industrial transformation, it is easy to think of emerging industries and industries of the future while overlooking traditional industries. Some even believe that cultivating new growth drivers means traditional industries are no longer important.
+
+At the same time, many people are concerned about the impact of industrial upgrading on employment. I would like to make three points.
+
+First, the transformation of traditional industries toward newer and higher-quality development has always been underway and has never stopped.
+
+We often say that each generation of manufacturing processes, materials, and equipment represents a new stage of technological iteration and industrial upgrading. Experience shows that there are only outdated products, not outdated industries.
+
+Although traditional industries have been around for a long time, they should not be equated with low-end or backward industries. Consider people’s everyday needs for clothing, food, housing, and transportation. Today’s clothing fabrics are incomparably better than those of the past. Bicycles are also becoming lighter, with some now incorporating carbon fiber.
+
+It is fair to say that the so-called traditional industries we see today are very different from what they were several decades ago, or even just a few years ago. The vitality of traditional industries—like old trees sprouting new shoots—is evident everywhere in our daily lives.
+
+Second, traditional industries are the foundation of the real economy, and all three of China’s “new three” industries have emerged from traditional industries.
+
+For example, although the three core systems of new energy vehicles—batteries, electric motors, and electronic controls—have replaced the conventional internal combustion engine powertrain, the manufacturing processes used to produce vehicles remain fundamentally continuous with those of traditional gasoline-powered cars.
+
+The solar photovoltaic industry originated in polysilicon, which belongs to the nonferrous metals industry. The subsequent production of silicon wafers, solar cells, and modules all relies on mature processes from the electronics industry.
+
+Lithium-ion batteries originated in traditional electrochemistry and materials manufacturing.
+
+These industries did not emerge out of thin air. They were built on the strong foundations of traditional industries and sustained technological innovation.
+
+Third, we must proactively understand and respond to the impact of new technological developments on employment.
+
+Looking at manufacturing, during the 14th Five-Year Plan period, employment rose in some industries and fell in others, but overall manufacturing employment remained stable at around 110 million people.
+
+Throughout human history, new technologies have continuously affected employment. The replacement of physical labor by machinery and equipment, and of certain forms of cognitive labor by information technology, has been an ongoing process.
+
+We can see this in our daily lives. Some jobs are disappearing, while new …<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2116501609769324799" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>18:28</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="ptext seg">China is increasingly using hundreds of electric self-driving trucks that run 24 hours a day and can find their own charging stations.
+
+The irony is they’re mining coal and ultimately powered by coal-fired plants. https://www.wsj.com/world/asia/these-trucks-haul-90-tons-of-coal-on-battery-powerand-drive-themselves-39b80cc3<a href="https://x.com/kyleichan/status/2116477410447089860" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">The story of China’s clean tech rise is not so clean.
+
+Re-upping my previous High Capacity piece: https://www.highcapacity.org/p/how-chinas-carbon-intensive-heavy<a href="https://x.com/kyleichan/status/2116477746725413339" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -469,6 +676,40 @@ https://cfopitt.taleo.net/careersection/pitt_faculty_external/jobdetail.ftl?job=
       
       <div class="ptext seg">Was Mao a dictator? Read my book 👇 but the answer is not until late in his life<a href="https://x.com/vshih2/status/2116373425422045374" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
         <blockquote class="qt"><a href="https://x.com/vshih2/status/1519587149833588736" target="_blank" rel="noopener">@vshih2</a>How do dictators maintain power for life? I explain in a new book that they can stay in power by forming &#34;Coalitions of the Weak&#34; composed of tainted or inexperienced officials. Not a loyalty-competence tradeoff but one of institutions vs patrimonialism https://www.cambridge.org/core/books/coalitions-of-the-weak/6E99B6DB73F934166175D872B51DACD0#fndtn-metrics</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>11:01</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">China doesn’t just make PCBs. They make the six-axis drilling machines that make the PCBs.
+
+China’s machine tool industry has seen revenues grow 7.6% and profits grow 110% year over year due to demand from many industries: AI hardware, robotics, clean tech, etc.
+
+“Changes in downstream demand are a major driver of the current surge in demand for high-end machine tools. At a machine tool manufacturing facility in Suzhou, Jiangsu Province, a six-axis PCB (printed circuit board) drilling machine has been fully assembled and is undergoing final testing before shipment.
+
+A company representative told reporters that demand for high-end PCBs from the artificial intelligence industry has increased sharply over the past two years, prompting the company to expand production capacity on its relevant production lines. Orders are already booked through the second quarter of next year.
+
+Data show that in the first half of 2026, China’s machine tool industry generated revenue of 530.9 billion yuan, up 7.6% year-on-year, while total profits reached 19.6 billion yuan, up 110.8%.
+
+Industry insiders say that profit growth has significantly outpaced revenue growth, largely driven by the development of emerging industries such as aerospace, new energy, artificial intelligence, and humanoid robotics, which are fueling sustained demand for high-precision, high-performance machine tools.
+
+Industry analysts note that investment in downstream AI industries is still growing relatively rapidly, suggesting that the current growth momentum in the machine tool industry is likely to continue.”
+
+Source: https://wap.eastmoney.com/a/202610293912815842.html<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2116364989560754228" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>10:22</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">China’s not just going to export an AI stack. It’s going export and AI + energy stack.
+
+@Satvik_Pen on the latest High Capacity podcast: https://youtu.be/I0WQ6ySiZv0<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2116355094987858252" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -7676,7 +7917,9 @@ That is a massive number and should settle any debate about the rise in imbalanc
 
 至此，除了就业增收外，这一批“增量政策”已基本完全落地，之前文章的预判也逐一印证。
 （这样的精准度，应该算是独一份了吧）<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2113579442148978924" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2104575020630716480" target="_blank" rel="noopener">@MacroMargin</a>https://x.com/i/article/2104573695759093760</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2104575020630716480" target="_blank" rel="noopener">@MacroMargin</a><span class="atitle">国常会：即将出台哪些“增量政策”？</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+财政、货币、房地产的增量政策。
+今天召开了国常会，提出“推出一批务实管用的增量政策”。…</blockquote></div>
       
     </li>
     
@@ -13549,6 +13792,16 @@ https://www.xiaoyuzhoufm.com/episode/6ad003a1015e30ba5bf9c64f</blockquote></div>
       
     </li>
     
+    <li data-handle="dakekang">
+      <div class="meta"><span>07:17</span> ·
+        <a class="who" href="https://x.com/dakekang" target="_blank"
+           rel="noopener">@dakekang</a> <span class="cn">Dake Kang 姜大翼</span></div>
+      
+      <div class="ptext seg">A great read on China&#39;s recent economic history and development<a href="https://x.com/dakekang/status/2110510351674745276" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/YashengHuang/status/2110389658903585007" target="_blank" rel="noopener">@YashengHuang</a>A true of story of how China took off--now almost completely forgotten and ignored https://yashenghuang.substack.com/p/a-true-of-story-of-how-china-took?r=16uub&amp;utm_campaign=post&amp;utm_medium=web&amp;showWelcomeOnShare=true</blockquote></div>
+      
+    </li>
+    
     <li data-handle="kevinsxu">
       <div class="meta"><span>07:13</span> ·
         <a class="who" href="https://x.com/kevinsxu" target="_blank"
@@ -16634,7 +16887,9 @@ The retirement notice does not support the claim that Alibaba has removed all fo
            rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
       
       <div class="ptext seg">👇👇👇<a href="https://x.com/pstAsiatech/status/2109017886102880482" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/satyanadella/status/2108931348857827686" target="_blank" rel="noopener">@satyanadella</a>https://x.com/i/article/2108928845969780736</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/satyanadella/status/2108931348857827686" target="_blank" rel="noopener">@satyanadella</a><span class="atitle">Models as Insider Risks in the Super Intelligence Era</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+As traditional software systems were being deployed across the economy over the last few decades, we had the tools and capability to trace behaviors to a specific code path.
+That same kind of…</blockquote></div>
       
     </li>
     
@@ -20351,6 +20606,15 @@ https://www.bloomberg.com/news/articles/2026-10-05/germany-and-france-push-trade
       
     </li>
     
+    <li data-handle="Guoguang_Wu">
+      <div class="meta"><span>11:20</span> ·
+        <a class="who alt" href="https://x.com/Guoguang_Wu" target="_blank"
+           rel="noopener">@Guoguang_Wu</a> <span class="cn">吴国光</span></div>
+      
+      <div class="ptext seg">和我重名也就罢了，还盗用我的头像图标—-不得不将之拎出来示众，请各位推友警觉为盼！<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/guoguang_wu/status/2107310084355453050" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
     <li data-handle="michaelxpettis">
       <div class="meta"><span>11:15</span> ·
         <a class="who" href="https://x.com/michaelxpettis" target="_blank"
@@ -20919,7 +21183,9 @@ The possibility of Huawei and Qualcomm coming together in some way was probably 
       <div class="ptext seg">I’d also note that this is a cross-licensing agreement. So it goes both ways. Qualcomm is also a prolific inventor in mobile telephony.
 
 From Huawei’s own press release about the deal:<a href="https://x.com/GlennLuk/status/2107056858007589063" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/Huawei/status/2106991316714618904" target="_blank" rel="noopener">@Huawei</a>https://x.com/i/article/2106990839167950848</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/Huawei/status/2106991316714618904" target="_blank" rel="noopener">@Huawei</a><span class="atitle">Huawei and Qualcomm Announce Broad Patent License Agreement</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+Summary:
+Huawei and Qualcomm today announced a multi-year, broad patent license agreement that includes cross licenses to the companies&#39; patent portfolios across a range of technology fields,…</blockquote></div>
       
       <div class="ptext seg">Makes a good point here that this IP is likely just as much about design than fabrication.
 
@@ -22015,7 +22281,10 @@ https://www.cfr.org/articles/de-reservification-not-de-dollarization<a href="htt
 我此前分析指出，只要劳动力市场不是通胀的重要来源（工资-价格螺旋），就不存在大幅加息的基础，这一轮加息也就很难超过3次。
 
 究竟是一轮大幅加息周期，还是一轮小幅微调，对各类资产来说，是有着本质的区别。对于美国经济周期来说，也是如此。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2106027627505226114" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2100358648132431924" target="_blank" rel="noopener">@MacroMargin</a>https://x.com/i/article/2100357219720237057</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/MacroMargin/status/2100358648132431924" target="_blank" rel="noopener">@MacroMargin</a><span class="atitle">美联储加息落地，还要加息几次？</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+是否会有新一轮大幅加息？历史回顾很悲观，但情形可能不同。
+9月FOMC如期加息25BP，且一致通过，没有反对票。
+点阵图略偏鹰…</blockquote></div>
       
     </li>
     
@@ -22893,9 +23162,59 @@ It’s built for complex workflows across coding, enterprise knowledge work, and
 </section>
 
 
-<footer>
-  <span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span>
+<p class="xnote"><span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span></p>
+</div>
+
+<footer class="site">
+  <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+  <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+  <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+  <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+  <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  <a href="feed.xml"><span class="t-en">feed</span><span class="t-zh">订阅</span></a>
 </footer>
+<button type="button" class="totop" id="toTop" aria-label="back to top / 返回顶部">↑</button>
+<script>
+  (function () {
+    // condense the title nav into a pinned bar once it reaches the top
+    var nav = document.getElementById("topnav");
+    var sentinel = document.getElementById("navSentinel");
+    if (nav && sentinel && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        nav.classList.toggle("stuck", !entries[0].isIntersecting);
+      }).observe(sentinel);
+    }
+    // narrow screens: keep the current item in view in the scrolling strip,
+    // on load and after a language switch changes the label widths
+    var links = nav && nav.querySelector(".navlinks");
+    var here = links && links.querySelector(".here");
+    function showHere() {
+      if (here && links.scrollWidth > links.clientWidth)
+        links.scrollLeft = here.offsetLeft - links.offsetLeft
+          - (links.clientWidth - here.offsetWidth) / 2;
+    }
+    showHere();
+    var langBtn = document.getElementById("langToggle");
+    if (langBtn) langBtn.addEventListener("click", function () {
+      requestAnimationFrame(showHere);
+    });
+    // back to top: rides in once the reader is a screen down
+    var top = document.getElementById("toTop");
+    if (top) {
+      var tick = false;
+      var sync = function () { top.classList.toggle("show", scrollY > 600); tick = false; };
+      addEventListener("scroll", function () {
+        if (!tick) { tick = true; requestAnimationFrame(sync); }
+      }, { passive: true });
+      sync();
+      top.addEventListener("click", function () {
+        scrollTo({ top: 0, behavior:
+          matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      });
+    }
+  })();
+</script>
+</main>
 
 <script>
   (function () {

@@ -4,57 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChinaX · 2026-11 (experimental)</title>
+<meta name="description" content="First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.">
+<link rel="canonical" href="https://thinktanktracker.github.io/x-monthly-2026-11.html">
+<meta property="og:url" content="https://thinktanktracker.github.io/x-monthly-2026-11.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Think Tank Tracker">
+<meta property="og:title" content="ChinaX · 2026-11">
+<meta property="og:description" content="First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.">
+<meta property="og:image" content="https://thinktanktracker.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Think Tank Tracker">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Think Tank Tracker" href="feed.xml">
 <style>
-  /* Informal identity, distinct from the digest's navy: this page is
-     individual chatter, not institutional research.
-     Theme and language share the MAIN SITE's contract and storage keys
-     (ttt-theme / ttt-lang) — see x_pulse.html.j2 for the full note.
-     --accent2 marks the topic_break world (键政圈): teal/orange is a
-     colorblind-safe pair, so color alone can carry the split. */
+  /* ChinaX sits inside the site's chrome (title, nav, footer, background
+     and ink — see _x_chrome.css.j2) but keeps its own content accent: teal,
+     with orange for the topic_break world (键政圈), a colorblind-safe pair,
+     so color alone can carry the split. That and the amber EXPERIMENTAL tag
+     mark it as the site's experiment: individual chatter, not institutional
+     research. Theme and language share the main site's contract and storage
+     keys (ttt-theme / ttt-lang). */
   :root { color-scheme: dark;
-          --accent: #2dd4bf; --muted: #94a3b8; --rule: #334155;
-          --bg: #0f172a; --fg: #e2e8f0; --chip-bg: #1e293b;
+          --bg: #0d1117; --panel: #161b22; --line: #21262d; --line-2: #30363d;
+          --ink: #e6edf3; --soft: #b7bfc7; --muted: #9198a1;
+          --site: #4cc9f0; --star: #f0b72f;
+          --accent: #2dd4bf; --accent2: #fb923c; --accent2-soft: #7c2d12;
           --seg-rule: #134e4a;
-          --accent2: #fb923c; --accent2-soft: #7c2d12; }
+          --fg: var(--ink); --rule: var(--line-2); --chip-bg: var(--panel);
+          --cjk: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei",
+                 "Noto Sans CJK SC", "Noto Sans SC";
+          --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New",
+                  var(--cjk), monospace;
+          --sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+                  var(--cjk), sans-serif; }
   :root[data-theme="light"] {
     color-scheme: light;
-    --accent: #0f766e; --muted: #6b7280; --rule: #e5e7eb;
-    --bg: #ffffff; --fg: #111827; --chip-bg: #ffffff;
-    --seg-rule: #99f6e4;
-    --accent2: #c2410c; --accent2-soft: #fed7aa; }
+    --bg: #f6f8fa; --panel: #ffffff; --line: #d8dee4; --line-2: #afb8c1;
+    --ink: #1f2328; --soft: #424a53; --muted: #656d76;
+    --site: #077799; --star: #9a6700;
+    --accent: #0f766e; --accent2: #c2410c; --accent2-soft: #fed7aa;
+    --seg-rule: #99f6e4; --rule: var(--line); }
   :root:not([data-lang="zh"]) .t-zh { display: none; }
   :root[data-lang="zh"] .t-en { display: none; }
+  /* --- site chrome, shared by the ChinaX pages --------------------------
+     The title, nav, footer and back-to-top are the main site's, copied from
+     archive.html.j2 (every page carries its own copy of the nav, so a nav
+     change touches each template). The chrome links wear the site's blue
+     (--site); the ChinaX content below keeps its own teal (--accent). */
   * { box-sizing: border-box; }
-  body { margin: 0 auto; max-width: 760px; padding: 2rem 1.25rem 4rem;
-         font-family: -apple-system, "Segoe UI", "PingFang SC",
-         "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-         background: var(--bg); color: var(--fg); line-height: 1.6; }
-  header { border-bottom: 2px solid var(--accent); padding-bottom: .75rem;
-           margin-bottom: 1rem; }
-  h1 { font-size: 1.4rem; margin: 0 0 .25rem; color: var(--accent); }
-  .exp { display: inline-block; vertical-align: middle; margin-left: .5rem;
-         font-size: .68rem; font-weight: 600; letter-spacing: .05em;
-         color: #92400e; background: #fef3c7; border: 1px solid #fcd34d;
-         border-radius: 3px; padding: .05rem .4rem; text-transform: uppercase; }
-  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
-  .crumbs { display: flex; justify-content: space-between; align-items: baseline;
-            gap: 1rem; font-size: .9rem; margin: 0 0 .7rem; }
-  .crumbs a { color: var(--muted); text-decoration: none; }
-  .crumbs a:hover { color: var(--accent); }
-  .langtoggle, .themetoggle { font: inherit; color: var(--muted);
-                 background: none; border: 0; cursor: pointer; padding: 0; }
-  .themetoggle { margin-left: .9rem; }
-  .langtoggle .lt-sep { color: var(--rule); margin: 0 4px; }
+  html { scrollbar-gutter: stable; }
+  body { margin: 0; font-family: var(--sans); font-size: 15px; line-height: 1.6;
+         color: var(--ink); background: var(--bg); overflow-x: clip; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 24px 80px; }
+  /* the posts read best in a narrower column than the site's lists */
+  .xbody { max-width: 760px; }
+  /* the title must sit exactly where it does on the other pages: their
+     body line-height (1.55) and the shared view-transition name, so the
+     title and nav hold still when the reader switches pages */
+  .wrap > h1 { font-size: 27px; font-weight: 650; line-height: 1.55; margin: 0 0 2px;
+               view-transition-name: ttt-title; }
+  .wrap > h1 a { color: inherit; text-decoration: none; }
+  .wrap > h1 a:hover { color: var(--site); }
+  .issue { font: 500 15px var(--mono); color: var(--soft); }
+  /* the one loud mark: this section is an experiment */
+  .exp { font: 600 10px var(--mono); letter-spacing: .12em; text-transform: uppercase;
+         color: var(--star); border: 1px solid color-mix(in srgb, var(--star) 50%, transparent);
+         border-radius: 3px; padding: 1px 6px; margin-left: 10px; vertical-align: 2px; }
+  .topnav { position: sticky; top: 0; z-index: 30; display: flex;
+            align-items: center; gap: 22px; margin: 10px 0 8px;
+            height: 44px; font: 13.5px var(--mono); letter-spacing: .05em;
+            background: var(--bg);
+            view-transition-name: ttt-nav;
+            transition: background-color .25s ease, border-color .25s ease,
+                        font-size .2s ease; }
+  .topnav a { color: var(--site); text-decoration: none; padding-bottom: 2px;
+              border-bottom: 1px solid transparent; }
+  .topnav a:hover { border-bottom-color: var(--site); }
+  .topnav .here { color: var(--ink); border-bottom: 1px solid var(--line-2);
+                  padding-bottom: 2px; }
+  .topnav .brand { display: none; font: 700 11.5px var(--mono);
+                   letter-spacing: .22em; color: var(--site);
+                   text-transform: uppercase; margin-right: auto;
+                   white-space: nowrap; padding-bottom: 0; border-bottom: none; }
+  .topnav.stuck { font-size: 14px;
+                  background: color-mix(in srgb, var(--bg) 90%, transparent);
+                  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+                  border-bottom: 1px solid var(--line);
+                  margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+                  padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+  .topnav.stuck .brand { display: inline; animation: brandin .28s ease; }
+  @media (max-width: 560px) { .topnav.stuck .brand { display: none; } }
+  @keyframes brandin { from { opacity: 0; transform: translateY(5px); } }
+  .langtoggle, .themetoggle { font: inherit; letter-spacing: inherit;
+                 color: var(--muted); background: none; border: 0;
+                 cursor: pointer; padding: 2px 0; }
+  .langtoggle { margin-left: auto; }
+  .langtoggle .lt-sep { color: var(--line-2); margin: 0 4px; }
   :root:not([data-lang="zh"]) .langtoggle .lt-en,
-  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--fg); }
+  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--ink); }
   :root:not([data-lang="zh"]) .langtoggle:hover .lt-zh,
-  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--accent); }
-  .themetoggle:hover { color: var(--accent); }
+  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--site); }
+  .themetoggle:hover { color: var(--site); }
   .themetoggle::before { content: "◐ "; }
   .themetoggle::after { content: "light"; }
   :root[data-theme="light"] .themetoggle::after { content: "dark"; }
   :root[data-lang="zh"] .themetoggle::after { content: "浅色"; }
   :root[data-lang="zh"][data-theme="light"] .themetoggle::after { content: "深色"; }
+  @media (max-width: 700px) { .themetoggle::after { display: none; } }
+  .navlinks { display: contents; }
+  @media (max-width: 960px) {
+    .topnav { white-space: nowrap; }
+    .navlinks { display: flex; align-items: center; gap: inherit; min-width: 0;
+                padding: 4px 16px 4px 0; overflow-x: auto;
+                overscroll-behavior-x: contain; scrollbar-width: none;
+                -webkit-mask-image: linear-gradient(to left, transparent, #000 16px);
+                mask-image: linear-gradient(to left, transparent, #000 16px); }
+    .navlinks::-webkit-scrollbar { display: none; }
+  }
+  @media (max-width: 560px) { .topnav { gap: 16px; } }
+  .xnote { color: var(--muted); font-size: 12.5px; margin: 3rem 0 0; }
+  footer.site { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 14px;
+                font: 11px var(--mono); color: var(--muted); display: flex; gap: 16px;
+                flex-wrap: wrap; }
+  footer.site a { color: var(--site); text-decoration: none; }
+  footer.site a:hover { text-decoration: underline; }
+  .totop { position: fixed; right: 18px; bottom: 18px; z-index: 25;
+           width: 36px; height: 36px; font: 15px var(--mono);
+           color: var(--muted); background: var(--panel);
+           border: 1px solid var(--line-2); border-radius: 6px; cursor: pointer;
+           opacity: 0; visibility: hidden; transform: translateY(6px);
+           transition: opacity .18s ease, transform .18s ease, visibility .18s,
+                       color .15s ease, border-color .15s ease; }
+  .totop.show { opacity: 1; visibility: visible; transform: none; }
+  .totop:hover { color: var(--site); border-color: var(--site); }
+  @view-transition { navigation: auto; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  .xhead { border-bottom: 2px solid var(--accent); padding: 14px 0 .75rem;
+           margin-bottom: 1.5rem; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .sub a { color: var(--accent); text-decoration: none; }
+  .sub a:hover { text-decoration: underline; }
   .chips { margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; }
   .chip { font-size: .78rem; border: 1px solid var(--rule); border-radius: 999px;
           padding: .1rem .6rem; cursor: pointer; background: var(--chip-bg);
@@ -71,7 +166,7 @@
   h2 { font-size: .95rem; margin: 1.8rem 0 .2rem; color: var(--accent);
        border-bottom: 1px solid var(--rule); padding-bottom: .2rem; }
   ul.posts { list-style: none; margin: 0; padding: 0; }
-  ul.posts li { border-top: 1px solid #f3f4f6; padding: .5rem 0; }
+  ul.posts li { border-top: 1px solid var(--line); padding: .5rem 0; }
   ul.posts li:first-child { border-top: 0; }
   .meta { font-size: .78rem; color: var(--muted); }
   .who { color: var(--accent); font-weight: 600; text-decoration: none; }
@@ -80,6 +175,7 @@
   .reply, .mbadge { font-size: .72rem; border: 1px solid var(--rule); border-radius: 3px;
            padding: 0 .25rem; margin-left: .3rem; }
   .ptext { margin: .1rem 0 0; white-space: pre-wrap; word-break: break-word; }
+  .atitle { font-weight: 600; }
   .ptext a { color: var(--accent); font-size: .8rem; text-decoration: none;
              margin-left: .4rem; white-space: nowrap; }
   blockquote.qt { border-left: 2px solid var(--rule); margin: .3rem 0 .1rem;
@@ -91,8 +187,6 @@
          border-radius: 3px; padding: 0 .3rem; margin-left: .3rem; }
   .seg + .seg { border-left: 2px solid var(--seg-rule); margin-top: .35rem;
                 padding-left: .6rem; }
-  footer { margin-top: 3rem; border-top: 1px solid var(--rule);
-           padding-top: .75rem; color: var(--muted); font-size: .78rem; }
 </style>
 <script>
   /* pre-paint theme + language: verbatim from the digest template — same
@@ -139,20 +233,33 @@
 <body>
 
 
-<header>
-  <nav class="crumbs">
-    <span><a href="index.html">← Think Tank Tracker</a> ·
-      <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></span>
-    <span><button type="button" class="langtoggle" id="langToggle"
-      aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button><button
-      type="button" class="themetoggle" id="themeToggle" aria-label="switch color theme"></button></span>
-  </nav>
-  <h1><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2026-11<span class="exp">experimental</span></h1>
+<main class="wrap">
+
+<h1><a href="index.html">Think Tank Tracker</a></h1>
+<div class="issue"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2026-11<span class="exp">experimental</span></div>
+<div id="navSentinel"></div>
+<nav class="topnav" id="topnav">
+  <a class="brand" href="index.html">Think Tank Tracker</a>
+  <div class="navlinks">
+    <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+    <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+    <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+    <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+    <a class="here" href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
+    <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  </div>
+  <button type="button" class="langtoggle" id="langToggle"
+          aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button>
+  <button type="button" class="themetoggle" id="themeToggle"
+          aria-label="switch color theme"></button>
+</nav>
+<div class="xbody">
+<header class="xhead">
   <p class="sub"><span class="t-en">First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.</span><span class="t-zh">X 上 China watcher 们的第一手发言——英文圈的经济、产业与政治,加上中文键政圈;即时、未经编辑。</span></p>
-  <p class="sub"><span class="t-en">1845 posts · 198 threads</span><span class="t-zh">1845 条帖子 · 198 组推文串</span> ·
-    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2026-12-01 (Beijing time)</span><span class="t-zh">更新于 2026-12-01(北京时间)</span></p>
+  <p class="sub"><span class="t-en">1864 posts · 200 threads</span><span class="t-zh">1864 条帖子 · 200 组推文串</span> ·
+    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2026-12-22 (Beijing time)</span><span class="t-zh">更新于 2026-12-22(北京时间)</span> · <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></p>
   <div class="chips" id="chips">
-    <span class="chip on" data-handle=""><span class="t-en">All</span><span class="t-zh">全部</span><span class="n">1845</span></span>
+    <span class="chip on" data-handle=""><span class="t-en">All</span><span class="t-zh">全部</span><span class="n">1864</span></span>
     
     <span class="chip" data-handle="michaelxpettis">Michael Pettis<span class="n">132</span></span>
     
@@ -162,19 +269,19 @@
     
     <span class="chip zero" data-handle="ZongyuanZoeLiu">Zongyuan Zoe Liu 刘宗媛<span class="n">0</span></span>
     
-    <span class="chip" data-handle="Aligarciaherrer">Alicia García-Herrero<span class="n">36</span></span>
+    <span class="chip" data-handle="Aligarciaherrer">Alicia García-Herrero<span class="n">38</span></span>
     
     <span class="chip" data-handle="GlennLuk">Glenn Luk<span class="n">29</span></span>
     
-    <span class="chip" data-handle="kyleichan">Kyle Chan<span class="n">114</span></span>
+    <span class="chip" data-handle="kyleichan">Kyle Chan<span class="n">120</span></span>
     
-    <span class="chip" data-handle="jordanschneider">Jordan Schneider<span class="n">93</span></span>
+    <span class="chip" data-handle="jordanschneider">Jordan Schneider<span class="n">95</span></span>
     
     <span class="chip" data-handle="pstAsiatech">Paul Triolo<span class="n">321</span></span>
     
     <span class="chip" data-handle="danwwang">Dan Wang<span class="n">3</span></span>
     
-    <span class="chip" data-handle="kevinsxu">Kevin Xu<span class="n">67</span></span>
+    <span class="chip" data-handle="kevinsxu">Kevin Xu<span class="n">68</span></span>
     
     <span class="chip" data-handle="niubi">Bill Bishop 利明璋<span class="n">143</span></span>
     
@@ -192,7 +299,7 @@
     
     <span class="chip" data-handle="RushDoshi">Rush Doshi 杜如松<span class="n">49</span></span>
     
-    <span class="chip" data-handle="Lingling_Wei">Lingling Wei 魏玲灵<span class="n">17</span></span>
+    <span class="chip" data-handle="Lingling_Wei">Lingling Wei 魏玲灵<span class="n">20</span></span>
     
     <span class="chip" data-handle="AsiaLens">Demetri Sevastopulo<span class="n">65</span></span>
     
@@ -206,7 +313,7 @@
     
     <span class="chip alt" data-handle="CinnabarOcean">云青天<span class="n">6</span></span>
     
-    <span class="chip alt" data-handle="CNPoliWatch">中国人事观察<span class="n">34</span></span>
+    <span class="chip alt" data-handle="CNPoliWatch">中国人事观察<span class="n">38</span></span>
     
     <span class="chip alt" data-handle="FollowCnRules">中规中矩<span class="n">14</span></span>
     
@@ -216,7 +323,7 @@
     
     <span class="chip alt" data-handle="JosephWen___">Joseph.W 約瑟<span class="n">22</span></span>
     
-    <span class="chip alt" data-handle="MacroMargin">宏观边际<span class="n">54</span></span>
+    <span class="chip alt" data-handle="MacroMargin">宏观边际<span class="n">55</span></span>
     
     <span class="chip alt" data-handle="MaoViews">MaoViews<span class="n">3</span></span>
     
@@ -229,6 +336,15 @@
 <section class="day">
   <h2><span class="t-en">Tuesday, December 1</span><span class="t-zh">12月1日 星期二</span></h2>
   <ul class="posts">
+    
+    <li data-handle="Lingling_Wei">
+      <div class="meta"><span>07:39</span> ·
+        <a class="who" href="https://x.com/Lingling_Wei" target="_blank"
+           rel="noopener">@Lingling_Wei</a> <span class="cn">Lingling Wei 魏玲灵</span></div>
+      
+      <div class="ptext seg">The Trump administration issued an unusually blunt warning Monday that American businesses and individuals with commercial ties to China face heightened legal, regulatory and operational risks as Beijing has taken steps this year to “weaponize” trade laws and exports. @jamestareddy https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?st=QGY1wN<a href="https://x.com/Lingling_Wei/status/2127548179935633489" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
     
     <li data-handle="pstAsiatech">
       <div class="meta"><span>07:27</span> ·
@@ -286,6 +402,31 @@ The regulatory capture could not be more obvious, as is the gap between Dario’
       
     </li>
     
+    <li data-handle="kevinsxu">
+      <div class="meta"><span>06:29</span> ·
+        <a class="who" href="https://x.com/kevinsxu" target="_blank"
+           rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
+      
+      <div class="ptext seg">As I was saying... 
+
+https://x.com/kevinsxu/status/2125701865681965115?a=6bz-CI8gEsnbig6o71U&amp;s=46<a href="https://x.com/kevinsxu/status/2127530509161185533" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/Jessicalessin/status/2127461403187724604" target="_blank" rel="noopener">@Jessicalessin</a>Exclusive: Rental rates for Nvidia chips have dropped 20% or more in recent weeks.
+
+The latest in our coverage on major demand questions hanging over AI.
+
+https://www.theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide?rc=hwneun</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>05:49</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">too funny<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/jordanschneider/status/2127520522938523696" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
     <li data-handle="vshih2">
       <div class="meta"><span>05:15</span> ·
         <a class="who" href="https://x.com/vshih2" target="_blank"
@@ -293,6 +434,18 @@ The regulatory capture could not be more obvious, as is the gap between Dario’
       
       <div class="ptext seg">That is unusual. This perhaps reflects the leadership’s respect for peers who avoid making “傻” （dumb) decisions<a href="https://x.com/vshih2/status/2127511968244519075" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
         <blockquote class="qt"><a href="https://x.com/JohnDelury/status/2127217057276006424" target="_blank" rel="noopener">@JohnDelury</a>Kim Jong Un didn&#39;t make Shenzhen APEC, but heads to Beijing today... that makes an annual Xi-Kim meeting three years in a row (Beijing V-Day Parade Sep &#39;25; Xi state visit to Pyongyang Jun &#39;26) &amp; Kim&#39;s 3rd China trip in just over a year (Dandong bridge visit in Oct)</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="jordanschneider">
+      <div class="meta"><span>04:11</span> ·
+        <a class="who" href="https://x.com/jordanschneider" target="_blank"
+           rel="noopener">@jordanschneider</a> <span class="cn">Jordan Schneider</span></div>
+      
+      <div class="ptext seg">how do you get to the top of china&#39;s political ladder?
+have no rugs<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/jordanschneider/status/2127495815757263153" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/simonluosa/status/2127296569955528890" target="_blank" rel="noopener">@simonluosa</a>1993 年彭丽媛家中接受采访
+习主席抱着孩子出镜...</blockquote></div>
       
     </li>
     
@@ -313,6 +466,20 @@ The distribution of corporate preferences is not purely an abstraction. It is vi
 
 Put simply, there is not only a reason we got here in the past. There is a reason we are still here now.<a href="https://x.com/RushDoshi/status/2127476010434039850" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
         <blockquote class="qt"><a href="https://x.com/MarkZJia/status/2127468581159850288" target="_blank" rel="noopener">@MarkZJia</a>Great points from Rush. I think it&#39;s important to note that survivorship bias can cut the other direction as well. China&#39;s rise has helped to create corporate constituencies--rare earths producers, domestic semiconductor firms, defense companies--that are invested in domestic capacity and longer time horizon planning. Many are now entrenched stakeholders re: recently enacted industrial policies, and are reliably invested in the maintenance of those policies. If the distribution of corporate preferences was more assymmetrical as a historical matter, they seem to me a little more evenly distributed today.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>02:52</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">BYD is negotiating the acquisition of a former Mercedes plant in France to make EVs in Europe.
+
+France wants BYD to retain 900 current workers and is pushing for local suppliers. 
+
+There’s land next to the plant in case BYD wants to expand. Targeting 140,000 vehicle capacity.<a href="https://x.com/kyleichan/status/2127475887818096644" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/Reuters/status/2127377138437243010" target="_blank" rel="noopener">@Reuters</a>How China&#39;s BYD laid groundwork for first European car plant deal https://reut.rs/4lllnfq</blockquote></div>
       
     </li>
     
@@ -366,6 +533,58 @@ In this plot, they were aided by a second angle of vulnerability. Jensen didn’
 Conformist board members like this act like sleeper cells. They are often useless or inactive in peacetime scenarios. Then they activate in response to press or state pressure. In this case, they then got beaten back just as quickly by the reversal of the state’s position.
 
 Anyway, Dorsey needed Elon to come in with his enormous new resources to sweep the board clean. Today, it’s quite possible that Jensen, as the survivor of this character assassination, will similarly figure out a way to fire this incompetent board and assert proper founder control — as is a best practice in the modern era.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>02:22</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="ptext seg">China’s new export controls on robotics target:
+- Legged and wheeled-legged robots above performance thresholds for speed, payload, range, thermal tolerance, etc. 
+- Integrated joints above a certain level of torque
+- Software: operating systems, data collection and training systems for all legged robots
+-Components: robotic arms, dexterous hands, multimodal sensors, sensor fusion, motion control tech, navigation, swarm tech<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2127468278641729929" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+      <div class="ptext seg">Useful commentary: https://x.com/mikekalilmfg/status/2127414140486504675?a=Dnfg7WxPayU64QACqsw&amp;s=46<a href="https://x.com/kyleichan/status/2127468514651017296" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/mikekalilmfg/status/2127414140486504675" target="_blank" rel="noopener">@mikekalilmfg</a>China’s new robot export controls could slow Western research and development into dexterous manipulation.
+
+Starting Dec. 29, 2026, the Chinese government will require licensing for exports of advanced legged and wheeled robots and key components like ultra-strong joints, multi-fingered hands, and AI navigation software. 
+
+China’s Ministry of Commerce (MOFCOM) says the new rules are to prevent heavy, rugged and fast-moving machines that could be adapted for military use to get into the wrong hands.  
+
+Popular models like Unitree’s G1 humanoid robot and Go2 quadruped are likely not affected unless they’re higher-end configurations. Industrial builds like the H2-X humanoid and B2 robotic dog would require licensing. 
+
+For dexterous end effectors, the impact is more subtle but could be as consequential. 
+
+Finished robotic hands aren’t outright banned from export, but companies like Linkerbot, Inspire Robots, BrainCo, Unitree, Wuji Tech and others can no longer share CAD designs, tendon-driven architectures, or co-develop hands with foreign entities.
+
+So Genesis AI’s collaboration with Wuji Tech would face red tape. Meta will need approval to continue working with Fourier. It could really be a headache for BrainCo, which operates out of Hangzhou and Somerville (near Boston). 
+
+Research labs can still buy the hardware but they lose access to the low-level software, raw tactile sensor data, and custom design files needed to push dexterous AI research forward. 
+
+Even if authorization is granted in most cases, it still creates a lot of red tape. China owns 97 percent of the market. Most, if not all, of the non-Chinese alternatives rely on Chinese parts that could be impacted.</blockquote></div>
+      
+      <div class="ptext seg">Original announcement and MOFCOM explanation plus English translations available here: https://www.chinadocs.org<a href="https://x.com/kyleichan/status/2127469154307559741" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>02:09</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">China just announced new export controls on certain legged robots and robotics technology, citing potential military use.
+
+MOFCOM explanation:
+“In accordance with the Export Control Law of the People&#39;s Republic of China and other relevant laws and regulations, on November 30 the Ministry of Commerce, together with relevant departments, issued an announcement imposing export controls on certain legged robot-related items. The measures will formally enter into force on December 29. We have previously notified the relevant countries and regions that have established export control dialogue mechanisms with China.
+
+The items covered by these measures can be used in military applications such as reconnaissance and explosive ordnance disposal and have clear dual-use civilian and military characteristics. China&#39;s imposition of export controls on these items in accordance with laws and regulations is consistent with common international practice and is intended to safeguard national security and interests and fulfill international obligations, including nonproliferation obligations. At the same time, China is committed to safeguarding the security and stability of global industrial and supply chains. China will review relevant export license applications in accordance with laws and regulations and approve applications that meet the applicable requirements.
+
+China is willing to use bilateral export control dialogue and exchange mechanisms to communicate and engage in dialogue with relevant parties on export control policies and practices, further conscientiously fulfill international obligations, including nonproliferation obligations, and actively promote and facilitate compliant trade.”
+
+Source: https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2127464983089099117" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -614,6 +833,17 @@ https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05
       
     </li>
     
+    <li data-handle="Aligarciaherrer">
+      <div class="meta"><span>22:09</span> ·
+        <a class="who" href="https://x.com/Aligarciaherrer" target="_blank"
+           rel="noopener">@Aligarciaherrer</a> <span class="cn">Alicia García-Herrero</span></div>
+      
+      <div class="ptext seg">Some thoughts for @CNBC : “#Chinese firms now export intermediate goods to the rest of #Asia and reach the #US indirectly. Economies with more Chinese inputs may face higher tariff risks.&#34;
+
+https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html<a href="https://x.com/Aligarciaherrer/status/2127404742305513594" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
     <li data-handle="pstAsiatech">
       <div class="meta"><span>21:46</span> ·
         <a class="who" href="https://x.com/pstAsiatech" target="_blank"
@@ -669,6 +899,19 @@ https://darioamodei.com/post/we-must-pace-the-frontier-part-2</blockquote></div>
       
     </li>
     
+    <li data-handle="kyleichan">
+      <div class="meta"><span>20:39</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="ptext seg">Does China have a compute deficit or surplus?
+
+Actually China has a compute mismatch with three variations:<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2127382053985653066" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/yicaichina/status/2127017332610306267" target="_blank" rel="noopener">@yicaichina</a>China Needs to Make Better Use of Computing Power as Resources Are Mismatched, Experts Say
+https://buff.ly/v5KLmqH</blockquote></div>
+      
+    </li>
+    
     <li data-handle="Brad_Setser">
       <div class="meta"><span>20:38</span> ·
         <a class="who" href="https://x.com/Brad_Setser" target="_blank"
@@ -688,6 +931,70 @@ https://darioamodei.com/post/we-must-pace-the-frontier-part-2</blockquote></div>
 5/5
 
 https://podcasts.apple.com/gb/podcast/is-the-next-china-shock-a-bigger-threat-to-europe-than-trump/id1665265193?i=1000804378347<a href="https://x.com/Brad_Setser/status/2127382791394611641" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="Lingling_Wei">
+      <div class="meta"><span>20:21</span> ·
+        <a class="who" href="https://x.com/Lingling_Wei" target="_blank"
+           rel="noopener">@Lingling_Wei</a> <span class="cn">Lingling Wei 魏玲灵</span></div>
+      
+      <div class="ptext seg">From the outside, Xi Jinping has never looked more powerful. He hosted Trump and 20 other Asia-Pacific leaders in Shenzhen, sat at the center of a trilateral summit with Trump and Putin, and projected an image of a rising China confident in its place on the world stage.
+
+But inside China, the picture is quite different. The officials who are supposed to execute Xi&#39;s agenda are paralyzed by fear. Personnel decisions have stalled. Economic problems go unaddressed. And even after the biggest single-day stock rally in over two years, the market remains deep in bear territory.
+
+In my latest story for @WSJ, I look at how Xi&#39;s unprecedented consolidation of power -- including the purge of four members of his hand-picked Politburo in less than two years -- has produced a government where few dares act without explicit direction from the top.
+
+ https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d?st=a4N9X2 via @WSJ<a href="https://x.com/Lingling_Wei/status/2127377379043479805" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="CNPoliWatch">
+      <div class="meta"><span>19:46</span> ·
+        <a class="who alt" href="https://x.com/CNPoliWatch" target="_blank"
+           rel="noopener">@CNPoliWatch</a> <span class="cn">中国人事观察</span></div>
+      
+      <div class="ptext seg">曹志强（1975.07）是新一届广西党委常委中唯一的“75后”。他和新任内蒙古党委常委唐毅为并列第12个“75后”省级党委常委。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2127368685887074759" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/cnpoliwatch/status/2032588245461090714" target="_blank" rel="noopener">@cnpoliwatch</a>3月13日，广西壮族自治区政府与中国五矿集团签署战略合作协议。自治区政府主席韦韬（1970.04）出席，自治区政府副主席曹志强（1975.07）代表广西签约。</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="CNPoliWatch">
+      <div class="meta"><span>19:26</span> ·
+        <a class="who alt" href="https://x.com/CNPoliWatch" target="_blank"
+           rel="noopener">@CNPoliWatch</a> <span class="cn">中国人事观察</span></div>
+      
+      <div class="ptext seg">杜尚泽（1981.10）出席了11月30日的全国法治宣传教育大会。她的后面是共青团中央书记处书记王艺（1980.05）。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2127363625614823714" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/cnpoliwatch/status/2094426365357371590" target="_blank" rel="noopener">@cnpoliwatch</a>首位“80后”副部级产生。
+
+2026年8月31日，人民日报社官网显示，杜尚泽（1981.10）已任人民日报社副总编辑，晋升副部级。</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="CNPoliWatch">
+      <div class="meta"><span>19:21</span> ·
+        <a class="who alt" href="https://x.com/CNPoliWatch" target="_blank"
+           rel="noopener">@CNPoliWatch</a> <span class="cn">中国人事观察</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="ptext seg">唐毅（1975.02）是新一届内蒙古党委常委中唯一的“75后”。他和新任广西党委常委曹志强为并列第12个“75后”省级党委常委。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2127362380875121102" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/cnpoliwatch/status/1948334786969555114" target="_blank" rel="noopener">@cnpoliwatch</a>7月24日，内蒙古十四届人大常委会第十八次会议闭幕。唐毅（1975.2）任内蒙古自治区政府副主席。
+
+孙绍骋向唐毅颁发任命书。新任职人员向宪法宣誓，唐毅领誓并作表态发言。
+
+唐毅是第15个“75后”副部。
+
+五年前的今天，张文兵（1971.11）任湖北省副省长。他是第44个“70后”副部。</blockquote></div>
+      
+      <div class="ptext seg">时隔一天，换届后年龄最大的省级党委常委会的纪录，再次被打破。
+
+11月30日的新一届内蒙古党委常委会，平均年龄为57.28岁。这打破了11月29日的新一届云南省委常委会的57.13岁的纪录。
+
+已经完成换届的12个省级党委常委会中，已经有三个平均年龄超过了57岁：河北、云南、内蒙古。而2021-2022年省级党委换届时，没有一个平均年龄超过57岁。
+https://x.com/cnpoliwatch/status/2127012826073968940<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/cnpoliwatch/status/2127362384201204131" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
+        <blockquote class="qt"><a href="https://x.com/cnpoliwatch/status/2127012826073968940" target="_blank" rel="noopener">@cnpoliwatch</a>2021-2022年的省级党委换届，全部31个省级党委常委会的平均年龄都在57岁以下，并且只有河南在56.5-57.0岁这个区间里面。
+
+2026-2027年的省级党委换届，预计将要比上一轮换届明显老化。
+https://x.com/cnpoliwatch/status/2112117049199939701</blockquote></div>
       
     </li>
     
@@ -810,6 +1117,17 @@ What worries me more is that much of Spain’s growth in recent years has been d
 https://www.sankei.com/article/20261129-UBGVDVS575IWVGM2HL74GSIDFI/
 
 言論統制が厳しい中国共産党政権の内部でいま何が起きているのか。そして、これからの中国はどこへ向かおうとしているのか。</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="Aligarciaherrer">
+      <div class="meta"><span>11:53</span> ·
+        <a class="who" href="https://x.com/Aligarciaherrer" target="_blank"
+           rel="noopener">@Aligarciaherrer</a> <span class="cn">Alicia García-Herrero</span></div>
+      
+      <div class="ptext seg">Here is my TV interview with @Bloomberg News (11:14): &#34;#Vietnam as particularly exposed to tariffs given its role as the region’s largest transshipment and re-export hub, while warning that restrictions on major Chinese #AI companies’ remote access to computing capacity would probably pose a greater shock than tariffs for #Singapore and #Malaysia. Companies had taken measures to reduce their reliance on third countries for exports to the US, although European trade measures would still encourage production in Vietnam.  Southeast Asia’s #datacentre investment growth to slow, noting that the absence of US financing for data centres with substantial Chinese ownership makes it easier for Washington to restrict GPU exports. Malaysia, Singapore and Thailand to help existing projects secure new tenants without generating new investment, warning of a significant economic shock for some Southeast Asian economies and highlighting the substantial scale of Malaysia’s data centre investment.&#34;
+
+https://www.youtube.com/watch?v=fS1s9uHbnVs&amp;list=PLGaYlBJIOoa8zJLXejV8ZIXJydxAMu-kW&amp;index=1<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Aligarciaherrer/status/2127249705340137640" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -998,6 +1316,28 @@ https://youtu.be/ZzzYtJT7ILI</blockquote></div>
 林培瑞：同样是好奇心与创造力，82岁最快乐的时刻仍是坐在电脑前研究新问题、写下创意。
 秦晖：心里觉得还有很多该做的事，便“不知老之将至”，无关悲观乐观，只管去砌自己的一砖一瓦。
 吴国光：三件事：睡好觉（每天8—9小时）、每天留出时间独处、在喧嚣浮躁的世界里让自己静下来。</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="MacroMargin">
+      <div class="meta"><span>10:47</span> ·
+        <a class="who alt" href="https://x.com/MacroMargin" target="_blank"
+           rel="noopener">@MacroMargin</a> <span class="cn">宏观边际</span></div>
+      
+      <div class="ptext seg">马上12月了，又到政策躁动期，预计下下周集中召开政治局会议和经济工作会议的可能性较大，周末最新一期周报照例做了深度前瞻（超1.4万字），这些年的预判准确度，还是有目共睹的。
+接下来一两个月是政策高峰期，还有很多大量经济部委的年度工作会议，照例也会持续跟踪分析
+https://ocmacro.com<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/MacroMargin/status/2127232986328568141" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      
+    </li>
+    
+    <li data-handle="Lingling_Wei">
+      <div class="meta"><span>10:20</span> ·
+        <a class="who" href="https://x.com/Lingling_Wei" target="_blank"
+           rel="noopener">@Lingling_Wei</a> <span class="cn">Lingling Wei 魏玲灵</span></div>
+      
+      <div class="ptext seg">Xi has amassed more personal power than any Chinese leader since Mao Zedong, elevating him to among the most formidable leaders on the world stage. But the purges that has solidified Xi’s grip—and struck so much fear into the Chinese government that key parts of it have become reluctant to act. “The fear is unmistakable.”
+
+https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d?st=GAtJe9<a href="https://x.com/Lingling_Wei/status/2127226321176563909" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -4038,7 +4378,7 @@ The level of the immediate expert punditry on this issue may be the worst of all
            rel="noopener">@Guoguang_Wu</a> <span class="cn">吴国光</span></div>
       
       <div class="ptext seg">面对如此时代，也只能幽默了🥴好在所处之地，还容得咱幽默😛<a href="https://x.com/guoguang_wu/status/2125433371589595541" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/mingchao990816/status/2125191800386469997" target="_blank" rel="noopener">@mingchao990816</a>@guoguang_wu 吴先生幽默了</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/Luis_Aitheworld/status/2125191800386469997" target="_blank" rel="noopener">@Luis_Aitheworld</a>@guoguang_wu 吴先生幽默了</blockquote></div>
       
     </li>
     
@@ -5329,7 +5669,8 @@ so the &#34;senior levels&#34; included the president himself<a href="https://x.
       <div class="ptext seg">&#34;...there is a path for [Jensen] to return to NVIDIA as CEO again.&#34;
 
 Wrote this a mere 10 days ago.<a href="https://x.com/kevinsxu/status/2124875562506154489" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2121344899408679373" target="_blank" rel="noopener">@kevinsxu</a>https://x.com/i/article/2121343732637118464</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2121344899408679373" target="_blank" rel="noopener">@kevinsxu</a><span class="atitle">So What&#39;s Next With…</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+There are decades where nothing happens. And then there are weeks where decades happen. It’s safe to say that during the last two weeks, decades worth of events happened. When I published my quarter…</blockquote></div>
       
     </li>
     
@@ -12119,7 +12460,8 @@ Follow me at https://Instagram.com/asialens.demetri<span class="mbadge"><span cl
 - and not one, but two Munger quotes
 
 A quick fire round type post from me on the last two weeks, where decades happened...👇<a href="https://x.com/kevinsxu/status/2121346984477126878" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2121344899408679373" target="_blank" rel="noopener">@kevinsxu</a>https://x.com/i/article/2121343732637118464</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/kevinsxu/status/2121344899408679373" target="_blank" rel="noopener">@kevinsxu</a><span class="atitle">So What&#39;s Next With…</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+There are decades where nothing happens. And then there are weeks where decades happen. It’s safe to say that during the last two weeks, decades worth of events happened. When I published my quarter…</blockquote></div>
       
     </li>
     
@@ -12128,7 +12470,8 @@ A quick fire round type post from me on the last two weeks, where decades happen
         <a class="who" href="https://x.com/kevinsxu" target="_blank"
            rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
       
-      <div class="ptext seg">https://x.com/i/article/2121343732637118464<a href="https://x.com/kevinsxu/status/2121344899408679373" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+      <div class="ptext seg"><span class="atitle">So What&#39;s Next With…</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+There are decades where nothing happens. And then there are weeks where decades happen. It’s safe to say that during the last two weeks, decades worth of events happened. When I published my quarter…<a href="https://x.com/kevinsxu/status/2121344899408679373" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
       
     </li>
     
@@ -15923,7 +16266,8 @@ $AMD $ARM $NVDA</blockquote></div>
            rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
       
       <div class="ptext seg">👇👇👇<a href="https://x.com/pstAsiatech/status/2119793401050681344" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/DeepSeekHarness/status/2119431663642153128" target="_blank" rel="noopener">@DeepSeekHarness</a>https://x.com/i/article/2118260976965517312</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/DeepSeekHarness/status/2119431663642153128" target="_blank" rel="noopener">@DeepSeekHarness</a><span class="atitle">Growing Together with Our Plugin Community</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+Since DeepSeek Harness launched, more and more people have been working and exploring in it, and more and more developers have been extending what it can do through plugins. Today we&#39;d like to share…</blockquote></div>
       
     </li>
     
@@ -16189,7 +16533,8 @@ Local media reports that the government asked Taiwan to change the name of the d
            rel="noopener">@MacroMargin</a> <span class="cn">宏观边际</span><span class="reply"><span class="t-en">reply</span><span class="t-zh">回复</span></span></div>
       
       <div class="ptext seg">一篇Alex的相关分析https://x.com/Alex_perception/status/2119257756121387362?a=8LXkHTGSUBQvBPJ38SI&amp;s=20<a href="https://x.com/MacroMargin/status/2119752226243768680" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a>
-        <blockquote class="qt"><a href="https://x.com/Alex_perception/status/2119257756121387362" target="_blank" rel="noopener">@Alex_perception</a>https://x.com/i/article/2119256397301071872</blockquote></div>
+        <blockquote class="qt"><a href="https://x.com/Alex_perception/status/2119257756121387362" target="_blank" rel="noopener">@Alex_perception</a><span class="atitle">10月生猪数据——短期供应依旧过剩严重</span><span class="mbadge"><span class="t-en">article</span><span class="t-zh">文章</span></span>
+作者：Alex_感知   油管：感知…</blockquote></div>
       
     </li>
     
@@ -22100,9 +22445,59 @@ The article also cites Özil&#39;s abandonment by Arsenal as a &#34;cautionary t
 </section>
 
 
-<footer>
-  <span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span>
+<p class="xnote"><span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span></p>
+</div>
+
+<footer class="site">
+  <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+  <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+  <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+  <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+  <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  <a href="feed.xml"><span class="t-en">feed</span><span class="t-zh">订阅</span></a>
 </footer>
+<button type="button" class="totop" id="toTop" aria-label="back to top / 返回顶部">↑</button>
+<script>
+  (function () {
+    // condense the title nav into a pinned bar once it reaches the top
+    var nav = document.getElementById("topnav");
+    var sentinel = document.getElementById("navSentinel");
+    if (nav && sentinel && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        nav.classList.toggle("stuck", !entries[0].isIntersecting);
+      }).observe(sentinel);
+    }
+    // narrow screens: keep the current item in view in the scrolling strip,
+    // on load and after a language switch changes the label widths
+    var links = nav && nav.querySelector(".navlinks");
+    var here = links && links.querySelector(".here");
+    function showHere() {
+      if (here && links.scrollWidth > links.clientWidth)
+        links.scrollLeft = here.offsetLeft - links.offsetLeft
+          - (links.clientWidth - here.offsetWidth) / 2;
+    }
+    showHere();
+    var langBtn = document.getElementById("langToggle");
+    if (langBtn) langBtn.addEventListener("click", function () {
+      requestAnimationFrame(showHere);
+    });
+    // back to top: rides in once the reader is a screen down
+    var top = document.getElementById("toTop");
+    if (top) {
+      var tick = false;
+      var sync = function () { top.classList.toggle("show", scrollY > 600); tick = false; };
+      addEventListener("scroll", function () {
+        if (!tick) { tick = true; requestAnimationFrame(sync); }
+      }, { passive: true });
+      sync();
+      top.addEventListener("click", function () {
+        scrollTo({ top: 0, behavior:
+          matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      });
+    }
+  })();
+</script>
+</main>
 
 <script>
   (function () {
