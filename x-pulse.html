@@ -213,16 +213,16 @@
   .more a:hover { text-decoration: underline; }
   /* --- post folding, shared by the ChinaX pages --------------------------
      A long post shows its first four lines, a quote its first two, and a
-     thread its first post. The script in _x_fold.html.j2 adds .foldable to
-     the lists (so nothing is cut without it) and .folded to each post that
-     hides something, which gets the site's ▸ control. The whole post minus
-     links opens it, as on the all-items rows; ephemeral, no storage. */
-  .foldable li:not(.open) .ptext { display: -webkit-box; -webkit-box-orient: vertical;
-                                   -webkit-line-clamp: 4; overflow: hidden; }
-  .foldable li:not(.open) blockquote.qt { display: -webkit-box; -webkit-box-orient: vertical;
-                                          -webkit-line-clamp: 2; overflow: hidden; }
-  .foldable li:not(.open) .seg + .seg { display: none; }
-  .foldable li { scroll-margin-top: 56px; }   /* clear the sticky nav */
+     thread its first post. The script in _x_fold.html.j2 gives each post it
+     has measured .clamp (so nothing it has not seen is ever cut), and .folded
+     to each that hides something, which gets the site's ▸ control. The whole
+     post minus links opens it, as on the all-items rows; ephemeral. */
+  li.clamp:not(.open) .ptext { display: -webkit-box; -webkit-box-orient: vertical;
+                               -webkit-line-clamp: 4; overflow: hidden; }
+  li.clamp:not(.open) blockquote.qt { display: -webkit-box; -webkit-box-orient: vertical;
+                                      -webkit-line-clamp: 2; overflow: hidden; }
+  li.clamp:not(.open) .seg + .seg { display: none; }
+  li.clamp { scroll-margin-top: 56px; }   /* clear the sticky nav */
   .fold { display: block; font: 11px var(--mono); color: var(--muted); background: none;
           border: 0; padding: 0; margin-top: .25rem; cursor: pointer; }
   .fold:hover { color: var(--accent); }
@@ -1740,29 +1740,28 @@ Driven 里还有很多用户分享出来的看板，宏观研究、行业分析�
 </main>
 <template id="foldBtn"><button class="fold" type="button" aria-expanded="false"><span class="lc"><span class="t-en">more</span><span class="t-zh">展开</span></span><span class="lo"><span class="t-en">less</span><span class="t-zh">收起</span></span></button></template>
 <script>
-  /* post folding (styles in _x_fold.css.j2): clamp, then give the ▸ control
-     only to the posts the clamp actually cut or that hold more of a thread.
-     Measured on load and again on resize; hidden posts keep their state. */
+  /* post folding (styles in _x_fold.css.j2): clamp each visible post, then
+     give the ▸ control only to those the clamp cut or that hold more of a
+     thread. Runs on load, on resize, and as window.xFold() whenever a page
+     shows posts it had hidden or fetched; a post never shown stays whole. */
   (function () {
-    var lists = document.querySelectorAll("ul.posts");
     var tpl = document.getElementById("foldBtn");
-    lists.forEach(function (ul) { ul.classList.add("foldable"); });
     function cut(el) { return el.scrollHeight > el.clientHeight + 1; }
     function measure() {
-      lists.forEach(function (ul) {
-        Array.prototype.forEach.call(ul.children, function (li) {
-          if (li.classList.contains("open") || !li.offsetParent) return;
-          var more = li.querySelectorAll(".seg").length > 1;
-          li.querySelectorAll(".ptext, blockquote.qt").forEach(function (el) {
-            if (el.offsetParent && cut(el)) more = true;
-          });
-          var btn = li.querySelector(".fold");
-          li.classList.toggle("folded", more);
-          if (more && !btn) li.appendChild(tpl.content.cloneNode(true));
-          if (!more && btn) btn.remove();
+      document.querySelectorAll("ul.posts > li").forEach(function (li) {
+        if (li.classList.contains("open") || !li.offsetParent) return;
+        li.classList.add("clamp");
+        var more = li.querySelectorAll(".seg").length > 1;
+        li.querySelectorAll(".ptext, blockquote.qt").forEach(function (el) {
+          if (el.offsetParent && cut(el)) more = true;
         });
+        var btn = li.querySelector(".fold");
+        li.classList.toggle("folded", more);
+        if (more && !btn) li.appendChild(tpl.content.cloneNode(true));
+        if (!more && btn) btn.remove();
       });
     }
+    window.xFold = measure;
     measure();
     window.addEventListener("load", measure);
     var timer;
