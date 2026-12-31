@@ -6,7 +6,528 @@
   <link href="https://thinktanktracker.github.io/" />
   <link rel="self" type="application/atom+xml" href="https://thinktanktracker.github.io/feed.xml" />
   <icon>https://thinktanktracker.github.io/apple-touch-icon.png</icon>
-  <updated>2026-12-30T12:23:50Z</updated>
+  <updated>2026-12-31T12:18:00Z</updated>
+  <entry>
+    <title>Imagining Other Russias — Foreign Affairs</title>
+    <link href="https://www.foreignaffairs.com/russia/imagining-other-russias" />
+    <id>tag:thinktanktracker.github.io,2026:cb7450715b6f1774</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Greg Yudin</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="europe" />
+    <category term="sanctions" />
+    <summary>Greg Yudin argues that Western sanctions and other efforts to raise the costs of the war in Ukraine have failed to make Russian President Vladimir Putin change course. Many Russians are unhappy about the war, and Yudin asks how that discontent might become political engagement.</summary>
+  </entry>
+  <entry>
+    <title>The Most Notable Obituaries of 2026 — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/31/obituary-notable-deaths-khamenei-habermas-mueller-greenspan-caine" />
+    <id>tag:thinktanktracker.github.io,2026:6eb25e2804d903d7</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Nick Danforth</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="other" />
+    <summary>Nick Danforth selects five notable obituaries from 2026 and reflects on which lives receive attention in a foreign policy publication. The roundup includes Barbara Slavin’s account of Iranian Supreme Leader Ali Khamenei’s political career following his death at the start of the Iran war.</summary>
+  </entry>
+  <entry>
+    <title>Elections to Watch in 2027 — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/31/top-world-elections-2027-france-argentina-nigeria-italy-el-salvador-kenya" />
+    <id>tag:thinktanktracker.github.io,2026:d7ef52831d81d398</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Allison Meakem</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="us-politics" />
+    <summary>Allison Meakem previews elections to watch in 2027, including those in Argentina and France. She also examines how President Donald Trump’s foreign policy could influence elections abroad as Democrats take control of both chambers of the U.S. Congress.</summary>
+  </entry>
+  <entry>
+    <title>Skills are not enough: Learning with girls to advance agency in marginalized contexts — Brookings</title>
+    <link href="https://www.brookings.edu/articles/skills-are-not-enough-girls-agency-marginalized-contexts" />
+    <id>tag:thinktanktracker.github.io,2026:9fb7643699c0ae91</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Jennifer L. O’Donoghue</name>
+    </author>
+    <author>
+      <name>Paola González-Rubio Novoa</name>
+    </author>
+    <author>
+      <name>Joyce Kinyanjui</name>
+    </author>
+    <author>
+      <name>Samaya Mansour</name>
+    </author>
+    <author>
+      <name>Nasrin Siddiqa</name>
+    </author>
+    <category term="development" />
+    <category term="labor" />
+    <summary>Research with more than 500 girls in seven settings found that skills helped girls act on their decisions only when they also had supportive relationships and opportunities. Girls identified poverty as the greatest barrier across all settings. The report offers five recommendations for people designing programs and for funders.</summary>
+  </entry>
+  <entry>
+    <title>A tale of two countries — Brookings</title>
+    <link href="https://www.brookings.edu/articles/a-tale-of-two-countries" />
+    <id>tag:thinktanktracker.github.io,2026:d999df1de2c36d92</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Kenneth Rogoff</name>
+    </author>
+    <author>
+      <name>Yuanchen Yang</name>
+    </author>
+    <author>
+      <name>Anil Kashyap</name>
+    </author>
+    <author>
+      <name>Amir Kermani</name>
+    </author>
+    <category term="china" />
+    <category term="finance" />
+    <category term="emerging-markets" />
+    <summary>Kenneth Rogoff and Yuanchen Yang compare China’s ongoing property market adjustment with Japan’s real estate crisis in the 1990s. The published paper includes an appendix, and the authors provide replication files for the analysis.</summary>
+  </entry>
+  <entry>
+    <title>The payment system puts a floor on the Fed’s balance sheet — Brookings</title>
+    <link href="https://www.brookings.edu/articles/the-payment-system-puts-a-floor-on-the-feds-balance-sheet" />
+    <id>tag:thinktanktracker.github.io,2026:73a3c23982052c72</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Darrell Duffie</name>
+    </author>
+    <author>
+      <name>Wenxin Du</name>
+    </author>
+    <author>
+      <name>Ricardo Reis</name>
+    </author>
+    <category term="monetary" />
+    <category term="finance" />
+    <summary>Darrell Duffie examines why the Federal Reserve’s balance sheet has grown and considers ways to reduce its holdings. The paper argues that the needs of the payment system place a lower bound on how far the balance sheet can shrink.</summary>
+  </entry>
+  <entry>
+    <title>Has the United States bent the health care cost curve? — Brookings</title>
+    <link href="https://www.brookings.edu/articles/has-the-united-states-bent-the-health-care-cost-curve" />
+    <id>tag:thinktanktracker.github.io,2026:06d53a4b6da39456</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>David M. Cutler</name>
+    </author>
+    <author>
+      <name>Lev Klarnet</name>
+    </author>
+    <author>
+      <name>Amy Finkelstein</name>
+    </author>
+    <author>
+      <name>Jonathan Skinner</name>
+    </author>
+    <category term="fiscal" />
+    <category term="other" />
+    <summary>A paper in the spring 2026 edition of Brookings Papers on Economic Activity asks whether the United States has slowed the growth of health care costs. The publication page provides the final paper, replication files, and a summary of the discussion.</summary>
+  </entry>
+  <entry>
+    <title>Trump’s Strike on Cuba: Impeachable? — AEI</title>
+    <link href="https://www.aei.org/social-cultural-and-constitutional-studies/trumps-strike-on-cuba-impeachable" />
+    <id>tag:thinktanktracker.github.io,2026:edc0e5b7c033dfd6</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Gary J. Schmitt</name>
+    </author>
+    <category term="us-politics" />
+    <category term="security" />
+    <summary>Gary J. Schmitt examines whether President Donald Trump’s military strike on Cuba could be grounds for impeachment, including whether notifying lawmakers after the attack complied with the War Powers Resolution. He calls the notification issue a weak basis for impeachment given the history of presidents questioning the resolution’s constitutionality.</summary>
+  </entry>
+  <entry>
+    <title>Today’s Social Security Retirees Collect Benefits for Eight Years Longer than the First Beneficiaries Did — Cato Institute</title>
+    <link href="https://www.cato.org/blog/social-securitys-retirement-age-reaches-67-it-should-rise-further" />
+    <id>tag:thinktanktracker.github.io,2026:fbf4f356a19114f4</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Romina Boccia</name>
+    </author>
+    <author>
+      <name>Ivane Nachkebia</name>
+    </author>
+    <category term="fiscal" />
+    <category term="labor" />
+    <summary>Romina Boccia and Ivane Nachkebia say today’s U.S. Social Security retirees collect benefits for eight years longer than the program’s first beneficiaries did. They propose gradually raising the full retirement age to 70 and tying subsequent increases to gains in life expectancy.</summary>
+  </entry>
+  <entry>
+    <title>In 2027, Give Your Children a Stake in America — Heritage Foundation</title>
+    <link href="https://www.heritage.org/markets-and-finance/commentary/2027-give-your-children-stake-america" />
+    <id>tag:thinktanktracker.github.io,2026:8ae6caba7737af44</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Allen Mendenhall</name>
+    </author>
+    <author>
+      <name>PhD</name>
+    </author>
+    <category term="finance" />
+    <category term="other" />
+    <summary>Allen Mendenhall recalls how his older children saved gift money and contributions from their parents in bank accounts that earned only a few cents in interest at a time. He uses that experience to frame a discussion of how families can help children build a financial stake in their future.</summary>
+  </entry>
+  <entry>
+    <title>Thrive Prince George’s Guaranteed Income Pilot Participant Outcomes at 24 Months — Urban Institute</title>
+    <link href="https://www.urban.org/research/publication/thrive-prince-georges-guaranteed-income-pilot-participant-outcomes-24-months" />
+    <id>tag:thinktanktracker.github.io,2026:8eaa4c1b7ae5ea45</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Shubhangi Kumari</name>
+    </author>
+    <author>
+      <name>Mary Bogle</name>
+    </author>
+    <author>
+      <name>Vivian Liu</name>
+    </author>
+    <category term="development" />
+    <category term="fiscal" />
+    <summary>The Urban Institute examines participant outcomes at the end of Prince George’s County’s 24-month guaranteed income pilot. The summary situates the pilot in Maryland communities with large income and homeownership gaps and considers how guaranteed income could complement other state benefits.</summary>
+  </entry>
+  <entry>
+    <title>Lessons for State and Local Policymakers From the Thrive Prince George’s Guaranteed Income Pilot — Urban Institute</title>
+    <link href="https://www.urban.org/research/publication/lessons-state-and-local-policymakers-thrive-prince-georges-guaranteed-income" />
+    <id>tag:thinktanktracker.github.io,2026:a8525b26ea5252d7</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Mary Bogle</name>
+    </author>
+    <author>
+      <name>Vivian Liu</name>
+    </author>
+    <author>
+      <name>Shubhangi Kumari</name>
+    </author>
+    <category term="development" />
+    <category term="fiscal" />
+    <summary>A Prince George’s County pilot gave 125 older adults and 50 young adults with foster care experience $800 a month for 24 months. Participants reported using the payments for necessities and described greater financial stability. The brief also finds that relationships formed through the program connected participants with resources beyond cash assistance.</summary>
+  </entry>
+  <entry>
+    <title>Understanding the Impact of Rhode Island's Project Connect on Families Affected by Substance Use — Urban Institute</title>
+    <link href="https://www.urban.org/research/publication/understanding-impact-rhode-islands-project-connect-families-affected-substance" />
+    <id>tag:thinktanktracker.github.io,2026:f31351853ec002af</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Catherine Kuhns</name>
+    </author>
+    <author>
+      <name>Mattie Mackenzie-Liu</name>
+    </author>
+    <author>
+      <name>Marla McDaniel</name>
+    </author>
+    <author>
+      <name>Michael Pergamit</name>
+    </author>
+    <author>
+      <name>Annabel Stattelman-Scanlan</name>
+    </author>
+    <category term="development" />
+    <category term="other" />
+    <summary>The Urban Institute found no evidence that Rhode Island’s Project Connect improved family reunification within two years. Estimated effects pointed to slower and less stable reunification, although some differences fell short of conventional statistical significance. Families and professionals nevertheless described the program as filling a gap in child welfare and substance use services.</summary>
+  </entry>
+  <entry>
+    <title>The ideas worth fighting for in 2027 — Center for American Progress</title>
+    <link href="https://www.americanprogress.org/article/the-ideas-worth-fighting-for-in-2027" />
+    <id>tag:thinktanktracker.github.io,2026:d3414413f096c51c</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Center for American Progress</name>
+    </author>
+    <category term="us-politics" />
+    <summary>The Center for American Progress sets out priorities for 2027. It identifies lowering costs and combating corruption as starting points.</summary>
+  </entry>
+  <entry>
+    <title>Our Favorite Foreign Policy Charts and Maps of 2026 — CFR</title>
+    <link href="https://www.cfr.org/articles/our-favorite-foreign-policy-charts-and-maps-of-2026" />
+    <id>tag:thinktanktracker.github.io,2026:808438fdfeeef23d</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Will Merrow</name>
+    </author>
+    <author>
+      <name>Austin Steinhart</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="energy-climate" />
+    <summary>Council on Foreign Relations editors select charts and maps that helped explain global developments in 2026. Their picks include graphics on where power lies in Iran and on Kharg Island, which typically handled about 90% of Iran’s crude oil exports.</summary>
+  </entry>
+  <entry>
+    <title>The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might. — Atlantic Council</title>
+    <link href="https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might" />
+    <id>tag:thinktanktracker.github.io,2026:c49fa74f8945d38b</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Bob Peters</name>
+    </author>
+    <category term="china" />
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>Bob Peters argues that U.S. strikes on Cuba are unlikely to change Beijing’s approach to Taiwan, given China’s existing claim to the island. He sees greater potential for President Donald Trump’s softer rhetoric toward Beijing to affect Chinese judgments about U.S. support for Taiwan’s status quo.</summary>
+  </entry>
+  <entry>
+    <title>The real national security threat from Cuba isn’t drones. It’s societal collapse. — Atlantic Council</title>
+    <link href="https://www.atlanticcouncil.org/dispatches/the-real-national-security-threat-from-cuba-isnt-drones-its-societal-collapse" />
+    <id>tag:thinktanktracker.github.io,2026:74ab34f0240145bd</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Jenna Ben-Yehuda</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <category term="development" />
+    <summary>Jenna Ben-Yehuda argues that societal collapse in Cuba would pose a serious security challenge to the United States. She cites Haiti’s experience after the 2004 coup and the costs of repeated interventions as a warning about how difficult and expensive it can be to reverse such a collapse.</summary>
+  </entry>
+  <entry>
+    <title>Spillover and Diagnostic Delays During England’s NHS-Galleri Trial — RAND</title>
+    <link href="https://www.rand.org/pubs/research_briefs/RBA5617-1.html" />
+    <id>tag:thinktanktracker.github.io,2026:297e548edb99efd2</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Sean Mann</name>
+    </author>
+    <author>
+      <name>Pedro Nascimento de Lima</name>
+    </author>
+    <author>
+      <name>Joshua Eagan</name>
+    </author>
+    <author>
+      <name>Agne Ulyte</name>
+    </author>
+    <author>
+      <name>Beth Ann Griffin</name>
+    </author>
+    <author>
+      <name>Skye A. Miner</name>
+    </author>
+    <category term="technology" />
+    <category term="other" />
+    <summary>A RAND research brief summarizes findings that cancer diagnostic delays increased in English regions participating in the NHS-Galleri multicancer early detection trial. It discusses the implications for regulators, health care providers, and researchers.</summary>
+  </entry>
+  <entry>
+    <title>The AI Accidents Waiting to Happen — Foreign Affairs</title>
+    <link href="https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen" />
+    <id>tag:thinktanktracker.github.io,2026:6de1758ccf5d297c</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Scott D. Sagan</name>
+    </author>
+    <category term="technology" />
+    <category term="security" />
+    <summary>Scott D. Sagan looks to close calls in the Cold War for lessons about preventing AI accidents. He draws a parallel between concerns about society’s ability to manage advanced AI and the fears that accompanied the start of the nuclear age.</summary>
+  </entry>
+  <entry>
+    <title>Trump Collects Cuba Endorsements at Mar-a-Lago — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/30/trump-cuba-strikes-rubio-shield-americas-mar-lago" />
+    <id>tag:thinktanktracker.github.io,2026:7fbfa77bb838c481</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Rishi Iyengar</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>Rishi Iyengar reports that several Latin American leaders offered rare praise for U.S. strikes on Cuba as President Donald Trump met with leaders at Mar-a-Lago. Their praise came amid widespread international condemnation and U.S. efforts to reach a deal with Cuba.</summary>
+  </entry>
+  <entry>
+    <title>With Its Cuba Strikes, the U.S. Is Hastening Its Own Decline — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/30/trump-us-cuba-strikes-rubio-american-decline" />
+    <id>tag:thinktanktracker.github.io,2026:b7cc6fee5d91beff</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Howard W. French</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>Howard W. French argues that the stated rationale for U.S. strikes in Cuba reveals weaknesses in Washington’s global standing. He places the attack in the context of a long, contentious relationship with Havana and contends that military escalation will further erode U.S. influence.</summary>
+  </entry>
+  <entry>
+    <title>What to Follow in Africa in 2027 — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/30/africa-top-stories-2027-trump-south-africa-sudan-war-kenya-election-sahel-insecurity" />
+    <id>tag:thinktanktracker.github.io,2026:b9ec00dc593790e7</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Nosmot Gbadamosi</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <category term="emerging-markets" />
+    <summary>The Africa Brief identifies five developments to watch in 2027, including the Trump administration’s foreign policy and the growing involvement of outside actors in Sudan’s civil war. In Kenya, President William Ruto’s bid for another term will be a major election story.</summary>
+  </entry>
+  <entry>
+    <title>New Year’s Resolutions for World Leaders in 2027 — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/30/new-years-resolutions-2027-trump-xi-putin-jensen-huang" />
+    <id>tag:thinktanktracker.github.io,2026:7803547780d7f96d</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Stephen M. Walt</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="us-politics" />
+    <summary>Stephen M. Walt reviews the advice he offered prominent leaders a year ago and proposes new resolutions for 2027. He notes that most of his previous suggestions went unheeded, including his call for Donald Trump to spend less time posting online.</summary>
+  </entry>
+  <entry>
+    <title>Trump Can Still Strike a Deal With Cuba — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states" />
+    <id>tag:thinktanktracker.github.io,2026:f125990c7f055bc2</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>William M. LeoGrande and Peter Kornbluh</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>The authors argue that diplomacy remains possible after the U.S. strikes, provided Donald Trump abandons the goal of toppling Cuba’s government. They revisit the Kennedy administration’s deliberations during the 1962 missile crisis to put the choices facing Washington in historical perspective.</summary>
+  </entry>
+  <entry>
+    <title>5 Things to Watch in South Asia Next Year — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/30/south-asia-predictions-stories-watch-2027" />
+    <id>tag:thinktanktracker.github.io,2026:598f609a4f918ab4</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Michael Kugelman</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <category term="emerging-markets" />
+    <summary>Fragile economies, security risks, and strained diplomacy are likely to keep South Asia volatile in 2027. The outlook points to elections in India’s Uttar Pradesh state and tensions between Afghanistan and Pakistan as two developments to follow.</summary>
+  </entry>
+  <entry>
+    <title>The Middle Power Moment — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/30/middle-powers-moment-davos-carney-speech-world-order-iran-war" />
+    <id>tag:thinktanktracker.github.io,2026:0c52cfa9d5b00851</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Audrey Wilson</name>
+    </author>
+    <category term="geopolitics" />
+    <summary>In Davos, Canadian Prime Minister Mark Carney called on middle powers to work together in response to a breakdown in the rules-based global order. The year-end review finds that the campaign to reshape the system remained largely aspirational in 2026.</summary>
+  </entry>
+  <entry>
+    <title>Our Most Read Stories of 2026 — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/30/us-trump-foreign-policy-iran-war-diplomacy-news-top-stories" />
+    <id>tag:thinktanktracker.github.io,2026:b3ed27b0dc18e850</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>FP Contributors</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>Foreign Policy readers repeatedly turned to analyses of the United States’ changing global role in 2026. Popular coverage examined the Trump administration’s military actions in Venezuela and Iran, their political and economic consequences, and the longer-term effects of its foreign policy.</summary>
+  </entry>
+  <entry>
+    <title>What Comes After the Blue Wave? — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/30/us-midterm-elections-blue-wave-what-comes-next-trump-middle-east-trade" />
+    <id>tag:thinktanktracker.github.io,2026:c057af308081c380</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Amelia Lester</name>
+    </author>
+    <category term="us-politics" />
+    <category term="geopolitics" />
+    <category term="trade" />
+    <summary>Democrats’ midterm wins were widely read as a rebuke to Trump’s Iran war and its effects on fuel prices, inflation, and interest rates. The roundup considers how a Democratic-led Congress might press the administration on the Middle East and navigate divisions over trade and support for Israel.</summary>
+  </entry>
+  <entry>
+    <title>What to Make of President Trump’s Trade War Against All? — Cato Institute</title>
+    <link href="https://www.cato.org/commentary/what-make-president-trumps-trade-war-against-all" />
+    <id>tag:thinktanktracker.github.io,2026:1c9761df88733364</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-28T12:00:00Z</published>
+    <author>
+      <name>Doug Bandow</name>
+    </author>
+    <category term="trade" />
+    <category term="tax" />
+    <category term="fiscal" />
+    <summary>Tariffs are taxes on trade. The commentary argues that Americans bear most of the cost, with higher expenses falling on both consumers and producers.</summary>
+  </entry>
+  <entry>
+    <title>Remember Those ‘Big Beautiful’ Savings? — Cato Institute</title>
+    <link href="https://www.cato.org/commentary/remember-those-big-beautiful-savings" />
+    <id>tag:thinktanktracker.github.io,2026:84c4436cdf2eae15</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-24T12:00:00Z</published>
+    <author>
+      <name>Veronique de Rugy</name>
+    </author>
+    <category term="fiscal" />
+    <category term="us-politics" />
+    <summary>The commentary questions whether Washington will deliver the spending reductions it promised. It argues that reluctance to cut spending cannot justify continuing current fiscal policy indefinitely.</summary>
+  </entry>
+  <entry>
+    <title>Will Incoming Democrats Stand for Peace? — Cato Institute</title>
+    <link href="https://www.cato.org/commentary/will-incoming-democrats-stand-peace" />
+    <id>tag:thinktanktracker.github.io,2026:ff80840dcb4ed3c3</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-23T12:00:00Z</published>
+    <author>
+      <name>Doug Bandow</name>
+    </author>
+    <category term="us-politics" />
+    <category term="geopolitics" />
+    <category term="security" />
+    <summary>The incoming Democratic majority should use its authority in Congress to curtail presidential military adventurism. The commentary calls for constraints that apply both to Donald Trump and to future presidents of either party.</summary>
+  </entry>
+  <entry>
+    <title>On Tariffs and Corporate Oversight, the Pushback Could Be Bipartisan — Cato Institute</title>
+    <link href="https://www.cato.org/commentary/tariffs-corporate-oversight-pushback-could-be-bipartisan" />
+    <id>tag:thinktanktracker.github.io,2026:792376961d43bbad</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-23T12:00:00Z</published>
+    <author>
+      <name>Scott Lincicome</name>
+    </author>
+    <category term="trade" />
+    <category term="us-politics" />
+    <category term="industrial-policy" />
+    <summary>Some Republicans could support Democratic bills addressing tariffs and government ownership stakes in private companies. The commentary argues that both policies run against traditional Republican principles, creating room for bipartisan pushback.</summary>
+  </entry>
+  <entry>
+    <title>Letter to the Editor: What It Takes to Protect SNAP — Cato Institute</title>
+    <link href="https://www.cato.org/commentary/letter-editor-what-it-takes-protect-snap" />
+    <id>tag:thinktanktracker.github.io,2026:c8a3d0dca3a96110</id>
+    <updated>2026-12-31T12:18:00Z</updated>
+    <published>2026-12-23T12:00:00Z</published>
+    <author>
+      <name>Romina Boccia</name>
+    </author>
+    <category term="fiscal" />
+    <category term="us-politics" />
+    <summary>A letter on the Supplemental Nutrition Assistance Program questions why states with lower error rates should face penalties compared with states that perform worse. It makes that comparison central to the debate over how to protect the program.</summary>
+  </entry>
   <entry>
     <title>Learning what matters in 10 Global South contexts — Brookings</title>
     <link href="https://www.brookings.edu/articles/learning-what-matters-in-10-global-south-contexts" />
@@ -1143,543 +1664,5 @@
     </author>
     <category term="us-politics" />
     <summary>Adam N. Michel argues that “extreme wealth” does not corrupt the democratic process. He points to Elon Musk’s experience to make the case that money does not buy elections.</summary>
-  </entry>
-  <entry>
-    <title>The Real Threat of Chinese Car Dominance — Foreign Affairs</title>
-    <link href="https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance" />
-    <id>tag:thinktanktracker.github.io,2026:379d76f301919f72</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Chris Miller</name>
-    </author>
-    <category term="china" />
-    <category term="trade" />
-    <category term="industrial-policy" />
-    <category term="security" />
-    <summary>China is now by far the world's largest car exporter, with exports up more than tenfold in six years, and the second-largest exporter of car components ($59 billion in 2025) behind Germany. Chris Miller contends that US barriers to Chinese cars and parts are justified not only by protecting factories and jobs but also by major national security stakes that had no parallel in the 1980s fight over Japanese autos.</summary>
-  </entry>
-  <entry>
-    <title>Russia’s Endless Conflict With the West — Foreign Affairs</title>
-    <link href="https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west" />
-    <id>tag:thinktanktracker.github.io,2026:31a8e6c67e61ee4b</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Tatiana Stanovaya</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <summary>Russia's confrontation with the West will outlast both Putin and the war in Ukraine, even though many elites privately want the war over. The war has drained investment resources, loss of US and European goods is stalling technology, the FSB has tightened its grip, and the deepening tie with China remains fundamentally unequal.</summary>
-  </entry>
-  <entry>
-    <title>In 2026, Israel’s Ties With the United States Peaked—and Plummeted — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war" />
-    <id>tag:thinktanktracker.github.io,2026:6c2ec9bf6d149b11</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Dan Ephron</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="us-politics" />
-    <category term="security" />
-    <summary>US-Israel relations hit a peak in February 2026 with the first-ever joint war, weeks of synchronized strikes on Iran, then plunged as Trump announced an end to military aid, members of Congress tried to restrict arms sales, and public antipathy reached unprecedented levels. The rupture built on years of Netanyahu's refusal to compromise with the Palestinians and the Gaza war; whether a new Israeli government can repair ties is unclear.</summary>
-  </entry>
-  <entry>
-    <title>How a Piece of Sandpaper Roughed Up Australia’s Self-Image — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/24/cricket-australia-cameron-bancroft-sandpaper-scandal" />
-    <id>tag:thinktanktracker.github.io,2026:b7d59854a579c556</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Ashish Malhotra</name>
-    </author>
-    <category term="other" />
-    <summary>Australian cricket's sandpaper ball-tampering scandal, in which the national team was caught eight years ago trying to roughen the ball to induce reverse swing, still refuses to fade and continues to trouble the country's self-image.</summary>
-  </entry>
-  <entry>
-    <title>PIIE's most read pieces of 2026 — PIIE</title>
-    <link href="https://www.piie.com/blogs/realtime-economics/2026/piies-most-read-pieces-2026" />
-    <id>tag:thinktanktracker.github.io,2026:22caba0f279a06fd</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Anjali V. Bhatt</name>
-    </author>
-    <category term="trade" />
-    <category term="emerging-markets" />
-    <category term="other" />
-    <summary>PIIE's most-read 2026 pieces span US-China trade, the legality of Trump's tariffs and the Iran war. The top item, by Subramanian, Anand and Felman, found that India's growth was not stable over two decades but boomed in the early 2000s and slowed after the global financial crisis, partly misestimated because formal-sector data proxied for the informal sector.</summary>
-  </entry>
-  <entry>
-    <title>Two New Reports, Both Containing Bad News — AEI</title>
-    <link href="https://www.aei.org/economics/two-new-reports-both-containing-bad-news" />
-    <id>tag:thinktanktracker.github.io,2026:e6c8f0e74cf9af68</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Mark J. Warshawsky</name>
-    </author>
-    <category term="fiscal" />
-    <summary>CMS data show US health spending rose 7.6 percent in 2025 to 18.5 percent of GDP (from 18.1 percent in 2024), led by home health care, prescription drugs and hospital care, with federal and state governments funding nearly half. A Penn Wharton Budget Model report separately finds economic and demographic factors worsening Social Security's fiscal outlook.</summary>
-  </entry>
-  <entry>
-    <title>Congress Passes Export Controls but No NDAA — AEI</title>
-    <link href="https://www.aei.org/foreign-and-defense-policy/congress-passes-export-controls-but-no-ndaa" />
-    <id>tag:thinktanktracker.github.io,2026:b6ed41c380430df7</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Zack Cooper</name>
-    </author>
-    <author>
-      <name>Noah Burke</name>
-    </author>
-    <category term="technology" />
-    <category term="china" />
-    <category term="security" />
-    <category term="us-politics" />
-    <summary>Congress failed to pass the National Defense Authorization Act for the first time in 65 years, but did pass the Export Controls Modernization Act of 2026, the most significant step to restrict critical technology flows since 2018. The bill, spurred by last month's Nvidia and Commerce Department revelations and including the Chip Security Act's chip verification mechanism, awaits Trump's signature.</summary>
-  </entry>
-  <entry>
-    <title>Argentina Repeals a Good Deal of Its Very Own Jones Act — Cato Institute</title>
-    <link href="https://www.cato.org/blog/argentina-repeals-good-deal-its-very-own-jones-act" />
-    <id>tag:thinktanktracker.github.io,2026:5628d8fcd3abc3a4</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Marcos Falcone</name>
-    </author>
-    <category term="trade" />
-    <category term="emerging-markets" />
-    <summary>Argentina has repealed a good deal of its own version of the Jones Act, the restrictive shipping law, putting it a step ahead of the United States, where the Jones Act remains in force despite a current waiver.</summary>
-  </entry>
-  <entry>
-    <title>Valkyries Deliver Tom Patterson to School Choice Valhalla — Cato Institute</title>
-    <link href="https://www.cato.org/blog/valkyries-deliver-tom-patterson-school-choice-valhalla" />
-    <id>tag:thinktanktracker.github.io,2026:fffc26cce16c84c3</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Matthew Ladner</name>
-    </author>
-    <category term="other" />
-    <summary>A tribute to Tom Patterson, presented as a champion of the education freedom and school choice movement whose example future generations should emulate.</summary>
-  </entry>
-  <entry>
-    <title>Strengthening Peer-to-Peer Support for Crime Victims — Urban Institute</title>
-    <link href="https://www.urban.org/research/publication/strengthening-peer-peer-support-crime-victims" />
-    <id>tag:thinktanktracker.github.io,2026:78662a922424442f</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Emily Wright</name>
-    </author>
-    <author>
-      <name>Jennifer Yahner</name>
-    </author>
-    <author>
-      <name>Sam Bachman</name>
-    </author>
-    <category term="other" />
-    <summary>An implementation evaluation of peer-to-peer support programs for crime victims finds success depends on facilitator preparation, flexibility, relationship building, trauma-informed practice and responsiveness to participants. Programs need about six months to set up, recruitment takes sustained effort, and survivors who attend one session are more likely to return.</summary>
-  </entry>
-  <entry>
-    <title>How States Support Marketplace Coverage and Affordability: Options for Connecticut — Urban Institute</title>
-    <link href="https://www.urban.org/research/publication/how-states-support-marketplace-coverage-and-affordability" />
-    <id>tag:thinktanktracker.github.io,2026:ec3c6c50a6f3d847</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Claire O'Brien</name>
-    </author>
-    <author>
-      <name>Jason Levitis</name>
-    </author>
-    <author>
-      <name>Vincent Pancini</name>
-    </author>
-    <category term="fiscal" />
-    <category term="other" />
-    <summary>Recent federal policy changes have widened ACA Marketplace affordability gaps, and Connecticut's expanded state subsidies, which have limited its enrollment decline, risk expiring. The report weighs seven state options, including subsidies, a Basic Health Program, public options, reinsurance and individual mandates, noting trade-offs such as heavy state costs and lower gross premiums raising what subsidized enrollees pay.</summary>
-  </entry>
-  <entry>
-    <title>How the War in Ukraine Changed in 2026, in Seven Charts — CFR</title>
-    <link href="https://www.cfr.org/articles/how-the-war-in-ukraine-changed-in-2026-in-seven-charts" />
-    <id>tag:thinktanktracker.github.io,2026:d3a59ca392fe99ec</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Samuel Henry Lazarus</name>
-    </author>
-    <author>
-      <name>Will Merrow</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <summary>The Russia-Ukraine front stayed nearly frozen in 2026 while the war's character changed through massive drone and missile campaigns. Russia failed to take Ukraine's Fortress Belt in Donetsk and gained only 1,050 square kilometers from January to December 1, against 3,900 a year earlier, at more than four times the casualties per square kilometer.</summary>
-  </entry>
-  <entry>
-    <title>Why Japan Needs a Robust New Security Strategy — CFR</title>
-    <link href="https://www.cfr.org/articles/why-japan-needs-a-robust-new-security-strategy" />
-    <id>tag:thinktanktracker.github.io,2026:e5bc0ddfaa7b8af3</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Sheila A. Smith</name>
-    </author>
-    <category term="security" />
-    <category term="geopolitics" />
-    <summary>Prime Minister Takaichi has unveiled a revised National Security Strategy, National Defense Strategy and five-year defense plan, a year early, to deter aggression and prepare for new forms of warfare. North Korea's nuclear ambitions, China's maritime military expansion and Russia's invasion of Ukraine have driven the shift from Japan's earlier strategies.</summary>
-  </entry>
-  <entry>
-    <title>Sinking or Digging In? Russia’s Trajectory After Five Years of War — Carnegie Endowment</title>
-    <link href="https://carnegieendowment.org/russia-eurasia/research/2026/12/russia-domestic-trajectory-overview" />
-    <id>tag:thinktanktracker.github.io,2026:796ab42ed6285934</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Gabuev</name>
-    </author>
-    <author>
-      <name>Alexander</name>
-    </author>
-    <author>
-      <name>Prokopenko</name>
-    </author>
-    <author>
-      <name>Alexandra</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="sanctions" />
-    <category term="emerging-markets" />
-    <summary>Five years of war, sanctions and Ukrainian strikes have badly hamstrung Russia's economy, while redistributing assets and revenue to military, security and defense-industrial groups that benefit from confrontation with the West. Their clout will persist after the fighting ends, so Russia will not revert to its prewar state and Western policymakers should prepare for a range of trajectories.</summary>
-  </entry>
-  <entry>
-    <title>Syria’s chemical weapons attacks: A breakthrough for justice in France — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/dispatches/syrias-chemical-weapons-attacks-a-breakthrough-for-justice-in-france" />
-    <id>tag:thinktanktracker.github.io,2026:27bce6963fe05d4f</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Jeanne Sulzer and Clémence Witt</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="other" />
-    <summary>Lebanon's December 2 handover of former Syrian official Bassam al-Hassan to France, where he has been charged and detained, marks the first arrest of a senior official in the French probe into the 2013 sarin attacks in Ghouta. The case stems from a 2021 complaint by victims and the Syrian Center for Media and Freedom of Expression, and could be referred to the Paris assize court.</summary>
-  </entry>
-  <entry>
-    <title>Reforming the regulatory environment for small and medium enterprises — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/report/reforming-the-regulatory-environment-for-small-and-medium-enterprises" />
-    <id>tag:thinktanktracker.github.io,2026:abf47f06a9cf1ab5</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Anastasia de Santos</name>
-    </author>
-    <category term="development" />
-    <category term="emerging-markets" />
-    <summary>Regulatory reforms that level the playing field for small and medium enterprises can steer capital to more productive firms, which matters most for job creation and poverty reduction in lower-income countries. The report reviews research on how business regulation affects SME growth as groundwork for a tracker comparing entrepreneurship policy in more than 100 countries.</summary>
-  </entry>
-  <entry>
-    <title>Why Trump can’t count on a Venezuela model for Cuba — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba" />
-    <id>tag:thinktanktracker.github.io,2026:d5ac17bc5fc0e44f</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>María Fernanda Bozmoski</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="us-politics" />
-    <category term="security" />
-    <summary>Military action against Cuba may be within Trump's reach, but stabilizing the island afterward could cost billions that would need approval from the Democratic Congress taking office on January 3, 2027. Even if Democrats cannot stop an operation, oversight and appropriations would let them make it harder to sustain, undercutting hopes of repeating the Venezuela model.</summary>
-  </entry>
-  <entry>
-    <title>The next EU budget should bring gradual EU integration to the Western Balkans — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/report/the-next-eu-budget-should-bring-gradual-eu-integration-to-the-western-balkans" />
-    <id>tag:thinktanktracker.github.io,2026:7318af8abebd46f7</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>the Atlantic Council Europe Center</name>
-    </author>
-    <category term="europe" />
-    <category term="geopolitics" />
-    <category term="fiscal" />
-    <summary>The EU's 2028-2034 budget is the real test of whether enlargement is a geopolitical priority amid Russian aggression and contested Chinese economic influence. Zeneli and Ioannides urge that it progressively integrate the Western Balkans into EU policies, funding mechanisms and the single market, since each year outside the union carries costs for candidates.</summary>
-  </entry>
-  <entry>
-    <title>Venezuela Reform Tracker — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/commentary/trackers-and-data-visualizations/venezuela-reform-tracker" />
-    <id>tag:thinktanktracker.github.io,2026:ba1ba3f2716b662d</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Adrienne Arsht Latin America Center</name>
-    </author>
-    <category term="emerging-markets" />
-    <category term="geopolitics" />
-    <summary>Since Maduro's capture in January 2026, Venezuela has quickly opened oil, mining and foreign investment and partly loosened political life, but Delcy Rodríguez and regime allies remain in power with no election date. US-backed talks have produced a Supreme Court reform agreement, while doubts persist about whether judicial and electoral reforms will restore independence.</summary>
-  </entry>
-  <entry>
-    <title>Q&amp;A with Turkish Aerospace Industries’ CEO Mehmet Demiroğlu — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/report/qa-with-turkish-aerospace-industries-ceo-mehmet-demiroglu" />
-    <id>tag:thinktanktracker.github.io,2026:2d5bf6de064f5308</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Atlantic Council Turkey Program</name>
-    </author>
-    <category term="security" />
-    <category term="technology" />
-    <summary>Turkish Aerospace Industries CEO Mehmet Demiroğlu argues that recent conflicts show the character of war changing rapidly while its nature stays the same. Air superiority now depends less on individual platforms than on integrating information, networks, electronic warfare, rapid decisions and sustainable logistics.</summary>
-  </entry>
-  <entry>
-    <title>Russia, China, and the Iran War — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war" />
-    <id>tag:thinktanktracker.github.io,2026:f5724ad43287589b</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Barry Pavel</name>
-    </author>
-    <category term="china" />
-    <category term="geopolitics" />
-    <category term="security" />
-    <category term="energy-climate" />
-    <summary>The on-and-off Iran war gives Moscow and Beijing a low-risk opening: it diverts US attention and munitions and offers both lessons in modern warfare. Their interests split on ending it, since Russia profits from a long war (Urals crude prices nearly tripled, adding about $36 billion in seaborne export revenue over six months by CREA's estimate) while China pays for it.</summary>
-  </entry>
-  <entry>
-    <title>Iran war dilemmas confront key regional players — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/report/iran-war-dilemmas-confront-key-regional-players" />
-    <id>tag:thinktanktracker.github.io,2026:6d9462d59b06447a</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Atlantic Council Turkey Program</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <summary>A Defense Journal collection assesses the dilemmas the war poses for Iran, the Gulf, Israel and Turkey. On Iran, Nate Swanson leaves open outcomes ranging from a North Korea-style state to positive change, and attributes Tehran's ability to fight for nearly a year partly to its Mosaic Defense doctrine and to Washington drawing the wrong lessons from the 2025 nuclear strikes.</summary>
-  </entry>
-  <entry>
-    <title>The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran" />
-    <id>tag:thinktanktracker.github.io,2026:d26e4bf7bde61519</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Can Kasapoğlu</name>
-    </author>
-    <category term="security" />
-    <category term="technology" />
-    <category term="geopolitics" />
-    <summary>Overwhelming US technological superiority in Operation Epic Fury did not by itself deliver political-military results against a much weaker Iran. The Revolutionary Guard's survival shows that leadership decapitation and massive destruction do not necessarily paralyze a security apparatus or collapse a regime with a broad domestic repression network.</summary>
-  </entry>
-  <entry>
-    <title>The Iran War and an emerging regional order — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order" />
-    <id>tag:thinktanktracker.github.io,2026:491f52900d8653d8</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Atlantic Council Turkey Program</name>
-    </author>
-    <category term="china" />
-    <category term="geopolitics" />
-    <category term="security" />
-    <category term="energy-climate" />
-    <summary>Nearly ten months in, the Iran war is reshaping the regional order, great-power competition and warfare, with a shifting US presence, new security arrangements such as the Mecca Pact, and disrupted energy markets and trade flows. The Defense Journal's eighth issue highlights the asymmetric economics of offense and defense, autonomous systems, industrial capacity, Turkey's vantage point and the lessons Russia and China are drawing.</summary>
-  </entry>
-  <entry>
-    <title>Politics and geopolitics of the Iran War — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war" />
-    <id>tag:thinktanktracker.github.io,2026:7f07dcd8f0c1e317</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Rich Outzen</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <category term="us-politics" />
-    <summary>Tactical and operational results in the Iran war do not settle its political outcome, and without a negotiated deal, victory claims by either side are largely domestic narrative, including Tehran's despite its far heavier losses. A geopolitical lens of history, geography and competitive strategy, treating the 2026 fighting as one phase of a struggle dating to 1979, offers a more durable basis for judging who gained.</summary>
-  </entry>
-  <entry>
-    <title>The United States, China, and the Race for Strategic Renewal — Hudson Institute</title>
-    <link href="https://www.hudson.org/national-security-defense/united-states-china-race-strategic-renewal" />
-    <id>tag:thinktanktracker.github.io,2026:e1b6dc3bbecd8a6a</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Patrick M. Cronin</name>
-    </author>
-    <category term="china" />
-    <category term="geopolitics" />
-    <category term="security" />
-    <category term="industrial-policy" />
-    <summary>China checked US power in 2026 and consolidated its industrial ecosystem, though it remains hampered by excess investment, weak consumption, debt, demographic decline and a growing backlash against its overcapacity. Washington must rebuild a broad, competitive manufacturing base, which tariffs and selective industrial investment cannot achieve without deeper reforms, while avoiding demands that strain allied cohesion.</summary>
-  </entry>
-  <entry>
-    <title>Ukraine Military Situation Report | December 23 — Hudson Institute</title>
-    <link href="https://www.hudson.org/technology/ukraine-military-situation-report-december-23-can-kasapoglu" />
-    <id>tag:thinktanktracker.github.io,2026:3cf59fa52976c7aa</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Can Kasapoğlu</name>
-    </author>
-    <category term="security" />
-    <category term="geopolitics" />
-    <category term="technology" />
-    <category term="europe" />
-    <summary>Ukraine reported its first fully successful FP-7 ballistic missile strike, a step toward an indigenous conventional deterrent, while 2026 brought intensified attacks on bridges, sharply higher drone procurement and more than 203,000 ground-robot logistics and evacuation missions. Key variables for 2027 are Ukraine's long-range strike capacity, interceptor drones, European air-defense support, manpower on both sides and Russian sabotage in Europe.</summary>
-  </entry>
-  <entry>
-    <title>Trump’s Cryptic Cuba Threats — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress" />
-    <id>tag:thinktanktracker.github.io,2026:6602fb8d4d1ba505</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>John Haltiwanger</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="us-politics" />
-    <category term="security" />
-    <summary>Trump has suggested the United States could take military action against Cuba if its government is found to be producing weapons, raising concern in both parties. The daily brief also covers a Russian attack on Ukraine ahead of a Christmas cease-fire and the United Nations succession crisis.</summary>
-  </entry>
-  <entry>
-    <title>Is the Juice Worth the Squeeze With Export Controls? — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor" />
-    <id>tag:thinktanktracker.github.io,2026:54f54df75c48b793</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Kyle Chan</name>
-    </author>
-    <category term="china" />
-    <category term="technology" />
-    <category term="trade" />
-    <category term="geopolitics" />
-    <summary>Congress overwhelmingly passed the Export Controls Modernization Act to tighten China's access to advanced AI chips, chipmaking equipment and compute through third-country data centers, though Trump is signaling a possible veto. Kyle Chan of Brookings warns that such aggressive measures risk retaliation from Beijing and alienation of allies.</summary>
-  </entry>
-  <entry>
-    <title>Africa’s Tumultuous Year — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray" />
-    <id>tag:thinktanktracker.github.io,2026:1c973cab6b4d7b02</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Nosmot Gbadamosi</name>
-    </author>
-    <category term="emerging-markets" />
-    <category term="geopolitics" />
-    <category term="development" />
-    <summary>Five stories defined Africa's turbulent 2026, as governments navigated a transactional relationship with the United States and energy shocks from the Iran war. Those shocks also delivered a revenue boost to some economies and businesspeople.</summary>
-  </entry>
-  <entry>
-    <title>El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True? — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/23/haiti-gangs-violence-el-salvador-troops-bukele-gsf" />
-    <id>tag:thinktanktracker.github.io,2026:206117b3980e9139</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Jess DiPierro Obert</name>
-    </author>
-    <category term="security" />
-    <category term="emerging-markets" />
-    <category term="geopolitics" />
-    <summary>Haitians have largely welcomed Salvadoran troops deployed against gangs, but claims of retaking long-held territory such as Canaan are disputed on the ground, where checkpoints show gangs still in control. The intervention may be making the country more dangerous.</summary>
-  </entry>
-  <entry>
-    <title>The Stories That Stood Out in South Asia This Year — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods" />
-    <id>tag:thinktanktracker.github.io,2026:babff3c78cbb5496</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Michael Kugelman</name>
-    </author>
-    <category term="emerging-markets" />
-    <category term="geopolitics" />
-    <category term="security" />
-    <summary>South Asia's 2026 brought a shaky India-China rapprochement, a firmer one between India and Canada, and worsening tensions between Bangladesh and India. Instability deepened, with political violence in Bangladesh and terrorism in Pakistan, including an attack on the country's most prized foreign investment.</summary>
-  </entry>
-  <entry>
-    <title>Taiwan’s Local Elections: Beijing’s Selective Engagement Strategy Faces a Test — Asia Society Policy Institute</title>
-    <link href="https://asiasociety.org/policy-institute/taiwans-local-elections-beijings-selective-engagement-strategy-faces-test" />
-    <id>tag:thinktanktracker.github.io,2026:165221b45810343b</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Asia Society Policy Institute</name>
-    </author>
-    <category term="china" />
-    <category term="geopolitics" />
-    <summary>Taiwan's November 28 local elections gave the ruling DPP its strongest local result since 2014, doubling the cities and counties it controls despite failing to win Taipei or New Taipei. The outcome tests the limits of Beijing's selective engagement strategy, with implications for the 2028 race and for Washington.</summary>
-  </entry>
-  <entry>
-    <title>Negotiating Chinese Clean Tech Investment:  Lessons from Six Host Countries — Asia Society Policy Institute</title>
-    <link href="https://asiasociety.org/policy-institute/negotiating-chinese-clean-tech-investment-lessons-six-host-countries" />
-    <id>tag:thinktanktracker.github.io,2026:3535dc5ce84901fe</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-23T12:00:00Z</published>
-    <author>
-      <name>Asia Society Policy Institute</name>
-    </author>
-    <category term="china" />
-    <category term="energy-climate" />
-    <category term="industrial-policy" />
-    <category term="emerging-markets" />
-    <summary>Chinese clean-tech investment abroad follows no single model: BYD, CATL and others adapt to conditions in each host market. Evidence from six countries, including Hungary and Brazil, indicates that host bargaining leverage and the terms governments set shape what firms commit to and deliver in lasting local benefits.</summary>
-  </entry>
-  <entry>
-    <title>For Decades, Toys Got Cheaper. Then Came the Tariffs. — Cato Institute</title>
-    <link href="https://www.cato.org/commentary/decades-toys-got-cheaper-then-came-tariffs" />
-    <id>tag:thinktanktracker.github.io,2026:be5a94f30868de73</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-22T12:00:00Z</published>
-    <author>
-      <name>Ryan Bourne</name>
-    </author>
-    <category term="trade" />
-    <category term="us-politics" />
-    <summary>After decades of falling toy prices, trade barriers and rising oil prices are making this Christmas more expensive for families.</summary>
-  </entry>
-  <entry>
-    <title>A Donocracy Wrapped in a Mobocracy — Cato Institute</title>
-    <link href="https://www.cato.org/commentary/donocracy-wrapped-mobocracy" />
-    <id>tag:thinktanktracker.github.io,2026:c0296f65f4466b5d</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-22T12:00:00Z</published>
-    <author>
-      <name>Tad DeHaven</name>
-    </author>
-    <category term="us-politics" />
-    <category term="industrial-policy" />
-    <category term="technology" />
-    <summary>Trump ensnares companies such as Nvidia with offers they cannot refuse, a pattern Tad DeHaven casts as a “donocracy” wrapped in a “mobocracy.”</summary>
-  </entry>
-  <entry>
-    <title>Public Comment on SNAP Electronic Benefits Transfer Card Security Measures — Urban Institute</title>
-    <link href="https://www.urban.org/research/publication/public-comment-snap-electronic-benefits-transfer-card-security-measures" />
-    <id>tag:thinktanktracker.github.io,2026:fbddeaf49379ed42</id>
-    <updated>2026-12-24T14:37:42Z</updated>
-    <published>2026-12-22T12:00:00Z</published>
-    <author>
-      <name>Elaine Waxman</name>
-    </author>
-    <author>
-      <name>Heather Hahn</name>
-    </author>
-    <author>
-      <name>Poonam Gupta</name>
-    </author>
-    <category term="other" />
-    <category term="us-politics" />
-    <summary>A proposed USDA rule requiring states to adopt chip- and tap-enabled SNAP benefit cards would help curb card skimming, but its compressed timeline and lack of funding risk disrupting benefits and undermining implementation. Urban Institute researchers urge a more realistic schedule and additional resources; only eight states have fully implemented chip cards.</summary>
   </entry>
 </feed>
