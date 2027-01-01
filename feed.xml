@@ -6,7 +6,289 @@
   <link href="https://thinktanktracker.github.io/" />
   <link rel="self" type="application/atom+xml" href="https://thinktanktracker.github.io/feed.xml" />
   <icon>https://thinktanktracker.github.io/apple-touch-icon.png</icon>
-  <updated>2026-12-31T12:18:00Z</updated>
+  <updated>2027-01-01T12:21:30Z</updated>
+  <entry>
+    <title>A New Lula? — Foreign Affairs</title>
+    <link href="https://www.foreignaffairs.com/brazil/new-lula" />
+    <id>tag:thinktanktracker.github.io,2026:0b3a55d4888a9903</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2027-01-01T12:00:00Z</published>
+    <author>
+      <name>Brian Winter</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="trade" />
+    <category term="emerging-markets" />
+    <summary>After winning a fourth term, Brazilian President Luiz Inácio Lula da Silva declined to sign the G20 declaration and criticized wars and sweeping tariff increases as threats to economic stability. Brian Winter examines what Lula’s willingness to challenge President Donald Trump in public could mean for Brazil’s relationship with the United States.</summary>
+  </entry>
+  <entry>
+    <title>Will 2027 Be an AI Inflection Point? — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2027/01/01/ai-regulation-cyber-encryption-nsa-congress-china" />
+    <id>tag:thinktanktracker.github.io,2026:78eafae8ebe5feaa</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2027-01-01T12:00:00Z</published>
+    <author>
+      <name>Rishi Iyengar</name>
+    </author>
+    <category term="china" />
+    <category term="technology" />
+    <category term="security" />
+    <summary>Rishi Iyengar argues that advances in AI in 2026 made the case for clearer safeguards more urgent. Reports about models capable of finding and exploiting software vulnerabilities put pressure on policymakers to decide how to oversee powerful systems in 2027.</summary>
+  </entry>
+  <entry>
+    <title>2026 Ends with President Trump’s Equity Deal Count at 44 Companies — Cato Institute</title>
+    <link href="https://www.cato.org/blog/2026-ends-trumps-equity-deal-count-44-companies" />
+    <id>tag:thinktanktracker.github.io,2026:94a837aa38361c35</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Tad DeHaven</name>
+    </author>
+    <category term="industrial-policy" />
+    <category term="finance" />
+    <category term="us-politics" />
+    <summary>Tad DeHaven counts 44 companies covered by President Donald Trump’s equity deals by the end of 2026. He argues that those deals are making federal ownership stakes in private companies more accepted.</summary>
+  </entry>
+  <entry>
+    <title>Education Savings Accounts Earn High Marks from Arizona Parents — Cato Institute</title>
+    <link href="https://www.cato.org/blog/parent-satisfaction-through-roof-education-savings-accounts" />
+    <id>tag:thinktanktracker.github.io,2026:35ec3c93891a26dc</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Matthew Ladner</name>
+    </author>
+    <category term="fiscal" />
+    <category term="us-politics" />
+    <summary>Matthew Ladner highlights favorable responses from Arizona parents to the state’s education savings accounts. He argues that forcing families to leave the program would hurt students and their families and impose costs on taxpayers.</summary>
+  </entry>
+  <entry>
+    <title>Cato Scholars’ Original Immigration Research in 2026 — Cato Institute</title>
+    <link href="https://www.cato.org/blog/catos-original-immigration-research-2026" />
+    <id>tag:thinktanktracker.github.io,2026:b99f7d60a3abb563</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>David J. Bier</name>
+    </author>
+    <category term="us-politics" />
+    <summary>David J. Bier rounds up original research on immigration by Cato Institute scholars in 2026. He emphasizes that the collection brings together work unavailable elsewhere.</summary>
+  </entry>
+  <entry>
+    <title>Is Nicotine Prohibition in Our Future? — Cato Institute</title>
+    <link href="https://www.cato.org/blog/nicotine-prohibition-our-future" />
+    <id>tag:thinktanktracker.github.io,2026:d9171d624c161f68</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Jeffrey Miron</name>
+    </author>
+    <category term="us-politics" />
+    <category term="other" />
+    <summary>Jeffrey Miron examines policies adopted by towns in Massachusetts that restrict access to nicotine. He predicts that the restrictions will expand illicit nicotine markets and bring problems associated with drug prohibition.</summary>
+  </entry>
+  <entry>
+    <title>Housing Finance at a Glance: A Monthly Chartbook, December 2026 — Urban Institute</title>
+    <link href="https://www.urban.org/research/publication/housing-finance-glance-monthly-chartbook-december-2026" />
+    <id>tag:thinktanktracker.github.io,2026:206296a4ddd13b6e</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Laurie Goodman</name>
+    </author>
+    <author>
+      <name>Michael Neal</name>
+    </author>
+    <author>
+      <name>Jung Hyun Choi</name>
+    </author>
+    <author>
+      <name>Linna Zhu</name>
+    </author>
+    <author>
+      <name>John Walsh</name>
+    </author>
+    <author>
+      <name>Daniel Pang</name>
+    </author>
+    <author>
+      <name>Aniket Mehrotra</name>
+    </author>
+    <author>
+      <name>Matthew Pruitt</name>
+    </author>
+    <author>
+      <name>Yasmin Silva Nilsson</name>
+    </author>
+    <author>
+      <name>Alison Rincon</name>
+    </author>
+    <author>
+      <name>Todd Hill</name>
+    </author>
+    <author>
+      <name>Anna Barcus</name>
+    </author>
+    <author>
+      <name>Erin Koons</name>
+    </author>
+    <category term="finance" />
+    <summary>In November 2026, just 0.5% of outstanding agency mortgages were considered eligible for refinancing, down from 11.5% in February. The median credit score gap between bank and nonbank originations was 31 points for Ginnie Mae loans and four for government-sponsored enterprise loans. Fannie Mae and the Mortgage Bankers Association project 2027 mortgage origination volume will fall 10.3% and 9.2%, respectively, from 2026.</summary>
+  </entry>
+  <entry>
+    <title>Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war — Atlantic Council</title>
+    <link href="https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war" />
+    <id>tag:thinktanktracker.github.io,2026:38c6918b68d24a28</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Mia Vybranovska</name>
+    </author>
+    <category term="technology" />
+    <category term="security" />
+    <category term="europe" />
+    <summary>Mia Vybranovska argues that technology linked to the Kremlin poses a growing risk for Ukraine’s European allies. She calls for closer scrutiny of technology suppliers because ties to the Russian state may be hard to see when products and services enter corporate supply chains indirectly.</summary>
+  </entry>
+  <entry>
+    <title>Challenges When Collaborating with China on Super Intelligence Research — RAND</title>
+    <link href="https://www.rand.org/pubs/research_reports/RRA4104-1.html" />
+    <id>tag:thinktanktracker.github.io,2026:6b5cf744f2ce48e0</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Shay Hershkovitz</name>
+    </author>
+    <author>
+      <name>Cortney Weinbaum</name>
+    </author>
+    <author>
+      <name>Christopher G. Pernin</name>
+    </author>
+    <author>
+      <name>Shanshan Mei</name>
+    </author>
+    <author>
+      <name>Catherine Kish</name>
+    </author>
+    <author>
+      <name>Libby Weaver</name>
+    </author>
+    <category term="technology" />
+    <category term="china" />
+    <category term="security" />
+    <summary>RAND researchers examine risks that may arise in collaborations with research institutions based in China. The report focuses on partnerships involving AI systems with capabilities that could surpass human intelligence.</summary>
+  </entry>
+  <entry>
+    <title>What in the World? — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/31/news-quiz-us-venezuela-iran-ukraine-russia-elections-midterms" />
+    <id>tag:thinktanktracker.github.io,2026:a6625ab24a3bd21f</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>Drew Gorman</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="other" />
+    <summary>Foreign Policy’s expanded year-end quiz revisits major international headlines from 2026. Its questions cover events including the U.S. capture of Nicolás Maduro and developments in diplomatic ties with China.</summary>
+  </entry>
+  <entry>
+    <title>The Biggest Challenges Trump Faces in His Third Year — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2026/12/31/trump-biggest-challenges-2027-ukraine-china-iran-energy-trade-congress" />
+    <id>tag:thinktanktracker.github.io,2026:8cd608b6a2867b0f</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-31T12:00:00Z</published>
+    <author>
+      <name>FP Staff</name>
+    </author>
+    <category term="china" />
+    <category term="us-politics" />
+    <category term="geopolitics" />
+    <category term="trade" />
+    <summary>President Donald Trump enters his third year facing a stalemate in the Iran war, stalled talks over Ukraine, and continuing technology competition with China. At home, Democratic control of Congress is expected to increase scrutiny of the administration and bring efforts to reverse some of Trump’s tariffs.</summary>
+  </entry>
+  <entry>
+    <title>Tariffs in 2025: Short-run impacts on the US economy — Brookings</title>
+    <link href="https://www.brookings.edu/articles/tariffs-in-2025-short-run-impacts-on-the-us-economy" />
+    <id>tag:thinktanktracker.github.io,2026:26857551d59a80dc</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Pablo Fajgelbaum</name>
+    </author>
+    <author>
+      <name>Amit Khandelwal</name>
+    </author>
+    <author>
+      <name>Oleg Itskhoki</name>
+    </author>
+    <author>
+      <name>Nitya Pandalai-Nayar</name>
+    </author>
+    <category term="trade" />
+    <summary>A Brookings Papers on Economic Activity study examines how the Trump administration’s unusually large 2025 tariff increases affected the U.S. economy in the short run. The authors find that the increases had only a small effect on the economy as a whole over the period studied.</summary>
+  </entry>
+  <entry>
+    <title>Making sense of labor market indicators amid data imperfections — Brookings</title>
+    <link href="https://www.brookings.edu/articles/making-sense-of-labor-market-indicators-amid-data-imperfections" />
+    <id>tag:thinktanktracker.github.io,2026:a1527d448f7b2cb8</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Scott Brave</name>
+    </author>
+    <author>
+      <name>Erin Crust</name>
+    </author>
+    <author>
+      <name>Stefano Eusepi</name>
+    </author>
+    <author>
+      <name>Bart Hobijn</name>
+    </author>
+    <author>
+      <name>Ayşegül Şahin</name>
+    </author>
+    <author>
+      <name>Shigeru Fujita</name>
+    </author>
+    <author>
+      <name>Matthew Shapiro</name>
+    </author>
+    <category term="labor" />
+    <summary>A Brookings Papers on Economic Activity study develops a method for analyzing a wide range of U.S. labor market indicators despite imperfections in the underlying data. The method helps explain how the United States avoided a recession from 2023 through 2025.</summary>
+  </entry>
+  <entry>
+    <title>Mind the gap: AI adoption in Europe and the US — Brookings</title>
+    <link href="https://www.brookings.edu/articles/mind-the-gap-ai-adoption-in-europe-and-the-us" />
+    <id>tag:thinktanktracker.github.io,2026:6f4af434b21c940b</id>
+    <updated>2027-01-01T12:21:30Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <author>
+      <name>Alexander Bick</name>
+    </author>
+    <author>
+      <name>Adam Blandin</name>
+    </author>
+    <author>
+      <name>David J. Deming</name>
+    </author>
+    <author>
+      <name>Nicola Fuchs-Schündeln</name>
+    </author>
+    <author>
+      <name>Jonas Jessen</name>
+    </author>
+    <author>
+      <name>Mert Demirer</name>
+    </author>
+    <author>
+      <name>Raffaella Sadun</name>
+    </author>
+    <category term="technology" />
+    <category term="labor" />
+    <category term="europe" />
+    <summary>A Brookings Papers on Economic Activity study compares workplace AI adoption in the United States and Europe. Surveys conducted in spring 2025 and early 2026 find that U.S. workers used AI at a significantly higher rate than European workers.</summary>
+  </entry>
   <entry>
     <title>Imagining Other Russias — Foreign Affairs</title>
     <link href="https://www.foreignaffairs.com/russia/imagining-other-russias" />
@@ -1509,160 +1791,5 @@
     <category term="geopolitics" />
     <category term="trade" />
     <summary>Oil prices surged after Iran closed the Strait of Hormuz early in the war launched by the United States and Israel in February. Prices later fell after Washington softened its rhetoric, but the year-end roundup argues that the shock exposed a lasting shift in how governments use trade in energy and other commodities for geopolitical leverage.</summary>
-  </entry>
-  <entry>
-    <title>How to Open the Strait of Hormuz — Foreign Affairs</title>
-    <link href="https://www.foreignaffairs.com/iran/how-open-strait-hormuz" />
-    <id>tag:thinktanktracker.github.io,2026:47dacb0570fdda81</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-25T12:00:00Z</published>
-    <author>
-      <name>Asli Aydintasbas</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <category term="trade" />
-    <summary>The 1936 Montreux Convention gives Turkey control over the Bosphorus and Dardanelles while requiring it to keep them open, with wartime exceptions for belligerents’ warships. Aslı Aydıntaşbaş looks to that arrangement as a model for a deal to reopen the Strait of Hormuz.</summary>
-  </entry>
-  <entry>
-    <title>How Countries Navigated Washington’s Absence in 2026 — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/25/us-absence-global-order-middle-powers-trump" />
-    <id>tag:thinktanktracker.github.io,2026:e19699f6e11b13cd</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-25T12:00:00Z</published>
-    <author>
-      <name>Nick Danforth</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <summary>Middle powers worked more closely together in 2026 as Washington shifted its approach to allies and conflicts under President Donald Trump. Nick Danforth argues that their efforts to adapt to a diminished U.S. role sometimes made the international order more unstable.</summary>
-  </entry>
-  <entry>
-    <title>What Has Trump’s Trade War Ever Done For Us? — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china" />
-    <id>tag:thinktanktracker.github.io,2026:f894eaeb4cd81411</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-25T12:00:00Z</published>
-    <author>
-      <name>Keith Johnson</name>
-    </author>
-    <category term="china" />
-    <category term="trade" />
-    <category term="fiscal" />
-    <category term="industrial-policy" />
-    <summary>Nearly two years into President Donald Trump’s second-term trade war, Keith Johnson finds that tariffs imposed under at least five legal authorities have failed to shrink the U.S. goods trade deficit or spur a manufacturing revival. They have also failed to provide a large, lasting source of federal revenue and have done little to change China’s trade practices.</summary>
-  </entry>
-  <entry>
-    <title>Visualizing breadth of skills across education systems: 2026 update — Brookings</title>
-    <link href="https://www.brookings.edu/articles/visualizing-the-breadth-of-skills-movement-across-education-systems-2026-update" />
-    <id>tag:thinktanktracker.github.io,2026:d3fbe1aca3b30ebf</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Sweta Shah</name>
-    </author>
-    <author>
-      <name>Natasha Luther</name>
-    </author>
-    <category term="development" />
-    <category term="labor" />
-    <summary>Brookings’s Center for Universal Education updated its 2016 study with an interactive map covering 50 countries across regions and income groups. It tracks how national education policies address skills ranging from literacy and numeracy to critical thinking, collaboration, and creativity. The earlier study found that most of its 102 countries named a broad set of skills, but few explained how those skills fit into curricula or developed across grades.</summary>
-  </entry>
-  <entry>
-    <title>Would the California Billionaires Tax Have Raised Revenue? — Cato Institute</title>
-    <link href="https://www.cato.org/blog/would-california-billionaires-tax-have-raised-revenue" />
-    <id>tag:thinktanktracker.github.io,2026:4e31b46d1e424b8d</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Jeffrey Miron</name>
-    </author>
-    <category term="tax" />
-    <category term="fiscal" />
-    <summary>California voters rejected Proposition 40, a proposed tax on billionaires. Jeffrey Miron uses the proposal to raise the question of how much revenue such a tax would actually generate and argues that the answer is less straightforward than it might seem.</summary>
-  </entry>
-  <entry>
-    <title>The Atlantic Council’s greatest hits of 2026 — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/dispatches/the-atlantic-councils-greatest-hits-of-2026" />
-    <id>tag:thinktanktracker.github.io,2026:4a856814a0a0ac2b</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Frederick Kempe</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <category term="technology" />
-    <category term="energy-climate" />
-    <summary>Atlantic Council president Frederick Kempe reviews the organization’s work in 2026, including analysis of the wars involving Iran and Ukraine and coverage of U.S.–China relations. The roundup also highlights projects and convenings on energy, artificial intelligence, NATO, and geoeconomics.</summary>
-  </entry>
-  <entry>
-    <title>How long could Gulf currencies withstand a prolonged economic shock? — Atlantic Council</title>
-    <link href="https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock" />
-    <id>tag:thinktanktracker.github.io,2026:73d1076f18bf7947</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Eric Fine</name>
-    </author>
-    <category term="monetary" />
-    <category term="finance" />
-    <category term="emerging-markets" />
-    <category term="energy-climate" />
-    <summary>Disrupted Gulf oil and gas exports threaten the external surpluses that support the region’s currency pegs. Saudi Arabia leads and Bahrain trails when reserves are measured against domestic money supply. The ranking changes when reserves are measured by how long they could cover budget shortfalls without spending cuts or new borrowing.</summary>
-  </entry>
-  <entry>
-    <title>The Narrow Path to an AI Safety Deal — Hudson Institute</title>
-    <link href="https://www.hudson.org/technology/narrow-path-ai-safety-deal" />
-    <id>tag:thinktanktracker.github.io,2026:a4227b74a1b8eac6</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Adam O’Neal</name>
-    </author>
-    <category term="technology" />
-    <category term="china" />
-    <category term="trade" />
-    <category term="us-politics" />
-    <summary>Congress unanimously approved changes to U.S. chip export rules aimed at slowing China’s AI development. Adam O’Neal argues that lawmakers should also pursue a federal AI safety agreement, with Democrats making progress on safeguards and Republicans securing limits on a patchwork of state laws.</summary>
-  </entry>
-  <entry>
-    <title>The Books That Made FP Contributors Reflect This Year — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/24/international-books-2026-top-reviews" />
-    <id>tag:thinktanktracker.github.io,2026:4d213522b50da904</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Chloe Hadavas</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="other" />
-    <summary>Foreign Policy selects five of its favorite book reviews of 2026 on works that informed debates about international politics, culture, and diplomacy. The selections range from retellings of classic novels to histories of modern U.S.–Russia relations and include a review on America’s relationship with the Arctic.</summary>
-  </entry>
-  <entry>
-    <title>Why Anger Boiled Over in Europe This Year — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india" />
-    <id>tag:thinktanktracker.github.io,2026:6a0721892edbdbf5</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-24T12:00:00Z</published>
-    <author>
-      <name>Chloe Hadavas</name>
-    </author>
-    <category term="europe" />
-    <category term="fiscal" />
-    <category term="labor" />
-    <summary>Economic frustration drove protests across Europe in 2026. In France, a student-led movement over conditions in schools grew into broader demonstrations over the cost of living, economic stagnation, and austerity, drawing an estimated one million people. The French protests helped spur demonstrations in countries including Albania, Italy, Portugal, Serbia, and Spain.</summary>
-  </entry>
-  <entry>
-    <title>Money Doesn’t Buy Elections. Elon Musk Found Out the Hard Way. — Cato Institute</title>
-    <link href="https://www.cato.org/commentary/money-doesnt-buy-elections-elon-musk-found-out-hard-way" />
-    <id>tag:thinktanktracker.github.io,2026:91cd6a72f654ea98</id>
-    <updated>2026-12-25T12:17:53Z</updated>
-    <published>2026-12-22T12:00:00Z</published>
-    <author>
-      <name>Adam N. Michel</name>
-    </author>
-    <category term="us-politics" />
-    <summary>Adam N. Michel argues that “extreme wealth” does not corrupt the democratic process. He points to Elon Musk’s experience to make the case that money does not buy elections.</summary>
   </entry>
 </feed>
