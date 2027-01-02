@@ -6,7 +6,65 @@
   <link href="https://thinktanktracker.github.io/" />
   <link rel="self" type="application/atom+xml" href="https://thinktanktracker.github.io/feed.xml" />
   <icon>https://thinktanktracker.github.io/apple-touch-icon.png</icon>
-  <updated>2027-01-01T12:21:30Z</updated>
+  <updated>2027-01-02T12:16:39Z</updated>
+  <entry>
+    <title>Venezuela is freer a year after Maduro, but it isn’t free yet — Atlantic Council</title>
+    <link href="https://www.atlanticcouncil.org/dispatches/venezuela-is-freer-a-year-after-maduro-but-it-isnt-free-yet" />
+    <id>tag:thinktanktracker.github.io,2026:8bd5248e4f5468de</id>
+    <updated>2027-01-02T12:16:39Z</updated>
+    <published>2027-01-02T12:00:00Z</published>
+    <author>
+      <name>James Story</name>
+    </author>
+    <author>
+      <name>Jason Marczak</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="emerging-markets" />
+    <summary>James Story and Jason Marczak see economic and political gains in Venezuela in the year since Nicolás Maduro’s removal, including the reopening of the U.S. embassy. They argue that the political opening has moved more slowly than the economic one and that progress toward free and fair elections remains insufficient.</summary>
+  </entry>
+  <entry>
+    <title>The Deeper Roots of Trump’s Cuban Folly — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2027/01/01/trump-cuba-deeper-roots-monroe-doctrine" />
+    <id>tag:thinktanktracker.github.io,2026:38bf2de438ae8526</id>
+    <updated>2027-01-02T12:16:39Z</updated>
+    <published>2027-01-01T12:00:00Z</published>
+    <author>
+      <name>Stephen M. Walt</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="security" />
+    <category term="us-politics" />
+    <summary>Stephen M. Walt argues that President Donald Trump’s decision to strike Cuba reflects a pattern in U.S. foreign policy that goes back decades. He sees the attack as both a decision for which Trump bears responsibility and an example of a recurring U.S. reliance on military force.</summary>
+  </entry>
+  <entry>
+    <title>The Most Anticipated Books of the Year — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2027/01/01/books-new-releases-2027-foreign-policy-international-relations-global-affairs-history" />
+    <id>tag:thinktanktracker.github.io,2026:139556252abf8952</id>
+    <updated>2027-01-02T12:16:39Z</updated>
+    <published>2027-01-01T12:00:00Z</published>
+    <author>
+      <name>FP Editors</name>
+    </author>
+    <category term="geopolitics" />
+    <category term="other" />
+    <summary>Foreign Policy’s editors preview 30 books scheduled for release in 2027 across international affairs, history, and political science. Their selections range from accounts of Vladimir Putin’s Russia and Xinjiang to realist arguments about how to navigate global disorder.</summary>
+  </entry>
+  <entry>
+    <title>A World Spinning Out of Control — Foreign Policy</title>
+    <link href="https://foreignpolicy.com/2027/01/01/global-risks-crisis-polycrisis-ai-trump" />
+    <id>tag:thinktanktracker.github.io,2026:914dcb8a910297bd</id>
+    <updated>2027-01-02T12:16:39Z</updated>
+    <published>2027-01-01T12:00:00Z</published>
+    <author>
+      <name>Robert A. Manning and Julian Mueller-Kaler</name>
+    </author>
+    <category term="china" />
+    <category term="geopolitics" />
+    <category term="security" />
+    <category term="technology" />
+    <summary>Robert A. Manning and Julian Mueller-Kaler argue that global risks are growing faster than governments’ ability to manage them. They point to digital disruptions that affected airlines, banks, and U.S. government communications, as well as a U.S.–China–Russia summit that produced few commitments despite ongoing wars.</summary>
+  </entry>
   <entry>
     <title>A New Lula? — Foreign Affairs</title>
     <link href="https://www.foreignaffairs.com/brazil/new-lula" />
@@ -1749,47 +1807,5 @@
     </author>
     <category term="us-politics" />
     <summary>Mike Fox predicts that Donald Trump will lose a dispute over immigration enforcement in Texas. He argues that the federal government should respect cities’ authority to govern themselves and lacks constitutional power to compel local police to enforce federal law.</summary>
-  </entry>
-  <entry>
-    <title>Our Best Profiles of 2026 — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers" />
-    <id>tag:thinktanktracker.github.io,2026:adf452c07e8abf38</id>
-    <updated>2026-12-26T12:17:19Z</updated>
-    <published>2026-12-25T12:00:00Z</published>
-    <author>
-      <name>Audrey Wilson</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="security" />
-    <category term="us-politics" />
-    <summary>Foreign Policy selects five profiles of people who shaped foreign policy headlines in 2026. They include Britain’s new intelligence chief, who signaled a fresh approach to Russia’s hybrid warfare, and Iran’s parliamentary speaker, who became the country’s chief peace negotiator. The collection also looks at rising figures in Washington who became more active in foreign policy.</summary>
-  </entry>
-  <entry>
-    <title>Latin America’s Turbulent 2026 — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/25/latin-america-trump-venezuela-maduro-un-secretary-general-el-nino" />
-    <id>tag:thinktanktracker.github.io,2026:44a57b985e5d9edb</id>
-    <updated>2026-12-26T12:17:19Z</updated>
-    <published>2026-12-25T12:00:00Z</published>
-    <author>
-      <name>Catherine Osborn</name>
-    </author>
-    <category term="geopolitics" />
-    <category term="emerging-markets" />
-    <category term="energy-climate" />
-    <summary>Catherine Osborn argues that the U.S. removal of Venezuela’s president was a military success for Washington but cost it public support in Latin America. Her year-end review also covers Latin American ambitions in the race for U.N. secretary-general and El Niño’s effects on the region’s economy and climate.</summary>
-  </entry>
-  <entry>
-    <title>The Political Aftermath of This Year’s Energy Shock — Foreign Policy</title>
-    <link href="https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads" />
-    <id>tag:thinktanktracker.github.io,2026:00c1a7684dace6c8</id>
-    <updated>2026-12-26T12:17:19Z</updated>
-    <published>2026-12-25T12:00:00Z</published>
-    <author>
-      <name>Amelia Lester</name>
-    </author>
-    <category term="energy-climate" />
-    <category term="geopolitics" />
-    <category term="trade" />
-    <summary>Oil prices surged after Iran closed the Strait of Hormuz early in the war launched by the United States and Israel in February. Prices later fell after Washington softened its rhetoric, but the year-end roundup argues that the shock exposed a lasting shift in how governments use trade in energy and other commodities for geopolitical leverage.</summary>
   </entry>
 </feed>
