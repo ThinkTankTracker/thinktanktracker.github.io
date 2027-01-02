@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChinaX · 2027-01 (experimental)</title>
+<meta name="description" content="First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.">
+<link rel="canonical" href="https://thinktanktracker.github.io/x-monthly-2027-01.html">
+<meta property="og:url" content="https://thinktanktracker.github.io/x-monthly-2027-01.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Think Tank Tracker">
+<meta property="og:title" content="ChinaX · 2027-01">
+<meta property="og:description" content="First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.">
+<meta property="og:image" content="https://thinktanktracker.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Think Tank Tracker">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Think Tank Tracker" href="feed.xml">
+<style>
+  /* ChinaX sits inside the site's chrome (title, nav, footer, background
+     and ink — see _x_chrome.css.j2) but keeps its own content accent: teal,
+     with orange for the topic_break world (键政圈), a colorblind-safe pair,
+     so color alone can carry the split. That and the amber EXPERIMENTAL tag
+     mark it as the site's experiment: individual chatter, not institutional
+     research. Theme and language share the main site's contract and storage
+     keys (ttt-theme / ttt-lang). */
+  :root { color-scheme: dark;
+          --bg: #0d1117; --panel: #161b22; --line: #21262d; --line-2: #30363d;
+          --ink: #e6edf3; --soft: #b7bfc7; --muted: #9198a1;
+          --site: #4cc9f0; --star: #f0b72f;
+          --accent: #2dd4bf; --accent2: #fb923c; --accent2-soft: #7c2d12;
+          --seg-rule: #134e4a;
+          --fg: var(--ink); --rule: var(--line-2); --chip-bg: var(--panel);
+          --cjk: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei",
+                 "Noto Sans CJK SC", "Noto Sans SC";
+          --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New",
+                  var(--cjk), monospace;
+          --sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+                  var(--cjk), sans-serif; }
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f6f8fa; --panel: #ffffff; --line: #d8dee4; --line-2: #afb8c1;
+    --ink: #1f2328; --soft: #424a53; --muted: #656d76;
+    --site: #077799; --star: #9a6700;
+    --accent: #0f766e; --accent2: #c2410c; --accent2-soft: #fed7aa;
+    --seg-rule: #99f6e4; --rule: var(--line); }
+  :root:not([data-lang="zh"]) .t-zh { display: none; }
+  :root[data-lang="zh"] .t-en { display: none; }
+  /* --- site chrome, shared by the ChinaX pages --------------------------
+     The title, nav, footer and back-to-top are the main site's, copied from
+     archive.html.j2 (every page carries its own copy of the nav, so a nav
+     change touches each template). The chrome links wear the site's blue
+     (--site); the ChinaX content below keeps its own teal (--accent). */
+  * { box-sizing: border-box; }
+  html { scrollbar-gutter: stable; }
+  body { margin: 0; font-family: var(--sans); font-size: 15px; line-height: 1.6;
+         color: var(--ink); background: var(--bg); overflow-x: clip; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 24px 80px; }
+  /* the posts read best in a narrower column than the site's lists */
+  .xbody { max-width: 760px; }
+  /* the title must sit exactly where it does on the other pages: their
+     body line-height (1.55) and the shared view-transition name, so the
+     title and nav hold still when the reader switches pages */
+  .wrap > h1 { font-size: 27px; font-weight: 650; line-height: 1.55; margin: 0 0 2px;
+               view-transition-name: ttt-title; }
+  .wrap > h1 a { color: inherit; text-decoration: none; }
+  .wrap > h1 a:hover { color: var(--site); }
+  .issue { font: 500 15px var(--mono); color: var(--soft); }
+  /* the one loud mark: this section is an experiment */
+  .exp { font: 600 10px var(--mono); letter-spacing: .12em; text-transform: uppercase;
+         color: var(--star); border: 1px solid color-mix(in srgb, var(--star) 50%, transparent);
+         border-radius: 3px; padding: 1px 6px; margin-left: 10px; vertical-align: 2px; }
+  .topnav { position: sticky; top: 0; z-index: 30; display: flex;
+            align-items: center; gap: 22px; margin: 10px 0 8px;
+            height: 44px; font: 13.5px var(--mono); letter-spacing: .05em;
+            background: var(--bg);
+            view-transition-name: ttt-nav;
+            transition: background-color .25s ease, border-color .25s ease,
+                        font-size .2s ease; }
+  .topnav a { color: var(--site); text-decoration: none; padding-bottom: 2px;
+              border-bottom: 1px solid transparent; }
+  .topnav a:hover { border-bottom-color: var(--site); }
+  .topnav .here { color: var(--ink); border-bottom: 1px solid var(--line-2);
+                  padding-bottom: 2px; }
+  .topnav .brand { display: none; font: 700 11.5px var(--mono);
+                   letter-spacing: .22em; color: var(--site);
+                   text-transform: uppercase; margin-right: auto;
+                   white-space: nowrap; padding-bottom: 0; border-bottom: none; }
+  .topnav.stuck { font-size: 14px;
+                  background: color-mix(in srgb, var(--bg) 90%, transparent);
+                  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+                  border-bottom: 1px solid var(--line);
+                  margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+                  padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+  .topnav.stuck .brand { display: inline; animation: brandin .28s ease; }
+  @media (max-width: 560px) { .topnav.stuck .brand { display: none; } }
+  @keyframes brandin { from { opacity: 0; transform: translateY(5px); } }
+  .langtoggle, .themetoggle { font: inherit; letter-spacing: inherit;
+                 color: var(--muted); background: none; border: 0;
+                 cursor: pointer; padding: 2px 0; }
+  .langtoggle { margin-left: auto; }
+  .langtoggle .lt-sep { color: var(--line-2); margin: 0 4px; }
+  :root:not([data-lang="zh"]) .langtoggle .lt-en,
+  :root[data-lang="zh"] .langtoggle .lt-zh { color: var(--ink); }
+  :root:not([data-lang="zh"]) .langtoggle:hover .lt-zh,
+  :root[data-lang="zh"] .langtoggle:hover .lt-en { color: var(--site); }
+  .themetoggle:hover { color: var(--site); }
+  .themetoggle::before { content: "◐ "; }
+  .themetoggle::after { content: "light"; }
+  :root[data-theme="light"] .themetoggle::after { content: "dark"; }
+  :root[data-lang="zh"] .themetoggle::after { content: "浅色"; }
+  :root[data-lang="zh"][data-theme="light"] .themetoggle::after { content: "深色"; }
+  @media (max-width: 700px) { .themetoggle::after { display: none; } }
+  .navlinks { display: contents; }
+  @media (max-width: 960px) {
+    .topnav { white-space: nowrap; }
+    .navlinks { display: flex; align-items: center; gap: inherit; min-width: 0;
+                padding: 4px 16px 4px 0; overflow-x: auto;
+                overscroll-behavior-x: contain; scrollbar-width: none;
+                -webkit-mask-image: linear-gradient(to left, transparent, #000 16px);
+                mask-image: linear-gradient(to left, transparent, #000 16px); }
+    .navlinks::-webkit-scrollbar { display: none; }
+  }
+  @media (max-width: 560px) { .topnav { gap: 16px; } }
+  .xnote { color: var(--muted); font-size: 12.5px; margin: 3rem 0 0; }
+  footer.site { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 14px;
+                font: 11px var(--mono); color: var(--muted); display: flex; gap: 16px;
+                flex-wrap: wrap; }
+  footer.site a { color: var(--site); text-decoration: none; }
+  footer.site a:hover { text-decoration: underline; }
+  .totop { position: fixed; right: 18px; bottom: 18px; z-index: 25;
+           width: 36px; height: 36px; font: 15px var(--mono);
+           color: var(--muted); background: var(--panel);
+           border: 1px solid var(--line-2); border-radius: 6px; cursor: pointer;
+           opacity: 0; visibility: hidden; transform: translateY(6px);
+           transition: opacity .18s ease, transform .18s ease, visibility .18s,
+                       color .15s ease, border-color .15s ease; }
+  .totop.show { opacity: 1; visibility: visible; transform: none; }
+  .totop:hover { color: var(--site); border-color: var(--site); }
+  @view-transition { navigation: auto; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  .xhead { border-bottom: 2px solid var(--accent); padding: 14px 0 .75rem;
+           margin-bottom: 1.5rem; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .sub a { color: var(--accent); text-decoration: none; }
+  .sub a:hover { text-decoration: underline; }
+  .chips { margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+  .chip { font-size: .78rem; border: 1px solid var(--rule); border-radius: 999px;
+          padding: .1rem .6rem; cursor: pointer; background: var(--chip-bg);
+          color: var(--fg); user-select: none; }
+  .chip .n { color: var(--muted); margin-left: .25rem; }
+  .chip.on { background: var(--accent); border-color: var(--accent);
+             color: var(--bg); }
+  .chip.on .n { color: var(--bg); opacity: .7; }
+  .chip.alt { border-color: var(--accent2-soft); }
+  .chip.alt.on { background: var(--accent2); border-color: var(--accent2);
+                 color: var(--bg); }
+  .chip.zero { opacity: .45; }
+  .tbrk { flex-basis: 100%; height: 0; }
+  /* weeks: the newest ships open, each older one loads when opened (script
+     below); an account filter loads and shows them all, without headings */
+  .week > h2 { margin: .9rem 0 0; font-size: inherit; font-weight: 400; }
+  .wk { font: 12px var(--mono); color: var(--muted); background: none; border: 0;
+        padding: 0; cursor: pointer; }
+  .wk:hover { color: var(--accent); }
+  .wk::before { content: "▸ "; }
+  .week.open .wk::before { content: "▾ "; }
+  body:not(.filtering) .week:not(.open) > .wbody { display: none; }
+  body.filtering .week > h2 { display: none; }
+  .day h3 { font-size: .95rem; margin: 1.8rem 0 .2rem; color: var(--accent);
+            border-bottom: 1px solid var(--rule); padding-bottom: .2rem; }
+  .wbody > .day:first-child h3 { margin-top: .5rem; }
+  ul.posts { list-style: none; margin: 0; padding: 0; }
+  ul.posts li { border-top: 1px solid var(--line); padding: .5rem 0; }
+  ul.posts li:first-child { border-top: 0; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .who { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .who.alt { color: var(--accent2); }
+  .cn { color: var(--muted); font-weight: 400; }
+  .reply, .mbadge { font-size: .72rem; border: 1px solid var(--rule); border-radius: 3px;
+           padding: 0 .25rem; margin-left: .3rem; }
+  .ptext { margin: .1rem 0 0; white-space: pre-wrap; word-break: break-word; }
+  .atitle { font-weight: 600; }
+  .ptext a { color: var(--accent); font-size: .8rem; text-decoration: none;
+             margin-left: .4rem; white-space: nowrap; }
+  blockquote.qt { border-left: 2px solid var(--rule); margin: .3rem 0 .1rem;
+                  padding: .05rem .6rem; color: var(--muted); font-size: .9em;
+                  white-space: pre-wrap; word-break: break-word; }
+  blockquote.qt a { color: var(--accent); font-size: .85em;
+                    text-decoration: none; margin-right: .45rem; }
+  .thr { font-size: .72rem; color: var(--bg); background: var(--accent);
+         border-radius: 3px; padding: 0 .3rem; margin-left: .3rem; }
+  .seg + .seg { border-left: 2px solid var(--seg-rule); margin-top: .35rem;
+                padding-left: .6rem; }
+  /* --- post folding, shared by the ChinaX pages --------------------------
+     A long post shows its first four lines, a quote its first two, and a
+     thread its first post. The script in _x_fold.html.j2 gives each post it
+     has measured .clamp (so nothing it has not seen is ever cut), and .folded
+     to each that hides something, which gets the site's ▸ control. The whole
+     post minus links opens it, as on the all-items rows; ephemeral. */
+  li.clamp:not(.open) .ptext { display: -webkit-box; -webkit-box-orient: vertical;
+                               -webkit-line-clamp: 4; overflow: hidden; }
+  li.clamp:not(.open) blockquote.qt { display: -webkit-box; -webkit-box-orient: vertical;
+                                      -webkit-line-clamp: 2; overflow: hidden; }
+  li.clamp:not(.open) .seg + .seg { display: none; }
+  li.clamp { scroll-margin-top: 56px; }   /* clear the sticky nav */
+  .fold { display: block; font: 11px var(--mono); color: var(--muted); background: none;
+          border: 0; padding: 0; margin-top: .25rem; cursor: pointer; }
+  .fold:hover { color: var(--accent); }
+  .fold::before { content: "▸ "; }
+  li.open .fold::before { content: "▾ "; }
+  li:not(.open) .fold .lo, li.open .fold .lc { display: none; }
+</style>
+<script>
+  /* pre-paint theme + language: verbatim from the digest template — same
+     storage keys, so the site-wide choice is inherited here */
+  (function () {
+    var root = document.documentElement;
+    var mq = window.matchMedia && matchMedia("(prefers-color-scheme: light)");
+    function stored() {
+      try { var t = localStorage.getItem("ttt-theme"); } catch (e) { return null; }
+      return t === "light" || t === "dark" ? t : null;
+    }
+    function apply() {
+      var t = stored() || (mq && mq.matches ? "light" : "dark");
+      if (t === "light") root.setAttribute("data-theme", "light");
+      else root.removeAttribute("data-theme");
+    }
+    apply();
+    if (mq && mq.addEventListener)
+      mq.addEventListener("change", function () { if (!stored()) apply(); });
+  })();
+  (function () {
+    var root = document.documentElement;
+    var lang = null;
+    try { lang = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+    if (lang === "zh" || lang === "en") {
+      try { sessionStorage.setItem("ttt-lang-visit", lang); } catch (e) {}
+    } else {
+      try { lang = localStorage.getItem("ttt-lang"); } catch (e) { lang = null; }
+      if (lang !== "zh" && lang !== "en") {
+        try { lang = sessionStorage.getItem("ttt-lang-visit"); } catch (e) { lang = null; }
+      }
+      if (lang !== "zh" && lang !== "en") {
+        var prefs = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < prefs.length; i++) {
+          if (/^zh/i.test(prefs[i])) { lang = "zh"; break; }
+          if (/^en/i.test(prefs[i])) { break; }
+        }
+      }
+    }
+    if (lang === "zh") { root.setAttribute("data-lang", "zh"); root.lang = "zh-Hans"; }
+  })();
+</script>
+</head>
+<body>
+
+
+<main class="wrap">
+
+<h1><a href="index.html">Think Tank Tracker</a></h1>
+<div class="issue"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span> · 2027-01<span class="exp">experimental</span></div>
+<div id="navSentinel"></div>
+<nav class="topnav" id="topnav">
+  <a class="brand" href="index.html">Think Tank Tracker</a>
+  <div class="navlinks">
+    <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+    <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+    <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+    <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+    <a class="here" href="x-pulse.html"><span class="t-en">ChinaX</span><span class="t-zh">坊间</span></a>
+    <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  </div>
+  <button type="button" class="langtoggle" id="langToggle"
+          aria-label="switch language / 切换语言"><span class="lt-en">EN</span><span class="lt-sep">/</span><span class="lt-zh">中文</span></button>
+  <button type="button" class="themetoggle" id="themeToggle"
+          aria-label="switch color theme"></button>
+</nav>
+<div class="xbody">
+<header class="xhead">
+  <p class="sub"><span class="t-en">First-hand posts from China watchers on X — economics, industry and politics in English, plus the Chinese-language 键政圈; immediate, unedited, in their own words.</span><span class="t-zh">X 上 China watcher 们的第一手发言——英文圈的经济、产业与政治,加上中文键政圈;即时、未经编辑。</span></p>
+  <p class="sub"><span class="t-en">47 posts · 9 threads</span><span class="t-zh">47 条帖子 · 9 组推文串</span> ·
+    <span class="t-en">hand-picked roster, grouped by topic</span><span class="t-zh">名单人工精选,按板块分组</span> · <span class="t-en">updated 2027-01-02 (Beijing time)</span><span class="t-zh">更新于 2027-01-02(北京时间)</span> · <a href="x-pulse.html"><span class="t-en">Pulse</span><span class="t-zh">近况</span></a></p>
+  <div class="chips" id="chips">
+    <span class="chip on" data-handle=""><span class="t-en">All</span><span class="t-zh">全部</span><span class="n">47</span></span>
+    
+    <span class="chip" data-handle="michaelxpettis">Michael Pettis<span class="n">4</span></span>
+    
+    <span class="chip" data-handle="Brad_Setser">Brad Setser<span class="n">7</span></span>
+    
+    <span class="chip" data-handle="gdp1985">Gerard DiPippo<span class="n">1</span></span>
+    
+    <span class="chip zero" data-handle="ZongyuanZoeLiu">Zongyuan Zoe Liu 刘宗媛<span class="n">0</span></span>
+    
+    <span class="chip" data-handle="Aligarciaherrer">Alicia García-Herrero<span class="n">1</span></span>
+    
+    <span class="chip" data-handle="GlennLuk">Glenn Luk<span class="n">5</span></span>
+    
+    <span class="chip" data-handle="kyleichan">Kyle Chan<span class="n">11</span></span>
+    
+    <span class="chip zero" data-handle="jordanschneider">Jordan Schneider<span class="n">0</span></span>
+    
+    <span class="chip" data-handle="pstAsiatech">Paul Triolo<span class="n">10</span></span>
+    
+    <span class="chip" data-handle="danwwang">Dan Wang<span class="n">1</span></span>
+    
+    <span class="chip" data-handle="kevinsxu">Kevin Xu<span class="n">1</span></span>
+    
+    <span class="chip" data-handle="niubi">Bill Bishop 利明璋<span class="n">1</span></span>
+    
+    <span class="chip zero" data-handle="ZichenWanghere">Zichen Wang 王子辰<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="vshih2">Victor Shih 史宗瀚<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="theChinaDude">Manoj Kewalramani<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="fravel">M. Taylor Fravel<span class="n">0</span></span>
+    
+    <span class="chip" data-handle="BonnieGlaser">Bonnie Glaser 葛来仪<span class="n">1</span></span>
+    
+    <span class="chip" data-handle="ryanl_hass">Ryan Hass 何瑞恩<span class="n">1</span></span>
+    
+    <span class="chip zero" data-handle="RushDoshi">Rush Doshi 杜如松<span class="n">0</span></span>
+    
+    <span class="chip" data-handle="Lingling_Wei">Lingling Wei 魏玲灵<span class="n">1</span></span>
+    
+    <span class="chip zero" data-handle="AsiaLens">Demetri Sevastopulo<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="fbermingham">Finbarr Bermingham<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="ewong">Edward Wong 黄安伟<span class="n">0</span></span>
+    
+    <span class="chip zero" data-handle="dakekang">Dake Kang 姜大翼<span class="n">0</span></span>
+    <span class="tbrk"></span>
+    <span class="chip zero alt" data-handle="CaoLei1">曹山石<span class="n">0</span></span>
+    
+    <span class="chip zero alt" data-handle="CinnabarOcean">云青天<span class="n">0</span></span>
+    
+    <span class="chip zero alt" data-handle="CNPoliWatch">中国人事观察<span class="n">0</span></span>
+    
+    <span class="chip zero alt" data-handle="FollowCnRules">中规中矩<span class="n">0</span></span>
+    
+    <span class="chip zero alt" data-handle="Guoguang_Wu">吴国光<span class="n">0</span></span>
+    
+    <span class="chip zero alt" data-handle="HankInBeijing">HankInBeijing<span class="n">0</span></span>
+    
+    <span class="chip alt" data-handle="JosephWen___">Joseph.W 約瑟<span class="n">2</span></span>
+    
+    <span class="chip zero alt" data-handle="MacroMargin">宏观边际<span class="n">0</span></span>
+    
+    <span class="chip zero alt" data-handle="MaoViews">MaoViews<span class="n">0</span></span>
+    
+    <span class="chip zero alt" data-handle="ZhongXinXi1">鍾馨溪<span class="n">0</span></span>
+    
+  </div>
+</header>
+
+
+<section class="week open">
+  <h2><button type="button" class="wk" aria-expanded="true"><span class="t-en">Jan 1–2 · 47 posts</span><span class="t-zh">1月1日–2日 · 47 条帖子</span></button></h2>
+  <div class="wbody">
+<section class="day">
+  <h3><span class="t-en">Saturday, January 2</span><span class="t-zh">1月2日 星期六</span></h3>
+  <ul class="posts">
+    
+    <li data-handle="ryanl_hass">
+      <div class="meta"><span>07:07</span> ·
+        <a class="who" href="https://x.com/ryanl_hass" target="_blank"
+           rel="noopener">@ryanl_hass</a> <span class="cn">Ryan Hass 何瑞恩</span></div>
+      
+      <div class="seg"><div class="ptext">This is a devastating account of the hubris, ignorance, and deception that characterize the Trump administration’s approach to conflict with Iran. The goal should be for external powers to be united and Iran to be internally divided. Instead, Trump and his team achieved the opposite. https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran/?utm_campaign=ca_2612%3Acontinuous%3Brct%3A1%3A0%3A0%3A0%3A20261123&amp;utm_source=webview&amp;utm_medium=referral_home&amp;no_nav=true<a href="https://x.com/ryanl_hass/status/2139136343477522686" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="Brad_Setser">
+      <div class="meta"><span>07:03</span> ·
+        <a class="who" href="https://x.com/Brad_Setser" target="_blank"
+           rel="noopener">@Brad_Setser</a> <span class="cn">Brad Setser</span></div>
+      
+      <div class="seg"><div class="ptext">Doesn&#39;t matter much if the PBOC continues to basically manage the renminbi against the dollar not the basket -- as has been the case most of the last 5 years<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2139135401847861389" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/AndreasSteno/status/2139092080551174558" target="_blank" rel="noopener">@AndreasSteno</a>Wait a second. I thought the EUR was cooked?</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="Brad_Setser">
+      <div class="meta"><span>06:55</span> ·
+        <a class="who" href="https://x.com/Brad_Setser" target="_blank"
+           rel="noopener">@Brad_Setser</a> <span class="cn">Brad Setser</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="seg"><div class="ptext">A lot US content in imports of finished cars from Canada will soon face a higher tariff than imports from Korea, Japan and Germany.  The big 3 will -- rightly -- not be happy<a href="https://x.com/Brad_Setser/status/2139133425424769446" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/tradewartracker/status/2139038788114694274" target="_blank" rel="noopener">@tradewartracker</a>At this rate, Canadian car imports would now be disadvantaged relative to Japan, Korea, Germany which face rates at about 15%</blockquote></div>
+      
+      <div class="seg"><div class="ptext">While the US embedded content will technically be exempt, that content cannot currently be turned into a usable product without Canadian input -- so the effective tariff on a part of the Big 3&#39;s production will be higher than the effective tariff on imports from Asia<a href="https://x.com/Brad_Setser/status/2139133755130552674" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+      <div class="seg"><div class="ptext">And imports from Asia are able to use much cheaper Asian steel/ aluminum -- it really is the opposite of a &#34;pro-Detroit&#34; (and Toyota&#39;s N American supply chain) tariff ...<a href="https://x.com/Brad_Setser/status/2139134039533465740" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="Brad_Setser">
+      <div class="meta"><span>06:43</span> ·
+        <a class="who" href="https://x.com/Brad_Setser" target="_blank"
+           rel="noopener">@Brad_Setser</a> <span class="cn">Brad Setser</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="seg"><div class="ptext">An amazing stat<a href="https://x.com/Brad_Setser/status/2139130531300118726" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/dunne_insights/status/2139085346193522977" target="_blank" rel="noopener">@dunne_insights</a>Without exports, China’s auto industry would suffocate under its own extraordinary weight.
+
+100% of China’s auto industry growth came from exports in 2026. 
+
+China domestic car sales fell by 5 million to its lowest level since 2014. 
+
+China 2026
+
+Exports: +62%
+Domestic: -25%</blockquote></div>
+      
+      <div class="seg"><div class="ptext">The auto sector is a microcosm of China&#39;s 2026 economy -- nothing happening domestically, booming exports ... as Mr. Dunne notes, the domestic auto sector would have shrunk in 2026 absent the export boom<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2139132624954114219" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+      <div class="seg"><div class="ptext">One of the more important stats of 2026 was that the pace of Chinese auto export growth accelerated ... which is remarkable given the size of the 2025 export base.   (as an aside, China&#39;s 2026 export growth was clearly not all &#34;AI&#34; related ... )<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Brad_Setser/status/2139132971856822317" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="niubi">
+      <div class="meta"><span>06:43</span> ·
+        <a class="who" href="https://x.com/niubi" target="_blank"
+           rel="noopener">@niubi</a> <span class="cn">Bill Bishop 利明璋</span></div>
+      
+      <div class="seg"><div class="ptext">Take a ride on the hollentalbahn train https://hollentalbahn.vercel.app/ my brother is a train buff<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/niubi/status/2139130439206138172" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="GlennLuk">
+      <div class="meta"><span>05:09</span> ·
+        <a class="who" href="https://x.com/GlennLuk" target="_blank"
+           rel="noopener">@GlennLuk</a> <span class="cn">Glenn Luk</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="seg"><div class="ptext">Physical operating figures like ridership figures and route-level data are broadly accepted because they can be (and are) verified independently through a variety of methods.
+
+The centralized ticketing platform (12306) provides real-time ticketing data (e.g. sold out tickets) and it would be rather trivial to physically observe trains arriving and departing stations, and/or do verification sampling at the gates or on the trains themselves to check seat-yields being consistent with public operating data, which is released monthly. Indeed, there are independent third-party sites that track this route/traffic data in real-time.
+
+Ridership is also hard to fake at scale because it leaves unmistakable footprints in adjacent, independently tracked sectors. For example, aviation data can be independently cross-referenced with destination data. International border crossings like the Laos-China Railway or Hong Kong also corroborate specific route-level data.
+
+Satellite imagery is also used to verify newly laid viaducts and track. In summary, macro-level fabrication of operating volume is rendered largely impractical.<a href="https://x.com/GlennLuk/status/2139106724992741391" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/dilanesper/status/2139098376901955839" target="_blank" rel="noopener">@dilanesper</a>Again, the HSR rail movement trusts the numbers put out by the Chinese dictatorship. That government would never release any numbers that would imply that its decisions were wrong.</blockquote></div>
+      
+      <div class="seg"><div class="ptext">More broadly, data quality in China has improved significantly over the past decade.
+
+Today in many sectors you are able to access higher-quality datasets that are released more timely than equivalent sectors in other countries.
+
+I noticed this with car data, where monthly figures are released almost immediately following month-end Chinese carmakers. “Flash” data from dealers released weekly:<a href="https://x.com/GlennLuk/status/2139107831685193736" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/GlennLuk/status/1852447803051745468" target="_blank" rel="noopener">@GlennLuk</a>I&#39;ve noticed this with the auto sector. Chinese car cos report at higher frequency / punctuality than their counterparts.
+
+Month-end delivery numbers on the 1st or 2nd. Weekly dealership readouts, etc.
+
+But you don&#39;t get it from the foreign carmarkers.
+
+https://x.com/TychodeFeijter/status/1852366400146358321</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>04:56</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="seg"><div class="ptext">This new survey from @CISSTsinghua shows many Chinese have a mixed view of AI.
+
+53% of respondents are “equally hopeful and concerned” about the spread of AI.
+
+Pekingnology: https://www.pekingnology.com/p/how-chinese-citizens-see-the-world<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2139103592338354424" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="kevinsxu">
+      <div class="meta"><span>04:13</span> ·
+        <a class="who" href="https://x.com/kevinsxu" target="_blank"
+           rel="noopener">@kevinsxu</a> <span class="cn">Kevin Xu</span></div>
+      
+      <div class="seg"><div class="ptext">Great reporting.
+
+Glad to see @SuperWJZ recognized for doing the hard work of finding Umber Finch<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kevinsxu/status/2139092618198110327" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/andrewkay/status/2138977310611067204" target="_blank" rel="noopener">@andrewkay</a>👾NEW: Anthropic&#39;s data scandal grows as more tracking tools surface
+
+Anthropic continues to face a growing scandal over the discovery of tracking tools it installed that gather extensive user data critics say goes far beyond what&#39;s needed to police potential abuses of its models.
+
+- After users exposed one hidden tracker, prompting an apology from a company engineer, online sleuths and Axios testing uncovered additional data-collection tools inside Claude&#39;s desktop app.
+
+Details on @axios 
+ https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="danwwang">
+      <div class="meta"><span>03:49</span> ·
+        <a class="who" href="https://x.com/danwwang" target="_blank"
+           rel="noopener">@danwwang</a> <span class="cn">Dan Wang</span></div>
+      
+      <div class="seg"><div class="ptext">My annual letter:
+https://danwang.co/2026-letter/
+
+This year I discuss angels, ambergris, and aleatory music; Zomia; Wallfacers and Wallbreakers; fools and tricksters; illegibility; scent; Pleasures and Days; Mukbang; bells and bouzons; jowl; and Yuja.<a href="https://x.com/danwwang/status/2139086665553723625" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="BonnieGlaser">
+      <div class="meta"><span>00:18</span> ·
+        <a class="who" href="https://x.com/BonnieGlaser" target="_blank"
+           rel="noopener">@BonnieGlaser</a> <span class="cn">Bonnie Glaser 葛来仪</span></div>
+      
+      <div class="seg"><div class="ptext">Trump thinks he is pursuing a coherent strategy toward China. Take a listen and draw your own conclusion.<a href="https://x.com/BonnieGlaser/status/2139033490419040265" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/RapidResponse47/status/2138819293735182692" target="_blank" rel="noopener">@RapidResponse47</a>.@POTUS: &#34;There&#39;s nobody tougher to China than me... We have a great relationship with China right now, and we&#39;re going to keep it that way.&#34;</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="GlennLuk">
+      <div class="meta"><span>00:14</span> ·
+        <a class="who" href="https://x.com/GlennLuk" target="_blank"
+           rel="noopener">@GlennLuk</a> <span class="cn">Glenn Luk</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="seg"><div class="ptext">~220M passengers travel b/n Beijing &amp; Shanghai annually, with ~90%+ via trains [1], most of which are in the 5-6 hour range — not even the express 4-hour train [2]. Consumers are clearly and emphatically voting with their feet and wallets.
+
+The largest airport in the world (Hartsfield-Jackson in Atlanta) serves a total of ~106M trips per year. Shanghai Pudong (5th place) serves ~85M passengers. If you removed trains, even doubling Pudong&#39;s service capacity wouldn&#39;t be able to cover travel demand on the lone Beijing-Shanghai route ... much less any other city pairs.
+
+Furthermore, increasing airport capacity is relatively wasteful from a land usage perspective; train stations are much more efficient than airports at serving passengers [3]. Land is scarcer in China than most other developed countries [4] and it will naturally optimize for these constraints — what is economically feasible in one country may not necessarily work in another due to ostensibly different sets of underlying factor conditions.
+
+Ultimately this is a capacity issue. It is logistically impossible for airports to serve the level of demand we are witnessing between Beijing and Shanghai today. A 16-car trainset can carry the same number of passengers as 6-8 narrowbody planes while offering more per capita space / comfort per passenger. Trains (carrying 1,200 passengers each) can depart in as low as 3-minute headways (per track) [5].
+
+Turning this into a planes vs. high-speed trains comparison is the epitome of mental illness because they are largely complementary modes of transport.  Air travel optimizes for longer distances (where higher peak velocity can overcome higher fixed time overhead [6]) or city pairs that do not have enough traffic to justify the upfront fixed capital cost of a direct train line.  Trains optimize for shorter routes, especially where they can absorb traffic in smaller towns and cities along the way [7].  Offloading traffic demand to high-capacity trains frees up airport capacity for routes where it is better optimized and improves the airport experience itself.
+
+China&#39;s HSR network resulted in higher capacity so more people could travel, whether by train or by plane, full stop.  In 2005, pre-HSR, Chinese people traveled via plane &amp; intercity train (conventional) an aggregate of 810B px-km. Today (well, 2026) that number has ~quadrupled to ~3,200B km. And guess what?  While train travel has increased ~2.8x (~1.7T px-km) in two decades, plane travel increased more than 7x (~1.5T px-km). Chinese people are now traveling more on a per capita basis to fully developed countries like Japan [8]. And because HSR is safer than planes and cars, this means less travel-related fatalities as well [9].
+
+This clearly supports the notion that trains and planes are complementary and that China&#39;s transportation strategy isn&#39;t about favoring one over the other but an all-encompassing &#34;all of the above&#34; approach [10], increasingly including cars (and highway infrastructure) now that electrification and technology advancement has made them relatively affordable for the average person [11].
+
+See thread below for footnotes on data sources + further discussion of these points<a href="https://x.com/GlennLuk/status/2139032509962739959" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/dilanesper/status/2138660799266886042" target="_blank" rel="noopener">@dilanesper</a>High speed rail fans love promoting what the evil totalitarian murderous Communists in China do, but you shouldn&#39;t admire this.
+
+Most travelers don&#39;t WANT to spend 4+ hours on a train. That&#39;s why a dictatorship builds this-- because they can override public will!</blockquote></div>
+      
+      <div class="seg"><div class="ptext">[10] China&#39;s &#34;all of the above&#34; approach to transportation infrastructure planning:
+
+https://x.com/GlennLuk/status/2105095314168533186<a href="https://x.com/GlennLuk/status/2139032545060897167" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/GlennLuk/status/2105095314168533186" target="_blank" rel="noopener">@GlennLuk</a>Thinking it has to be an “either-or” is the real poverty mindset. 
+
+True abundance mindset is “all of the above”:
+
+Motorcycles, cars, trucks, shared e-bikes, autonomous rideshares, eVTOLs, subways, regional rail, high-speed trains, maglev, buses, planes, fractional jet ownership, space rockets, etc.</blockquote></div>
+      
+      <div class="seg"><div class="ptext">[11] Electric vehicles are enabling affordable personal transport in China:
+
+https://x.com/GlennLuk/status/1976274169915711568<a href="https://x.com/GlennLuk/status/2139032548613460255" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/GlennLuk/status/1976274169915711568" target="_blank" rel="noopener">@GlennLuk</a>But &#34;Fordism in the 21st century (with Chinese characteristics&#34; is flipping this narrative.
+
+Over the next 15 years, I expect China&#39;s per capita vehicle ownership to rise to comparable levels as those highly urbanized East Asian societies.</blockquote></div>
+      
+    </li>
+    
+  </ul>
+</section>
+<section class="day">
+  <h3><span class="t-en">Friday, January 1</span><span class="t-zh">1月1日 星期五</span></h3>
+  <ul class="posts">
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>22:18</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="seg"><div class="ptext">Shanghai has set its 2030 AI compute goal: 500+ EFLOPS (FP16), with 100,000-card clusters to train 10-trillion-parameter models. Big numbers. But by Chinese standards the target is surprisingly modest, and that is the interesting part. A short thread. 🧵
+https://www.sheitc.sh.gov.cn/cyfz/20261229/7ccbdf452b884be28942ab90bb75e609.html<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/pstAsiatech/status/2139003275038900250" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+      <div class="seg"><div class="ptext">With all these types of domestic stack training claims, one needs to look deeper at what may be real world experience. ..the technical report confirms pretraining of the 285B model on 8,192 Ascend 910Cs, but doesn&#39;t name the post-training hardware. The hardware claim is China Telecom&#39;s own. https://arxiv.org/pdf/2611.22115<a href="https://x.com/pstAsiatech/status/2139003294370365474" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+      <div class="seg"><div class="ptext">As always, there are more caveats here: the wording in Shanghai doc is 力争 (&#34;strive to&#34;), and the plan names no budget. So watch three things, not the headline EFLOPS: whether a 100,000-card domestic cluster is used to train a frontier model, how busy the capacity utilization is, and whether SMIC/HH NPU/GPU and HBM supply, think CXMT, can keep up. More on this later, as 2027 is critical year for all this... End thread.<a href="https://x.com/pstAsiatech/status/2139003296014553435" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>21:25</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="seg"><div class="ptext">Why China is worried about AI’s encryption threat 
+China is already accelerating its transition to less vulnerable “post-quantum” cryptography. Its Institute of Commercial Cryptography Standards has sought proposals for next-generation cryptographic algorithms.
+https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e via @ft<a href="https://x.com/pstAsiatech/status/2138989906005299209" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>21:22</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="seg"><div class="ptext">MOFCOM on questions regarding the enactment of the U.S. Connected Vehicle Safety Act of 2026: China will announce countermeasures in due course.
+https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/pstAsiatech/status/2138989341187686720" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="gdp1985">
+      <div class="meta"><span>21:21</span> ·
+        <a class="who" href="https://x.com/gdp1985" target="_blank"
+           rel="noopener">@gdp1985</a> <span class="cn">Gerard DiPippo</span></div>
+      
+      <div class="seg"><div class="ptext">Dean&#39;s emphasis on beauty is spot on. Or maybe the better word for me is &#34;awe&#34;. I&#39;m 30% worried, mostly due to general uncertainty, but 70% awed and amazed about the world to come.<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/gdp1985/status/2138988921329524810" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/deanwball/status/2138633658672230618" target="_blank" rel="noopener">@deanwball</a>Today, some reflections on 2026—the wildest year of my life so far—and a lot more thoughts on how AI and the politics that surround it will change in 2027.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>21:00</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="seg"><div class="ptext">This...<a href="https://x.com/pstAsiatech/status/2138983765104034076" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/AnthropicAI/status/2138823724597948788" target="_blank" rel="noopener">@AnthropicAI</a>Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.
+
+My personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that. We didn’t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.
+
+Here&#39;s what you can expect from us over the next few days and weeks:
+
+- We’ll publish a set of principles on how we&#39;ll operate around user privacy that you can hold us to. These might start small but will grow.
+- We’re auditing all our vendor relationships right now, and will report any findings.
+- We’re auditing our own data collection practices and removing anything we don’t need, and we’ll be transparent with our users about what we need and how we collect it.
+- We’re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.
+
+It’s a weird day for this (NYE), but I wanted to share while it’s still 2026 (somewhere). We have a lot to do together in 2027. Thanks for all the feedback and partnership this year. Looking forward to 2027.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>20:59</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="seg"><div class="ptext">China’s open-source exemption from liability in the new draft AI Law is like the open-source exemption for China’s AI export controls.
+
+China wants both strict accountability for AI safety BUT ALSO continued open-source AI development.
+
+“Article 74. Where an AI developer provides AI models or components on an open-source basis by granting the public relevant permissions free of charge under a licensing agreement, and publicly discloses their functions and safety risks, the developer may be exempt from tort liability for harm caused by others’ use of those models or components, unless the developer acted intentionally or with gross negligence in causing the harm.”<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2138983463990489444" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/kyleichan/status/2138830676677763466" target="_blank" rel="noopener">@kyleichan</a>China wants to hold individuals directly responsible for AI systems that cause harm.
+
+Not just companies but literally managers and other “directly responsible personnel.”</blockquote></div>
+      
+      <div class="seg"><div class="ptext">Challenger from China: https://x.com/boosterobotics/status/2138792425607114857?R5=v9pagjTuw39eUW4x93k&amp;s=46<a href="https://x.com/kyleichan/status/2138985890315936230" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/boosterobotics/status/2138792425607114857" target="_blank" rel="noopener">@boosterobotics</a>Booster vs. Optimus.
+Who’s in? ⚽️ @elonmusk @Tesla @Tesla_Optimus</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>20:59</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="seg"><div class="ptext">Whoa...<a href="https://x.com/pstAsiatech/status/2138983343572029683" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/SawyerMerritt/status/2138675964725047325" target="_blank" rel="noopener">@SawyerMerritt</a>Tesla has just unveiled Optimus Gen 3 for the first time ever.
+
+It looks so human like!</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>20:56</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="seg"><div class="ptext">👇👇👇<a href="https://x.com/pstAsiatech/status/2138982664866500818" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/SpaceXSI/status/2138737888007487986" target="_blank" rel="noopener">@SpaceXSI</a>Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.
+
+This brings SpaceX into the top three Super Intelligence companies.</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>20:53</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="seg"><div class="ptext">China published a draft of its first comprehensive law governing artificial intelligence, pledging to keep the technology under human control and authorizing Beijing to hit back at “discriminatory” foreign restrictions that undermine the country’s interests. https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law?utm_source=website&amp;utm_medium=share&amp;utm_campaign=twitter<a href="https://x.com/pstAsiatech/status/2138981879843819626" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="pstAsiatech">
+      <div class="meta"><span>20:44</span> ·
+        <a class="who" href="https://x.com/pstAsiatech" target="_blank"
+           rel="noopener">@pstAsiatech</a> <span class="cn">Paul Triolo</span></div>
+      
+      <div class="seg"><div class="ptext">Surprise....<a href="https://x.com/pstAsiatech/status/2138979758054494256" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/natolambert/status/2138661255640416536" target="_blank" rel="noopener">@natolambert</a>New top 10 open model on Artificial Analysis Intelligence Index is only 286B parameters, trained on Ascend chips, and from an org none of us have been following -- China Telecom, XingChen-AGI. Always expect to be surprised in the LLM space!</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="Aligarciaherrer">
+      <div class="meta"><span>19:46</span> ·
+        <a class="who" href="https://x.com/Aligarciaherrer" target="_blank"
+           rel="noopener">@Aligarciaherrer</a> <span class="cn">Alicia García-Herrero</span></div>
+      
+      <div class="seg"><div class="ptext">On the 31st at midnight, we were each credited 8,760 hours. No collateral, no interest. #Seneca, in his first Letter to Lucilius, called time the one loan even a grateful person cannot repay. After 20+ years in #Asia, far from #Burgos, I know how many of you have lent me yours. I am in default, and grateful. Feliz 2027!<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/Aligarciaherrer/status/2138965159838421015" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>15:19</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="seg"><div class="ptext">&#34;China’s job market grew more uncertain in 2026&#34;, Caixin writes, in an interesting article discussing the difficulties college graduates have been facing finding jobs in recent years.
+https://www.caixinglobal.com/2026-12-31/year-in-review-flexible-work-and-ai-reshape-chinas-employment-debate-102520749.html?rkey=pAgjKe3ecjLgzOlntW1lHvFL%2FE7ci4pKgs%2BK4XeC2ur4QvBE68udbQ%3D%3D&amp;cxg=web&amp;Sfrom=twitter<a href="https://x.com/michaelxpettis/status/2138897888097030423" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>15:14</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span></div>
+      
+      <div class="seg"><div class="ptext">Caixin: &#34;This reflects a broader recognition that China’s economic difficulties are increasingly structural. The property downturn, local government debt and weak private investment cannot be resolved through short-term demand support alone.&#34;
+https://www.caixinglobal.com/2026-12-31/analysis-china-looks-to-domestic-demand-as-export-engine-faces-headwinds-102521073.html?rkey=pAgjKe3ecjLgzOlntW1lHvFL%2FE7ci4pKUyNHtKJRzebgnO61sPQx4Q%3D%3D&amp;cxg=web&amp;Sfrom=twitter<a href="https://x.com/michaelxpettis/status/2138896674726739988" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="michaelxpettis">
+      <div class="meta"><span>15:06</span> ·
+        <a class="who" href="https://x.com/michaelxpettis" target="_blank"
+           rel="noopener">@michaelxpettis</a> <span class="cn">Michael Pettis</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="seg"><div class="ptext">1/2
+Bloomberg: &#34;China is laying the legal groundwork to hit back at potential financial sanctions, with legislation asserting Beijing’s authority to counter strike overseas measures targeting Chinese interests in areas ranging from currency to payments.&#34;
+https://www.bloomberg.com/news/articles/2026-12-31/china-sets-framework-for-retaliation-against-financial-sanctions?utm_source=website&amp;utm_medium=share&amp;utm_campaign=twitter<a href="https://x.com/michaelxpettis/status/2138894578761773498" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+      <div class="seg"><div class="ptext">2/2
+We should not underestimate how urgently China needs a growing trade surplus to manage domestic growth. Without it, the only way to achieve politically-determined growth targets is with an acceleration in what is already extraordinary growth in the domestic debt burden.<a href="https://x.com/michaelxpettis/status/2138894580837933489" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="JosephWen___">
+      <div class="meta"><span>12:43</span> ·
+        <a class="who alt" href="https://x.com/JosephWen___" target="_blank"
+           rel="noopener">@JosephWen___</a> <span class="cn">Joseph.W 約瑟</span><span class="thr"><span class="t-en">thread · 2 posts</span><span class="t-zh">推文串 · 2 条</span></span></div>
+      
+      <div class="seg"><div class="ptext">今早，央視發佈“军号嘹亮向百年 陆军“模范火箭炮连”：全时待战 随时能战”軍事報導。
+
+報導中之單位為72集團軍火箭炮兵第1旅（31622部隊）1營2連，報導攝於該連位於福建省福州市平潭縣先建村之營區，且剪接該連過往於浙江溫嶺演訓之畫面。<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/JosephWen___/status/2138858711557034169" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+      <div class="seg"><div class="ptext">報導連結：
+https://tv.cctv.com/2027/01/01/VIDEOGhtoSciSAx7N61tEbEE270101.shtml?spm=C52346.PQw42etIf8YI.Edvk0IT63y7P.16<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/JosephWen___/status/2138858716338532677" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="Lingling_Wei">
+      <div class="meta"><span>12:16</span> ·
+        <a class="who" href="https://x.com/Lingling_Wei" target="_blank"
+           rel="noopener">@Lingling_Wei</a> <span class="cn">Lingling Wei 魏玲灵</span></div>
+      
+      <div class="seg"><div class="ptext">特别想对国内的读者朋友们说声谢谢。隔着屏幕与距离，你们的每一份关注、每一条留言，对我而言都格外珍贵，也让我觉得这条路并不孤单。愿新的一年，大家都能顺心、安康。2027，我们继续同行。新年快乐！🥂<a href="https://x.com/Lingling_Wei/status/2138851786924384384" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/Lingling_Wei/status/2138718002979774749" target="_blank" rel="noopener">@Lingling_Wei</a>What a year. In 2026, my reporting took me --and hopefully you--closer than ever to the inner workings of Xi Jinping&#39;s China.
+
+From the downfall of a general Xi once called family, to the inaction gripping officialdom as purges spread fear. From Xi&#39;s evolving Taiwan strategy to</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>11:15</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="seg"><div class="ptext">“Attackers were found to be exploiting flaws in corporate office, financial and payment systems – as well as weak authentication – to forge payment instructions and make unauthorised transfers” https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts<a href="https://x.com/kyleichan/status/2138836578126676297" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>11:06</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="seg"><div class="ptext">““Should quantum technology advance rapidly, China’s critical infrastructure could face greater security pressure,” read an internal policy advisory briefing sent to relevant policymaking departments and seen by the FT.”<a href="https://x.com/kyleichan/status/2138834292570812888" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/ftchina/status/2138821768043192729" target="_blank" rel="noopener">@ftchina</a>Why China is worried about AI’s encryption threat https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1&amp;utm_campaign=mrf-twitter-ftchina&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202701016b2c6081d24b0101174a3c42</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>10:52</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="seg"><div class="ptext">China wants to hold individuals directly responsible for AI systems that cause harm.
+
+Not just companies but literally managers and other “directly responsible personnel.”<a href="https://x.com/kyleichan/status/2138830676677763466" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/kyleichan/status/2138797696471232527" target="_blank" rel="noopener">@kyleichan</a>“shutdown or destruction of AI”
+
+China’s new draft AI Law says the government can order the “shutdown or destruction of AI” (关闭或销毁人工智能) if it causes particularly serious safety consequences.
+
+Translation:
+
+“Article 75 — Failure to fulfill safety obligations
+
+Where the aforementioned conduct results in serious consequences, a fine of RMB 500,000 to 2 million shall be imposed, and the managers directly responsible and other directly responsible personnel may be fined RMB 100,000 to 200,000.
+
+Where the circumstances are particularly serious, a fine of RMB 2 million to 10 million shall be imposed, and the managers directly responsible and other directly responsible personnel shall be fined RMB 200,000 to 1 million. The authorities may also order the deletion of data, suspension of relevant business activities, suspension of operations for rectification, closure of websites or applications, shutdown or destruction of artificial intelligence, or revocation of relevant operating permits or business licenses.
+
+Article 76 — Failure to address safety risks or report incidents
+
+Where the aforementioned conduct results in the leakage of important data, loss of control over systems, casualties, or other serious consequences, a fine of RMB 500,000 to 2 million shall be imposed, and the managers directly responsible and other directly responsible personnel may be fined RMB 100,000 to 200,000.
+
+Where the circumstances are particularly serious, the same penalties as Article 75 apply, including the power to order the shutdown or destruction of artificial intelligence.”</blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>10:44</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="seg"><div class="ptext">The Electric by @stevelevine is always a must-read newsletter.
+
+Thanks for mentioning our piece on China’s growing retaliatory toolkit in this issue! https://www.theinformation.com/newsletters/the-electric/entering-2027-potential-chinese-retaliation-threatens-u-s-robot-drone-startups<a href="https://x.com/kyleichan/status/2138828786980487660" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>08:58</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span></div>
+      
+      <div class="seg"><div class="ptext">Can’t wait for the US v China robot World Cup<a href="https://x.com/kyleichan/status/2138802075274301762" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div>
+        <blockquote class="qt"><a href="https://x.com/Tesla/status/2138683271575994818" target="_blank" rel="noopener">@Tesla</a><span class="t-en">(media post)</span><span class="t-zh">(图片/媒体帖)</span></blockquote></div>
+      
+    </li>
+    
+    <li data-handle="kyleichan">
+      <div class="meta"><span>08:41</span> ·
+        <a class="who" href="https://x.com/kyleichan" target="_blank"
+           rel="noopener">@kyleichan</a> <span class="cn">Kyle Chan</span><span class="thr"><span class="t-en">thread · 3 posts</span><span class="t-zh">推文串 · 3 条</span></span></div>
+      
+      <div class="seg"><div class="ptext">“shutdown or destruction of AI”
+
+China’s new draft AI Law says the government can order the “shutdown or destruction of AI” (关闭或销毁人工智能) if it causes particularly serious safety consequences.
+
+Translation:
+
+“Article 75 — Failure to fulfill safety obligations
+
+Where the aforementioned conduct results in serious consequences, a fine of RMB 500,000 to 2 million shall be imposed, and the managers directly responsible and other directly responsible personnel may be fined RMB 100,000 to 200,000.
+
+Where the circumstances are particularly serious, a fine of RMB 2 million to 10 million shall be imposed, and the managers directly responsible and other directly responsible personnel shall be fined RMB 200,000 to 1 million. The authorities may also order the deletion of data, suspension of relevant business activities, suspension of operations for rectification, closure of websites or applications, shutdown or destruction of artificial intelligence, or revocation of relevant operating permits or business licenses.
+
+Article 76 — Failure to address safety risks or report incidents
+
+Where the aforementioned conduct results in the leakage of important data, loss of control over systems, casualties, or other serious consequences, a fine of RMB 500,000 to 2 million shall be imposed, and the managers directly responsible and other directly responsible personnel may be fined RMB 100,000 to 200,000.
+
+Where the circumstances are particularly serious, the same penalties as Article 75 apply, including the power to order the shutdown or destruction of artificial intelligence.”<span class="mbadge"><span class="t-en">media</span><span class="t-zh">带图</span></span><a href="https://x.com/kyleichan/status/2138797696471232527" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+      <div class="seg"><div class="ptext">Full Chinese version: https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf<a href="https://x.com/kyleichan/status/2138797699080052989" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+      <div class="seg"><div class="ptext">AI-translated English version now on ChinaDocs: https://www.chinadocs.org/<a href="https://x.com/kyleichan/status/2138797701424898265" target="_blank" rel="noopener"><span class="t-en">post ↗</span><span class="t-zh">原帖 ↗</span></a></div></div>
+      
+    </li>
+    
+  </ul>
+</section>
+  </div>
+</section>
+
+
+<p class="xnote"><span class="t-en">Experimental. Original posts only — retweets are not collected; quoted tweets render indented. Views are the authors&#39; own and represent no institution.</span><span class="t-zh">实验性栏目;只收原创帖,转推不计。内容为账号作者个人观点,不代表任何机构立场。</span></p>
+</div>
+
+<footer class="site">
+  <a href="index.html"><span class="t-en">digest</span><span class="t-zh">日报</span></a>
+  <a href="archive.html"><span class="t-en">archive</span><span class="t-zh">往期</span></a>
+  <a href="all-items.html"><span class="t-en">all items</span><span class="t-zh">全部条目</span></a>
+  <a href="dashboard.html"><span class="t-en">dashboard</span><span class="t-zh">统计</span></a>
+  <a href="about.html"><span class="t-en">about</span><span class="t-zh">关于</span></a>
+  <a href="feed.xml"><span class="t-en">feed</span><span class="t-zh">订阅</span></a>
+</footer>
+<button type="button" class="totop" id="toTop" aria-label="back to top / 返回顶部">↑</button>
+<script>
+  (function () {
+    // condense the title nav into a pinned bar once it reaches the top
+    var nav = document.getElementById("topnav");
+    var sentinel = document.getElementById("navSentinel");
+    if (nav && sentinel && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        nav.classList.toggle("stuck", !entries[0].isIntersecting);
+      }).observe(sentinel);
+    }
+    // narrow screens: keep the current item in view in the scrolling strip,
+    // on load and after a language switch changes the label widths
+    var links = nav && nav.querySelector(".navlinks");
+    var here = links && links.querySelector(".here");
+    function showHere() {
+      if (here && links.scrollWidth > links.clientWidth)
+        links.scrollLeft = here.offsetLeft - links.offsetLeft
+          - (links.clientWidth - here.offsetWidth) / 2;
+    }
+    showHere();
+    var langBtn = document.getElementById("langToggle");
+    if (langBtn) langBtn.addEventListener("click", function () {
+      requestAnimationFrame(showHere);
+    });
+    // back to top: rides in once the reader is a screen down
+    var top = document.getElementById("toTop");
+    if (top) {
+      var tick = false;
+      var sync = function () { top.classList.toggle("show", scrollY > 600); tick = false; };
+      addEventListener("scroll", function () {
+        if (!tick) { tick = true; requestAnimationFrame(sync); }
+      }, { passive: true });
+      sync();
+      top.addEventListener("click", function () {
+        scrollTo({ top: 0, behavior:
+          matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      });
+    }
+  })();
+</script>
+</main>
+
+<template id="foldBtn"><button class="fold" type="button" aria-expanded="false"><span class="lc"><span class="t-en">more</span><span class="t-zh">展开</span></span><span class="lo"><span class="t-en">less</span><span class="t-zh">收起</span></span></button></template>
+<script>
+  /* post folding (styles in _x_fold.css.j2): clamp each visible post, then
+     give the ▸ control only to those the clamp cut or that hold more of a
+     thread. Runs on load, on resize, and as window.xFold() whenever a page
+     shows posts it had hidden or fetched; a post never shown stays whole. */
+  (function () {
+    var tpl = document.getElementById("foldBtn");
+    function cut(el) { return el.scrollHeight > el.clientHeight + 1; }
+    function measure() {
+      document.querySelectorAll("ul.posts > li").forEach(function (li) {
+        if (li.classList.contains("open") || !li.offsetParent) return;
+        li.classList.add("clamp");
+        var more = li.querySelectorAll(".seg").length > 1;
+        li.querySelectorAll(".ptext, blockquote.qt").forEach(function (el) {
+          if (el.offsetParent && cut(el)) more = true;
+        });
+        var btn = li.querySelector(".fold");
+        li.classList.toggle("folded", more);
+        if (more && !btn) li.appendChild(tpl.content.cloneNode(true));
+        if (!more && btn) btn.remove();
+      });
+    }
+    window.xFold = measure;
+    measure();
+    window.addEventListener("load", measure);
+    var timer;
+    window.addEventListener("resize", function () {
+      clearTimeout(timer); timer = setTimeout(measure, 200);
+    });
+    // Links keep navigating and selecting text doesn't toggle; closing a
+    // long post brings its start back into view.
+    document.addEventListener("click", function (e) {
+      var li = e.target.closest("ul.posts li.folded");
+      if (!li) return;
+      var onBtn = !!e.target.closest(".fold");
+      if (!onBtn && (e.target.closest("a") || String(getSelection()))) return;
+      var open = li.classList.toggle("open");
+      li.querySelector(".fold").setAttribute("aria-expanded", String(open));
+      if (!open && li.getBoundingClientRect().top < 0) li.scrollIntoView();
+    });
+  })();
+</script>
+<script>
+  (function () {
+    var active = "";   // "" = 全部
+    var chips = document.querySelectorAll("#chips .chip");
+    // Older weeks are files (x-monthly/<first day>.html), fetched once, when
+    // the reader opens the week or an account filter needs every post.
+    var loads = {};
+    function load(week) {
+      var src = week.getAttribute("data-src");
+      if (!src) return Promise.resolve();
+      if (!loads[src]) loads[src] = fetch(src).then(function (r) {
+        if (!r.ok) throw new Error(src + ": HTTP " + r.status);
+        return r.text();
+      }).then(function (html) {
+        var doc = new DOMParser().parseFromString(html, "text/html");
+        var body = week.querySelector(".wbody");
+        doc.querySelectorAll("section.day").forEach(function (d) { body.appendChild(d); });
+        week.removeAttribute("data-src");
+      }).catch(function (err) {
+        delete loads[src];               // opening it again retries
+        throw err;
+      });
+      return loads[src];
+    }
+    function shown(el) {
+      return Array.prototype.some.call(el.querySelectorAll("li"),
+        function (li) { return li.style.display !== "none"; });
+    }
+    function apply() {
+      document.body.classList.toggle("filtering", Boolean(active));
+      document.querySelectorAll("ul.posts > li").forEach(function (li) {
+        li.style.display = (!active || li.dataset.handle === active) ? "" : "none";
+      });
+      document.querySelectorAll("section.day").forEach(function (sec) {
+        sec.style.display = shown(sec) ? "" : "none";
+      });
+      document.querySelectorAll("section.week").forEach(function (w) {
+        w.style.display = (!active || shown(w)) ? "" : "none";
+      });
+      chips.forEach(function (c) {
+        c.classList.toggle("on", c.dataset.handle === active);
+      });
+      if (window.xFold) xFold();
+    }
+    function filterTo(handle) {
+      active = handle;
+      apply();
+      if (!active) return;
+      var pending = document.querySelectorAll("section.week[data-src]");
+      Promise.all(Array.prototype.map.call(pending, function (w) {
+        return load(w).catch(function (err) { console.warn(err); });
+      })).then(apply);
+    }
+    chips.forEach(function (c) {
+      c.addEventListener("click", function () {
+        filterTo(active === c.dataset.handle ? "" : c.dataset.handle);
+      });
+    });
+    document.querySelectorAll(".wk").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var week = b.closest(".week");
+        var open = week.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(open));
+        if (open) load(week).then(apply, function (err) {
+          console.warn(err);
+          week.classList.remove("open");
+          b.setAttribute("aria-expanded", "false");
+        });
+      });
+    });
+    // #handle preselects one account: the pulse page's "more" links land here
+    var h = decodeURIComponent(location.hash.slice(1));
+    if (h && Array.prototype.some.call(chips, function (c) { return c.dataset.handle === h; }))
+      filterTo(h);
+  })();
+  /* theme + language toggles: same contract as the main site; the tab
+     title is the one string CSS can't swap */
+  (function () {
+    var root = document.documentElement;
+    var themeBtn = document.getElementById("themeToggle");
+    if (themeBtn) themeBtn.addEventListener("click", function () {
+      var toLight = root.getAttribute("data-theme") !== "light";
+      if (toLight) root.setAttribute("data-theme", "light");
+      else root.removeAttribute("data-theme");
+      try { localStorage.setItem("ttt-theme", toLight ? "light" : "dark"); }
+      catch (e) {}
+    });
+    var TITLE_EN = "ChinaX \u00b7 2027-01 (experimental)";
+    var TITLE_ZH = "\u574a\u95f4 \u00b7 2027-01 (experimental)";
+    function applyTitle() {
+      document.title = root.getAttribute("data-lang") === "zh" ? TITLE_ZH : TITLE_EN;
+    }
+    applyTitle();
+    var langBtn = document.getElementById("langToggle");
+    if (langBtn) langBtn.addEventListener("click", function () {
+      var toZh = root.getAttribute("data-lang") !== "zh";
+      if (toZh) { root.setAttribute("data-lang", "zh"); root.lang = "zh-Hans"; }
+      else { root.removeAttribute("data-lang"); root.lang = "en"; }
+      try { localStorage.setItem("ttt-lang", toZh ? "zh" : "en"); } catch (e) {}
+      applyTitle();
+    });
+  })();
+</script>
+</body>
+</html>
